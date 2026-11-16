@@ -1,0 +1,76 @@
+# Puts the site on GitHub Pages from a published release. The site with its data (about 590 MB) is not
+# kept in git: it is the archive made by tools/archive.py, kerala-historical-ephemeris-<tag>.tar, with
+# kerala-historical-ephemeris-<tag>.tar.sha256, held in the data's Zenodo record (ZENODO_RECORD below).
+# This workflow downloads both from that record, checks the tar against ARCHIVE_SHA256 below and against
+# the record's .sha256, checks every file of the site against its SHA-256, checks that the page is the
+# release's version, and deploys site/. A run started by a release runs on its tag, so the github-pages
+# environment (Settings > Environments) must allow that tag to deploy.
+# On the served copy only, tools/pages_extras.py then adds GoatCounter visitor counting (the counter's
+# code is GOATCOUNTER_CODE below); the archive itself has no counter.
+name: Pages
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Release tag whose archive to deploy (e.g. 1.0.0)"
+        required: true
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+env:
+  ZENODO_RECORD: "24264112"
+  ARCHIVE_SHA256: 4ef98730139d9956c4020164f3a38ab441f2d627db31c754f516cf407c66dde1
+  GOATCOUNTER_CODE: thomasmathew
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Download the archive from the Zenodo record
+        env:
+          TAG: ${{ github.event.release.tag_name || inputs.tag }}
+        run: |
+          mkdir dl
+          for f in "kerala-historical-ephemeris-$TAG.tar" "kerala-historical-ephemeris-$TAG.tar.sha256"; do
+            curl --fail --silent --show-error --location --retry 5 --retry-all-errors --output "dl/$f" \
+              "https://zenodo.org/records/$ZENODO_RECORD/files/$f?download=1"
+          done
+          ls -l dl
+      - name: Check the archive and unpack the site
+        env:
+          TAG: ${{ github.event.release.tag_name || inputs.tag }}
+        run: |
+          cd dl
+          echo "$ARCHIVE_SHA256  kerala-historical-ephemeris-$TAG.tar" | cmp - "kerala-historical-ephemeris-$TAG.tar.sha256"
+          sha256sum -c "kerala-historical-ephemeris-$TAG.tar.sha256"
+          tar -xf "kerala-historical-ephemeris-$TAG.tar" -C ..
+          cd ../site
+          sha256sum -c --quiet SHA256SUMS
+      - name: Check that the page is the release's version
+        env:
+          TAG: ${{ github.event.release.tag_name || inputs.tag }}
+        run: grep -qF "const VERSION = \"$TAG\";" site/index.html
+      - uses: actions/checkout@v4
+        with:
+          path: repo
+      - name: Add visitor counting to the served copy
+        run: python3 repo/tools/pages_extras.py site --goatcounter "$GOATCOUNTER_CODE"
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deployment
+        uses: actions/deploy-pages@v4

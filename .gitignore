@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+# every build lives outside git (the full one about 1.6 GB of year files): tools/regenerate.py writes it here
+build/

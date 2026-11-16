@@ -1,0 +1,58 @@
+{
+  "_about": "The site's choices, read by every tool (tools/config.py). The release block is written by tools/pin_release.py.",
+  "engine_concept_doi": "10.5281/zenodo.23861571",
+  "release": {
+    "version": "1.0.0",
+    "wheel": "jyotirganita-1.0.0-py3-none-any.whl",
+    "wheel_sha256": "b41c87a9ecfcca45ac4484c75b78bd533746b7022ce615684f22f2db1e387c97",
+    "record_sha256": "a26447369af820764d24eef0970862b148d1da5aee14e0b04f9bfb2ba0083b0d",
+    "record_entries": 162,
+    "doi": "10.5281/zenodo.23861572",
+    "published": "2026-11-01",
+    "pinned": "2026-11-02"
+  },
+  "years": [
+    500,
+    2025
+  ],
+  "region": "kerala",
+  "places": [
+    "kozhikode",
+    "thiruvananthapuram",
+    "thrissur"
+  ],
+  "month_rules": [
+    "following_day",
+    "sunset"
+  ],
+  "methods": {
+    "parahita": {
+      "preset": "parahita_kerala",
+      "label": "Parahita",
+      "mean_jupiter": true
+    },
+    "aryabhatiya": {
+      "preset": "aryabhatiya_kerala",
+      "label": "Āryabhaṭīya",
+      "mean_jupiter": true
+    },
+    "suryasiddhanta": {
+      "preset": "suryasiddhanta_kerala",
+      "label": "Sūrya-siddhānta",
+      "mean_jupiter": true
+    },
+    "modern_de": {
+      "preset": "modern_antiquity",
+      "label": "Modern (JPL DE441)",
+      "set": {
+        "modern.ayanamsa": "iae_lahiri/true",
+        "modern.sunrise_event": "centre/none/none"
+      },
+      "set_from_year": {
+        "2015": {
+          "modern.delta_t": "iers"
+        }
+      }
+    }
+  }
+}

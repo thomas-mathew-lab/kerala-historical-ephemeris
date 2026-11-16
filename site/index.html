@@ -1,0 +1,1800 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kerala Historical Ephemeris: Daily calendar elements and planetary positions from traditional Indian and modern astronomy, 500–2025 CE</title>
+<meta name="description" content="500–2025 CE, day by day, for Thrissur, Kozhikode and Thiruvananthapuram: Kali, Śaka and Kollam years, Julian and Gregorian dates, tithi, nakṣatra, saṅkrānti, sunrise, sunset and planetary positions by the Parahita, Āryabhaṭīya and Sūrya-siddhānta methods and modern astronomy.">
+<meta name="citation_title" content="Kerala Historical Ephemeris: Daily calendar elements and planetary positions from traditional Indian and modern astronomy, 500–2025 CE">
+<meta name="citation_author" content="Mathew, Thomas">
+<meta name="citation_author" content="Mathew, Byju">
+<meta name="DC.title" content="Kerala Historical Ephemeris: Daily calendar elements and planetary positions from traditional Indian and modern astronomy, 500–2025 CE">
+<style>
+/* the fonts are stored with the site (fonts/, SIL Open Font License 1.1, fonts/README.txt): no request leaves the site */
+@font-face { font-family: "Literata"; font-style: normal; font-display: swap; font-weight: 200 900; src: url("fonts/literata-latin-opsz-normal.woff2") format("woff2"); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: "Literata"; font-style: normal; font-display: swap; font-weight: 200 900; src: url("fonts/literata-latin-ext-opsz-normal.woff2") format("woff2"); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: "Literata"; font-style: normal; font-display: swap; font-weight: 200 900; src: url("fonts/literata-greek-opsz-normal.woff2") format("woff2"); unicode-range: U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF; }
+@font-face { font-family: "Source Sans 3"; font-style: normal; font-display: swap; font-weight: 200 900; src: url("fonts/source-sans-3-latin-wght-normal.woff2") format("woff2"); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: "Source Sans 3"; font-style: normal; font-display: swap; font-weight: 200 900; src: url("fonts/source-sans-3-latin-ext-wght-normal.woff2") format("woff2"); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: "Source Sans 3"; font-style: normal; font-display: swap; font-weight: 200 900; src: url("fonts/source-sans-3-greek-wght-normal.woff2") format("woff2"); unicode-range: U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF; }
+@font-face { font-family: "Noto Sans Malayalam"; font-style: normal; font-display: swap; font-weight: 100 900; src: url("fonts/noto-sans-malayalam-malayalam-wght-normal.woff2") format("woff2"); unicode-range: U+0307,U+0323,U+0951-0952,U+0964-0965,U+0D00-0D7F,U+1CDA,U+1CF2,U+200C-200D,U+20B9,U+25CC,U+A830-A832; }
+/* Kerala Historical Ephemeris, third design "the working almanac" (owner 5 Nov 2026): the date first, the options in
+   one line, each day a card on a phone, the month beside the chosen day on a wide screen, Find a day grouped by what a
+   record states. A value shown once where every method agrees. */
+:root {
+  --paper: #f3f5f2;
+  --card: #ffffff;
+  --ink: #16262c;
+  --muted: #4f6065;
+  --faint: #5d6b70;
+  --accent: #0f5866;
+  --gold: #a07a1f;
+  --rule: #d9dfdb;
+  --dayrow: #e6eeec;
+  --warn-bg: #fbf1d9;
+  --warn-ink: #6b4b05;
+  --diff: #fde7c6;
+  --display: "Literata", Georgia, serif;
+  --body: "Source Sans 3", "Noto Sans Malayalam", system-ui, sans-serif;
+  --ml: "Noto Sans Malayalam", "Source Sans 3", sans-serif;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #0f1719; --card: #172327; --ink: #e5ece9; --muted: #a6b8ba; --faint: #9aadb0; --accent: #6cc3d1;
+    --gold: #e0b55a; --rule: #2a3a3f; --dayrow: #1f3035; --warn-bg: #3a2f14; --warn-ink: #f2d796; --diff: #4a3615;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #0f1719; --card: #172327; --ink: #e5ece9; --muted: #a6b8ba; --faint: #9aadb0; --accent: #6cc3d1;
+  --gold: #e0b55a; --rule: #2a3a3f; --dayrow: #1f3035; --warn-bg: #3a2f14; --warn-ink: #f2d796; --diff: #4a3615;
+  color-scheme: dark;
+}
+html { font-size: 16px; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--body); line-height: 1.4; }
+main { max-width: 72rem; margin: 0 auto; padding: 0 12px 3rem; }
+a { color: var(--accent); }
+.ml { font-family: var(--ml); }
+.tr { font-size: 0.85em; color: var(--muted, #666); }
+button, select, input { font: inherit; color: var(--ink); }
+button { background: var(--card); border: 1px solid var(--rule); border-radius: 8px; padding: 0.45rem 0.7rem; min-height: 2.5rem; cursor: pointer; }
+select, input[type="number"] { background: var(--card); border: 1px solid var(--rule); border-radius: 8px; padding: 0.4rem 0.5rem; min-height: 2.5rem; }
+input[type="number"] { width: 6.5rem; }
+input[aria-invalid="true"] { border-color: var(--warn-ink); background: var(--warn-bg); }
+.top { display: flex; align-items: baseline; gap: 0.8rem; flex-wrap: wrap; padding: 0.6rem 0 0.3rem; }
+.top h1 { font-family: var(--display); font-size: 1.15rem; margin: 0; }
+nav { display: flex; gap: 0.2rem; flex-wrap: wrap; font-size: 0.9rem; }
+nav a { text-decoration: none; color: var(--muted); padding: 0.25rem 0.55rem; border-radius: 99px; }
+nav a[aria-current="page"] { background: var(--accent); color: var(--card); font-weight: 600; }
+.bar { position: sticky; top: 0; z-index: 30; background: var(--paper); padding: 0.4rem 0; display: flex; gap: 0.35rem; align-items: center; border-bottom: 1px solid var(--rule); }
+.bar .date { flex: 1; font-weight: 700; font-family: var(--display); font-size: 1.05rem; text-align: left; display: flex; justify-content: space-between; align-items: center; }
+.bar .date small { font-family: var(--body); font-weight: 400; color: var(--muted); font-size: 0.85rem; margin-left: 0.35rem; }
+.icon { min-width: 2.6rem; padding: 0.4rem; font-size: 1.1rem; }
+a.icon { display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; min-height: 2.5rem; background: var(--card); border: 1px solid var(--rule); border-radius: 8px; color: var(--ink); text-decoration: none; }
+.seg { display: inline-flex; border: 1px solid var(--rule); border-radius: 8px; overflow: hidden; }
+.seg button { border: 0; border-radius: 0; padding: 0.4rem 0.6rem; }
+.seg button[aria-pressed="true"] { background: var(--accent); color: var(--card); font-weight: 600; }
+.chips { display: flex; flex-wrap: wrap; gap: 0.3rem; padding: 0.35rem 0 0; }
+.chip { font-size: 0.78rem; border: 1px solid var(--gold); color: var(--gold); border-radius: 99px; padding: 0.05rem 0.25rem 0.05rem 0.55rem; display: inline-flex; gap: 0.2rem; align-items: center; }
+.chip button { min-height: 1.8rem; min-width: 1.8rem; border: 0; padding: 0 0.3rem; background: transparent; color: inherit; }
+.panel { background: var(--card); border: 1px solid var(--rule); border-radius: 12px; padding: 0.8rem; margin-top: 0.5rem; box-shadow: 0 6px 24px rgba(0,0,0,0.08); display: grid; gap: 0.7rem; }
+.panel h3 { margin: 0; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+.grp { display: flex; flex-wrap: wrap; gap: 0.5rem 0.8rem; align-items: end; }
+label.f { font-size: 0.8rem; color: var(--muted); display: grid; gap: 0.15rem; }
+.months { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.3rem; }
+.months button[aria-pressed="true"] { background: var(--accent); color: var(--card); font-weight: 600; }
+.msg { font-size: 0.85rem; color: var(--warn-ink); margin: 0; }
+.mhead { padding: 0.9rem 0 0.4rem; }
+.mhead h2 { font-family: var(--display); font-size: 1.35rem; margin: 0; }
+.eras { display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; font-size: 0.9rem; color: var(--muted); margin-top: 0.2rem; }
+.eras b { color: var(--ink); font-weight: 600; }
+.eras .chg { color: var(--gold); }
+.ctl { display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; flex-wrap: wrap; margin: 0.3rem 0 0.4rem; }
+.legend { font-size: 0.78rem; color: var(--muted); }
+.legend .sw { display: inline-block; width: 0.8rem; height: 0.8rem; background: var(--diff); border-radius: 3px; vertical-align: -1px; }
+.tw { overflow-x: auto; -webkit-overflow-scrolling: touch; border-radius: 10px; }
+table { width: 100%; border-collapse: collapse; table-layout: auto; background: var(--card); border-radius: 10px; overflow: hidden; }
+th { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); text-align: left; font-weight: 600; padding: 0.45rem 0.45rem; background: var(--card); border-bottom: 2px solid var(--rule); }
+td { vertical-align: top; padding: 0.35rem 0.45rem 0.5rem; font-size: 0.92rem; border-bottom: 1px solid var(--rule); }
+tr.dh td { background: var(--dayrow); border-bottom: 0; padding: 0.4rem 0.45rem 0.2rem; font-size: 0.85rem; }
+tr.dh a { text-decoration: none; color: inherit; display: flex; flex-wrap: wrap; gap: 0.2rem 0.7rem; align-items: baseline; }
+tr.dh .wd { font-weight: 700; }
+tr.dh .civ { font-weight: 700; }
+tr.dh .oth { color: var(--muted); }
+tr.dh .open { margin-left: auto; color: var(--accent); font-weight: 700; }
+tr.dh.today td { box-shadow: inset 3px 0 0 var(--gold); }
+td.diff { background: var(--diff); }
+.v { display: block; }
+.nw { white-space: nowrap; }
+.sp { white-space: normal; }
+.t { font-variant-numeric: tabular-nums; }
+.sp { display: block; font-size: 0.72rem; color: var(--faint); }
+.pm { display: block; font-size: 0.82rem; }
+.pm { padding: 0.05rem 0; }
+.pm + .pm { border-top: 1px dashed var(--rule); }
+.pm i { display: block; font-style: normal; font-weight: 700; color: var(--muted); font-size: 0.7rem; margin-right: 0.3rem; letter-spacing: 0.03em; }
+.sk { display: block; font-size: 0.75rem; color: var(--gold); font-weight: 600; }
+.pl { display: grid; grid-template-columns: repeat(auto-fill, minmax(7.2rem, 1fr)); gap: 0.25rem 0.6rem; }
+.pl > div { font-size: 0.85rem; padding: 0.15rem 0.3rem; border-radius: 6px; }
+.pl > div.diff { background: var(--diff); }
+.pl b { display: block; font-size: 0.7rem; color: var(--muted); font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; }
+details.yr { margin: 0.2rem 0 0.6rem; font-size: 0.88rem; }
+details.yr summary { cursor: pointer; color: var(--accent); }
+details.yr table { margin-top: 0.4rem; }
+.notes { font-size: 0.8rem; color: var(--muted); margin-top: 0.8rem; display: grid; gap: 0.25rem; }
+footer { font-size: 0.8rem; color: var(--muted); border-top: 1px solid var(--rule); margin-top: 1.2rem; padding-top: 0.6rem; }
+[hidden] { display: none !important; }
+@media (min-width: 60rem) { .pm i { display: inline; margin-right: 0.4rem; } .pl { grid-template-columns: repeat(9, 1fr); } .pl.mj { grid-template-columns: repeat(10, 1fr); } }
+.pl > div { white-space: nowrap; }
+.pl .sp { white-space: normal; }
+.pl .pm i { display: inline; margin-right: 0.3rem; }
+@media (min-width: 48rem) { table.t-cal td + td { padding-left: 0.9rem; } }
+.phone { display: none; }
+@media (max-width: 30rem) { .phone { display: block; } main { padding: 0 9px 3rem; } td { font-size: 0.86rem; padding: 0.3rem 0.3rem 0.45rem; } th { padding: 0.4rem 0.3rem; } }
+.top { justify-content: space-between; align-items: center; flex-wrap: nowrap; padding-bottom: 0; }
+.subt { margin: 0 0 0.4rem; font-family: var(--display); font-size: 0.92rem; color: var(--muted); max-width: 40rem; }
+.sizes { display: flex; gap: 0.3rem; }
+.sizes button { min-height: 2.2rem; padding: 0.2rem 0.5rem; font-size: 0.85rem; }
+nav.tabs { margin: 0.2rem 0 0.6rem; }
+.card { background: var(--card); border: 1px solid var(--rule); border-radius: 12px; padding: 0.9rem 1rem; }
+h2 { font-family: var(--display); font-size: 1.3rem; margin: 0 0 0.5rem; }
+h3.step { font-family: var(--display); font-size: 1.05rem; margin: 0 0 0.5rem; display: flex; gap: 0.5rem; align-items: center; }
+h3.step span { display: inline-grid; place-items: center; width: 1.6rem; height: 1.6rem; border-radius: 99px; background: var(--accent); color: var(--card); font-family: var(--body); font-size: 0.85rem; }
+.lead p { margin: 0 0 0.6rem; max-width: 46rem; }
+a.cta { display: inline-block; margin: 0.2rem 0.5rem 0.2rem 0; padding: 0.55rem 1rem; border-radius: 8px; background: var(--accent); color: var(--card); font-weight: 600; text-decoration: none; }
+a.cta.alt { background: transparent; color: var(--accent); border: 1px solid var(--accent); }
+.conv { display: grid; gap: 0.4rem; margin-top: 0.4rem; }
+.conv details { background: var(--card); border: 1px solid var(--rule); border-radius: 10px; padding: 0.55rem 0.8rem; }
+.conv summary { cursor: pointer; }
+.conv summary b { margin-right: 0.4rem; }
+.conv summary span { color: var(--muted); font-size: 0.9rem; }
+.conv details p { margin: 0.5rem 0 0.1rem; font-size: 0.93rem; max-width: 50rem; }
+.vhead { display: flex; justify-content: space-between; align-items: center; gap: 0.6rem; flex-wrap: wrap; padding: 0.9rem 0 0.3rem; }
+.vhead h2 { margin: 0; font-size: 1.35rem; }
+.dsub { font-size: 0.88rem; color: var(--muted); display: flex; flex-wrap: wrap; gap: 0.2rem 0.8rem; margin-bottom: 0.5rem; }
+.dsub .civ { color: var(--ink); font-weight: 700; }
+table.t-day th:first-child, table.t-day td:first-child { width: 8.5rem; }
+table.t-day td.lbl { color: var(--muted); font-size: 0.85rem; white-space: nowrap; }
+table.t-day tr.sec td { background: var(--dayrow); font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); font-weight: 600; padding: 0.3rem 0.45rem; }
+table.t-day tr.dif td:not(.lbl) { background: var(--diff); }
+table.t-day td { white-space: nowrap; }
+.acts { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0.6rem 0; }
+.find { display: grid; gap: 0.7rem; }
+.find .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(10.5rem, 1fr)); gap: 0.6rem; }
+.find .grid label.f select, .find .grid label.f input { width: 100%; }
+.find details > summary { cursor: pointer; font-family: var(--display); font-size: 1.05rem; font-weight: 700; display: flex; gap: 0.5rem; align-items: center; list-style: none; }
+.find details > summary::-webkit-details-marker { display: none; }
+.find details > summary span.n { display: inline-grid; place-items: center; width: 1.6rem; height: 1.6rem; border-radius: 99px; background: var(--accent); color: var(--card); font-family: var(--body); font-size: 0.85rem; }
+.find details > summary small { font-family: var(--body); font-weight: 400; color: var(--muted); font-size: 0.85rem; }
+.find details[open] > summary { margin-bottom: 0.6rem; }
+.opts { margin: 0.5rem 0; padding: 0.6rem 0.9rem; }
+.opts > summary { cursor: pointer; font-family: var(--display); font-size: 1.05rem; font-weight: 700; }
+.opts > summary small { font-family: var(--body); font-weight: 400; color: var(--muted); font-size: 0.82rem; margin-left: 0.3rem; }
+.opts .optsbody { display: grid; gap: 0.7rem; margin-top: 0.6rem; }
+.opts h3 { margin: 0; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+.go { display: flex; gap: 0.5rem; flex-wrap: wrap; align-items: center; }
+.go .primary, button.primary { background: var(--accent); color: var(--card); border-color: var(--accent); font-weight: 600; }
+.results { display: grid; gap: 0.4rem; }
+.res { background: var(--card); border: 1px solid var(--rule); border-radius: 10px; padding: 0.5rem 0.7rem; font-size: 0.92rem; }
+.res a { font-weight: 700; text-decoration: none; }
+.mks { display: flex; flex-wrap: wrap; gap: 0.3rem; margin-top: 0.25rem; }
+.mk { font-size: 0.78rem; padding: 0.05rem 0.45rem; border-radius: 99px; border: 1px solid var(--rule); }
+.mk.ok { background: var(--accent); color: var(--card); border-color: var(--accent); }
+.mk.no { background: var(--warn-bg); color: var(--warn-ink); }
+.mk.na { color: var(--faint); }
+.find details.span > summary { display: block; cursor: pointer; font-family: var(--body); font-size: 0.92rem; font-weight: 400; margin: 0; }
+.find details.span > summary::before { content: "▸ "; color: var(--accent); }
+.find details.span[open] > summary::before { content: "▾ "; }
+details.span .days { display: grid; gap: 0.4rem; margin-top: 0.5rem; }
+details.span .spmore { justify-self: start; }
+.about { display: grid; gap: 0.7rem; }
+.about dl { margin: 0; display: grid; grid-template-columns: max-content 1fr; gap: 0.4rem 1rem; font-size: 0.93rem; }
+.about dt { font-weight: 700; }
+.about dd { margin: 0; }
+.about ol.authors { margin: 0; padding-left: 1.3rem; }
+.about h3 { font-family: var(--display); font-size: 1.05rem; margin: 0.4rem 0 0; }
+.about button.cpy { min-height: 1.9rem; padding: 0.1rem 0.5rem; font-size: 0.8rem; margin-left: 0.3rem; }
+.about details ul { margin: 0.3rem 0 0; padding-left: 1.2rem; }
+.conv ul.refs { margin: 0.4rem 0 0.6rem; padding-left: 1.2rem; font-size: 0.92em; }
+.conv ul.refs li { margin: 0.2rem 0; }
+.prov { font-size: 0.75rem; color: var(--faint); margin-top: 0.4rem; }
+@media (max-width: 30rem) { .about dl { grid-template-columns: 1fr; } .about dd { margin-bottom: 0.4rem; } }
+table.t-day td.lbl, table.t-day th:first-child { position: sticky; left: 0; background: var(--card); z-index: 1; box-shadow: 1px 0 0 var(--rule); }
+table.t-day tr.sec td { position: static; }
+@media print { nav.tabs, .bar, .chips, .panel, .opts, .seg, .sizes, .acts, footer, .ctl .legend { display: none !important; } body { background: #fff; } .tw { overflow: visible; } tr.dh a .open { display: none; } }
+/* ---- the working almanac (5 Nov 2026) ---- */
+.top h1 { font-size: 1.1rem; }
+.ctas { margin: 0.1rem 0 0.8rem; }
+.bar .seg { margin-left: 0.15rem; }
+@media (max-width: 30rem) { .bar .date small { display: none; } }
+@media (min-width: 48rem) { .bar .date { flex: 0 1 19rem; } .bar .seg { margin-left: auto; } }
+.bar .seg button { min-height: 2.5rem; }
+#opts { margin: 0.45rem 0 0.15rem; padding: 0.4rem 0.75rem; border-radius: 10px; }
+#opts > summary { list-style: none; display: flex; align-items: baseline; gap: 0.45rem; font-family: var(--body); font-size: 0.92rem; font-weight: 400; }
+#opts > summary::-webkit-details-marker { display: none; }
+#opts > summary .ok { font-weight: 700; }
+#opts > summary small { flex: 1; margin: 0; font-size: 0.86rem; min-width: 0; }
+#opts .chg::after { content: "Change"; color: var(--accent); font-weight: 700; }
+#opts[open] .chg::after { content: "Close"; }
+#opts[open] > summary { margin-bottom: 0.2rem; }
+.vhead { padding: 0.7rem 0 0.2rem; }
+.ctl { margin: 0.5rem 0 0.25rem; }
+.seg.tabsw { border: 0; border-radius: 0; border-bottom: 1px solid var(--rule); display: flex; gap: 1.3rem; width: 100%; overflow: visible; }
+.seg.tabsw button { background: none; padding: 0.35rem 0.1rem; min-height: 2.3rem; color: var(--muted); }
+.seg.tabsw button[aria-pressed="true"] { background: none; color: var(--ink); font-weight: 700; box-shadow: inset 0 -3px 0 var(--accent); }
+.keyl { margin: 0 0 0.5rem; display: flex; flex-wrap: wrap; gap: 0.15rem 0.8rem; }
+/* the month on a phone: each day a card, each element on its own line with its name */
+@media (max-width: 47.99rem) {
+  #tablewrap .tw { overflow: visible; }
+  table.t-cal, table.t-cal tbody { display: block; background: none; border-radius: 0; overflow: visible; }
+  table.t-cal thead { display: none; }
+  table.t-cal tr.dh { display: block; margin-top: 0.65rem; }
+  table.t-cal tr.dh td { display: block; border: 1px solid var(--rule); border-bottom: 0; border-radius: 10px 10px 0 0; padding: 0.45rem 0.6rem 0.35rem; font-size: 0.88rem; }
+  table.t-cal tr.db { display: block; background: var(--card); border: 1px solid var(--rule); border-top: 0; border-radius: 0 0 10px 10px; overflow: hidden; }
+  table.t-cal tr.db td { display: block; position: relative; padding: 0.4rem 0.6rem 0.45rem 6.4rem; min-height: 2rem; }
+  table.t-cal tr.db td:last-child { border-bottom: 0; }
+  table.t-cal tr.db td::before { content: attr(data-l); position: absolute; left: 0.6rem; top: 0.45rem; width: 5.5rem; color: var(--muted); font-size: 0.78rem; line-height: 1.25; }
+  table.t-cal tr.db td + td { padding-left: 6.4rem; }
+}
+/* the month on a wide screen: the calendar beside the chosen day */
+@media (min-width: 64rem) {
+  main { max-width: 86rem; padding: 0 20px 3rem; }
+  .split.on { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: 1rem; align-items: start; }
+  .mside { position: sticky; top: 3.7rem; max-height: calc(100vh - 4.4rem); overflow: auto; background: var(--card); border: 1px solid var(--accent); border-radius: 12px; padding: 0.8rem 0.9rem; }
+  .mside .shead { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0.3rem 0.8rem; }
+  .mside .shead .cta { margin: 0; padding: 0.3rem 0.7rem; font-size: 0.9rem; }
+  .mside .stitle { font-family: var(--display); font-size: 1.15rem; margin: 0 0 0.2rem; }
+  .mside .dsub { margin-bottom: 0.3rem; }
+  .split.on tr.dh.sel td { box-shadow: inset 4px 0 0 var(--accent); background: var(--dayrow); }
+  .split.on tr.db.sel td:first-child { box-shadow: inset 4px 0 0 var(--accent); }
+  .pl, .pl.mj { grid-template-columns: repeat(auto-fill, minmax(10.5rem, 1fr)); }
+}
+/* the day: one card per element (a phone and the panel beside the month), or the table of every method */
+.dcards { display: grid; gap: 0.45rem; }
+.dcards .ckeys { margin: 0; }
+.dcards .csec { font-family: var(--body); font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); margin: 0.5rem 0 0; }
+.ec { background: var(--card); border: 1px solid var(--rule); border-radius: 10px; padding: 0.4rem 0.7rem 0.45rem; display: grid; grid-template-columns: 6.4rem minmax(0, 1fr); column-gap: 0.5rem; align-items: baseline; }
+.dcards { gap: 0.3rem; }
+.mside .ec { background: var(--paper); }
+.ec.dif { background: var(--diff); border-color: var(--diff); }
+.ec .k { font-size: 0.8rem; color: var(--muted); font-weight: 600; }
+.ec .v1 { font-size: 1rem; }
+.ec .vg { display: grid; grid-template-columns: 2.6rem minmax(0, 1fr); gap: 0.4rem; font-size: 0.93rem; padding: 0.06rem 0; }
+.ec .vg i { font-style: normal; font-weight: 700; color: var(--accent); font-size: 0.8rem; letter-spacing: 0.04em; padding-top: 0.08rem; }
+#dayview .t-day { display: none; }
+#dayview.astable .t-day { display: table; }
+#dayview.astable .dcards { display: none; }
+.dtog { margin: 0.2rem 0 0.5rem; }
+#dayview .tcue { display: none; }
+#dayview.astable .tcue { display: block; margin: 0 0 0.4rem; }
+@media (min-width: 48rem) {
+  #dayview .dcards { display: none; }
+  #dayview .t-day { display: table; }
+  .dtog, #dayview .tcue, #dayview.astable .tcue { display: none; }
+}
+/* Find a day: the form, then Search with its message, kept in view; on a wide screen the results beside the form */
+.find .fform, .find .fres { display: grid; gap: 0.7rem; min-width: 0; align-content: start; }
+.find details > summary { flex-wrap: wrap; row-gap: 0.05rem; }
+.find details.card > summary::before { content: "▸"; color: var(--accent); font-size: 0.9em; width: 0.9rem; }
+.find details.card[open] > summary::before { content: "▾"; }
+.find details.card > summary small { padding-left: 1.4rem; }
+html { scroll-padding-bottom: calc(var(--dockh, 6rem) + 0.75rem); }
+@media (max-width: 40rem) { .find .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.find details > summary small { flex-basis: 100%; }
+.find .dock { position: sticky; bottom: 0; z-index: 20; background: var(--paper); padding: 0.4rem 0 0.5rem; border-top: 1px solid var(--rule); box-shadow: 0 -6px 12px -8px rgba(0,0,0,0.25); display: grid; gap: 0.4rem; }
+.find .fform { padding-bottom: 0.5rem; }
+.find .dock .go button { min-width: 6rem; }
+#q-msg { color: var(--ink); background: var(--card); border: 1px solid var(--rule); border-left: 4px solid var(--accent); border-radius: 8px; padding: 0.45rem 0.7rem; font-size: 0.9rem; }
+#q-msg:empty { display: none; }
+@media (min-width: 64rem) {
+  .find { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); align-items: start; column-gap: 1.3rem; }
+  .find .fform { grid-column: 1; grid-row: 1 / span 2; }
+  .find .dock { grid-column: 2; grid-row: 1; position: sticky; top: 0.5rem; bottom: auto; border: 1px solid var(--rule); border-radius: 12px; background: var(--card); padding: 0.8rem; box-shadow: none; }
+  html { scroll-padding-bottom: 0; }
+  .find .fres { grid-column: 2; grid-row: 2; }
+}
+</style>
+</head>
+<body>
+<main>
+  <div class="top">
+    <h1>Kerala Historical Ephemeris</h1>
+    <div class="sizes" aria-label="Text size"><button id="smaller" type="button" aria-label="Smaller text">A−</button><button id="larger" type="button" aria-label="Larger text">A+</button></div>
+  </div>
+  <p class="subt" id="subt">Daily calendar elements and planetary positions from traditional Indian and modern astronomy, 500–2025 CE</p>
+  <nav class="tabs" aria-label="Pages">
+    <a href="#home" id="t-home">Home</a>
+    <a href="#month" id="t-cal">Calendar</a>
+    <a href="#find" id="t-find">Find a day</a>
+    <a href="#about" id="t-about">About and cite</a>
+  </nav>
+
+  <!-- Home -->
+  <section id="v-home" hidden>
+    <p class="ctas"><a class="cta" href="#month">Open the calendar ›</a><a class="cta alt" href="#find">Find a day ›</a></p>
+    <div class="card lead">
+      <h2>Scope and use</h2>
+      <p>The Kerala Historical Ephemeris tabulates the Kollam-era solar calendar of Kerala and the planetary positions day by day from 500 to 2025 CE, for Thrissur, Kozhikode and Thiruvananthapuram. Each day's entry gives the weekday, the Kali, Śaka and Kollam years (see Era years), the solar month and day, the nakṣatra and tithi with the times they end, sunrise and sunset, each saṅkrānti (the Sun's entry into a rāśi) with its time, and the places of the nine grahas (see Terms). The astronomy is computed by the jyotirganita library, by four methods shown side by side: the Parahita, Āryabhaṭīya and Sūrya-siddhānta reckonings of traditional Indian astronomy, and modern astronomy. Where the methods differ in a calendar element or in a planet's rāśi, the month view shades the cell; times and degrees can differ without shading (see Agreement between methods), and agreement between methods is not an accuracy bound.</p>
+      <p>The tables serve to read or check a date in a record: open a month, go to a date in any reckoning, or find the days that fit what a record states. The figures hold under the conventions set out below. A record may count its years, its days or the start of its month differently, so read the conventions before relying on a date; which conventions a record follows must be judged from the record itself.</p>
+    </div>
+    <h2 style="margin-top:1.1rem">Conventions</h2>
+    <p class="legend" style="margin:0">Tap or click a line for the full text.</p>
+    <div class="conv">
+<details><summary><b>Computed by jyotirganita</b><span>The astronomy is computed by jyotirganita; the page only applies the calendar and display options chosen.</span></summary><p>The site displays the results of <a href="https://github.com/thomas-mathew-lab/jyotirganita">jyotirganita</a> <span class="engv"></span>, cited under Works cited; please cite it beside this ephemeris. Some procedure readings of the three text methods, Haridatta's correction, the month-start rules and the Malayalam name table are among the readings the library marks provisional. Computation and checking are described in the documentation of the release cited. Agreement with the library is not evidence that a date in a record is historically correct.</p></details>
+<details><summary><b>Terms</b><span>Nakṣatra, tithi, pakṣa, rāśi, saṅkrānti and the nine grahas.</span></summary><p>A rāśi is one of twelve signs of 30° each, counted sidereally from a fixed starting point among the stars. A nakṣatra is one of 27 equal divisions of that circle; the nakṣatra of a moment is the one the Moon is in. A tithi is one of the 30 parts of the lunar month, each the time in which the Moon gains 12° on the Sun. A pakṣa is half a lunar month: Shukla, the bright half, tithis 1–15 from new moon to full moon; Krishna, the dark half, written here as Krishna 1–15. A saṅkrānti is the Sun's entry into a rāśi; the solar month is its time in one. The nine grahas are the Sun, Moon, Mars, Mercury, Jupiter, Venus, Saturn, Rāhu (the Moon's ascending node) and Ketu (the opposite point).</p></details>
+<details><summary><b>Period covered</b><span>500 to 2025 CE.</span></summary><p>Sūrya-siddhānta days before 570 CE and Parahita days before 684 CE are marked “before text”: their rules are run backwards before the dates the engine takes for those texts, which are its inferences from the editions, not stated years of composition. These are computational markers, not evidence of historical use. Absence of the marker does not establish that a method was used for a record.</p></details>
+<details><summary><b>Not given</b><span>Yoga, karaṇa, the Hijra year, eclipses, the lunar month (including adhika and kṣaya months), and the 60-year cycle.</span></summary><p>None of these is computed or shown. A tithi's pakṣa is given with the tithi.</p></details>
+<details><summary><b>Methods</b><span>Parahita, Āryabhaṭīya, Sūrya-siddhānta and modern astronomy, side by side.</span></summary><p><b>Āryabhaṭīya</b>: Āryabhaṭa's text of 499 CE, with procedures from Bhāskara I's <em>Mahābhāskarīya</em> and <em>Laghubhāskarīya</em>. <b>Parahita</b>: the Āryabhaṭīya with Haridatta's śakābda correction. <b>Sūrya-siddhānta</b>: the text as Burgess translates it (1860), checked against Hall and Bāpū Deva's edition (1859). <b>Modern</b>: the sky as computed today using JPL DE441, not the practice of any almanac. Its ΔT (the difference between uniform time and the time kept by the Earth's rotation) is from the model of Stephenson et al. (2016) up to <span class="dt-year-1"></span> (the model's table ends on <span id="t-dt-end"></span>) and from the observed IERS values from 1 January <span class="dt-year"></span>; at the change the two differ by <span class="dt-diff"></span> seconds.</p></details>
+<details><summary><b>Agreement between methods</b><span>Shading marks different calendar elements or planetary rāśis; unshaded times and degrees can still differ.</span></summary><p>P is Parahita, Ā is Āryabhaṭīya, S is Sūrya-siddhānta and M is Modern; shortened names are Parahita, Ārya, Sūrya and Modern. Where values agree, the month view shows the primary method's times and planetary place: Parahita unless changed in the options. Grey lines give the other methods' time differences; zero differences are omitted. Where values disagree, the shaded cell groups them by value, with method letters. The times shown for a group are its first method's; the grey line gives the group's other methods' differences from them. Where a cell holds two times (two endings, or sunrise and sunset), the differences are given in the same order. The day view gives every method's value in full.</p><p>Planets are shaded only for different rāśis; otherwise the grey line gives the greatest longitude difference from the place shown. Shading concerns only the displayed methods and does not show every uncertainty near a boundary. Displayed precision is not an accuracy bound.</p></details>
+<details><summary><b>Calendar dates</b><span>Julian to 2 September 1752; Gregorian from 14 September 1752.</span></summary><p>This is the site's convention, not a determination of a record's calendar. Each row gives both dates: the site's civil date in bold, the other in grey with its calendar named. Gregorian dates before 15 October 1582 are marked proleptic. Years run from 1 January to 31 December in the applicable calendar; 1752 is short. Years are CE except the Kali epoch, which is labelled BCE.</p></details>
+<details><summary><b>Era years</b><span>Kali and Śaka years elapsed, Kollam current, by default; options can change this.</span></summary><p>Elapsed means years completed; current means the year running, one more. Here Kollam year 0 begins on <span class="kepoch"></span>, year 1 in 825; no Kollam year below 0 is shown. Pillai (1922, Vol. 5, Preface) and Sewell and Dikshit (1896, Art. 71) describe Kollam years as current; neither establishes the engine's choice to label the opening year 0. Check a record's numbering before entering its year.</p><p>Kali and Śaka years start at the method's Meṣa (Medam) saṅkrānti, with the month-start rule deciding the day. Kollam starts at Siṃha (Chingam), or at Kanyā (Kanni) by option; with Kanyā, Siṃha belongs to the preceding year. The geographical and chronological limits of “south” and “north” are not established here: choose from evidence about the record. Options can make every era elapsed or every era current; search, Go to a date and column headings follow.</p><details><summary><b>The epoch in detail</b><span>Opening dates, elapsed labels and days before the era.</span></summary><p>The adopted epoch, <span class="kepoch"></span>, is Gislén's (2018), Siṃha 1 in the three text methods. Modern Siṃha 1 is 27 July 824 (28 July with the next-day rule), so modern year 0 opens in Karkaṭa (Karkidakam). With Kanyā start, year 0 begins on <span id="t-kanya-epoch"></span>, Kanyā 1 in the text methods and the day Sarma (1996, p. 93) gives as the commencement of the era; adopting it as the Kanyā epoch is the engine's inference. Earlier days are before the Kollam era; modern year 0 includes the last Siṃha days before its Kanyā 1.</p><p>With all years elapsed, subtract one: the year from 825 is 0, and the year before it, the engine's year 0, is labelled “epoch year (before year 1)”. It has no number to enter: use a Kali or Śaka year or a CE date.</p><p>Before the era, solar month and day remain available, with “before the Kollam era” replacing the year. Kali or Śaka month-and-day lookup and month/day searches still work. A required Kollam year excludes these days, except when permitted misses allow that condition to fail.</p></details></details>
+<details><summary><b>Kali day</b><span>Civil days from Friday 18 February 3102 BCE (Julian), day 0 by default.</span></summary><p>The day-1 option raises every number by one; search and Go to a date follow it. The number labels the same dated row in every method, but the attached sunrise interval depends on the method.</p></details>
+<details><summary><b>Solar month start (day 1)</b><span>Aparāhṇa by default; next day or before sunset (Tamil) by option.</span></summary><p>All three rules are provisional; the next-day option is unconfirmed. The option names say what each rule is in a few words, not its exact test: use the displayed solar date as the engine's result, not as something to recompute from the names. The option changes the Kollam month and day and, at year starts, the era years; nothing else.</p></details>
+<details><summary><b>Day</b><span>Sunrise to sunrise; tithi and nakṣatra at sunrise, with their ending times.</span></summary><p>Each method's day begins at its sunrise on the printed Julian/Gregorian date and continues past midnight to its next sunrise. Judge a record's own day convention separately. The listed tithi and nakṣatra are current at the starting sunrise. A second ending before the next sunrise (kṣaya) is listed underneath. An element current at neither sunrise may instead be listed as skipped, without a time; see Seams and skipped elements.</p></details>
+<details><summary><b>Sunrise</b><span>Each method's own sunrise at the chosen place.</span></summary><p>Traditional methods use their own sunrise rules. Modern sunrise is when the Sun's centre reaches the horizon, without refraction. The results are for the place chosen; their fit to a record from elsewhere is not established, especially at sunrise or month-start boundaries. No offset from the sunrise of the <em>Indian Astronomical Ephemeris</em> is established here. If an almanac's sunrise is earlier, an event between the two sunrises belongs to the preceding interval here and the following one there. Compare using the chosen method's sunrise; a modern-method comparison says nothing about the traditional methods.</p></details>
+<details><summary><b>Time</b><span>Local mean time by default; official clock or nāḻikā by option.</span></summary><p>Clock times are local mean time (LMT) at the place (<span id="t-lon"></span>), rounded to the nearest minute. Judge a record's clock from the record. Times past 24:00 are after midnight and before the next sunrise unless marked “after next sunrise”. A tithi or nakṣatra current at two sunrises (vṛddhi) ends after the next sunrise and appears again the next day. On seam days the seam flag replaces that mark. Rounding can put an event within a minute of sunrise on either side of it.</p><p>The official-clock option uses the engine's time-standard records. <span id="t-civil"></span> Historical use of these clocks by Kerala records or almanacs is not established here. The day view names each day's clock; the month view names it in the heading and when it changes. After official midnight, the next date's clock applies. Displayed times can be a minute off the exact clock time rounded.</p><p>One nāḻikā is 24 minutes; one vināḻikā is 24 seconds. Counts run from the method's sunrise, except sunrise itself, counted from a midnight whose time standard is unidentified here; that count cannot be converted to clock time from this page. Counts are rounded to the nearest vināḻikā. The clock option does not apply; differences between methods compare these counts.</p></details>
+<details><summary><b>Saṅkrānti</b><span>The Sun's entry into a rāśi, by each method, with its time.</span></summary><p>Shown on the sunrise-to-sunrise day containing it. The month begins that day or the next, according to the solar-month rule.</p></details>
+<details><summary><b>Planets</b><span>True sidereal places at sunrise; mean Jupiter also for the three text methods.</span></summary><p>Places are in rāśi, degrees and minutes completed: cut, not rounded. Whether period almanacs gave true or mean places is not established here. Text methods use their own fixed starting points; modern uses the engine's Lahiri ayanāṃśa setting, not checked against the <em>Indian Astronomical Ephemeris</em> here. Rāhu is each method's ascending node (modern: mean node); Ketu is opposite.</p><p>Mean Jupiter is the method's mean longitude before the corrections giving its true place, in the same units. Parahita and Āryabhaṭīya use the place's mean sunrise, not the instant used for their true planets; Sūrya-siddhānta uses its own computed sunrise. How much this changes the longitude is not worked out here: near a rāśi boundary, do not assume the rāśi is unchanged.</p><p>Parahita's mean already includes Haridatta's correction, so it stands behind the Āryabhaṭīya's by about 1° in 825, 2° in 1100 and 5° in 2025; the correction changes yearly at the engine's mean Meṣa saṅkrānti. Before the mean Meṣa saṅkrānti of 522 CE it is counted backwards: Parahita's mean Jupiter stands ahead of Āryabhaṭīya's; these days carry the “before text” mark in the day view. Pillai (1911, §105) describes a “mean-sign system” of naming Jupiter's rāśi, met with in Travancore inscriptions. The modern dataset provides no mean planetary positions.</p></details>
+<details><summary><b>Seams and skipped elements</b><span>Traditional-method ending times can disagree with the element at the next sunrise.</span></summary><p>In the traditional methods the ending times of a tithi or nakṣatra can disagree with the element found at the next sunrise. <span id="m-seam"></span> These days are marked as seams; take their ending times as approximate. The day view lists the flag; the month view shows ≈ with the method's letter. A related case has an element current at neither sunrise (kṣaya), but its computed ending at or after the next sunrise. It is listed as skipped, without a time.</p></details>
+<details><summary><b>Names</b><span>Malayalam script and plain roman spelling, side by side.</span></summary><p>Solar months and planetary rāśis use Malayalam month names: ചിങ്ങം Chingam is the month the Sun spends in Siṃha. Nakṣatras and tithis use Malayalam names; weekdays have Malayalam and English names. Pakṣa is Shukla (Shu) or Krishna (Kri). The library's Malayalam name table is provisional.</p></details>
+<details><summary><b>Works cited</b><span>References for the conventions and methods.</span></summary><ul class="refs">
+<li>Āryabhaṭa. (1976). <em>Āryabhaṭīya</em> (K. S. Shukla &amp; K. V. Sarma, Eds. &amp; Trans.). Indian National Science Academy.</li>
+<li>Bhāskara I. (1960). <em>Mahābhāskarīya</em> (K. S. Shukla, Ed. &amp; Trans.; Hindu Astronomical and Mathematical Texts Series 3). Lucknow University.</li>
+<li>Bhāskara I. (1963). <em>Laghubhāskarīya</em> (K. S. Shukla, Ed. &amp; Trans.; Hindu Astronomical and Mathematical Texts Series 4). Lucknow University.</li>
+<li>Burgess, E. (1860). Translation of the Sûrya-Siddhânta, a text-book of Hindu astronomy; with notes, and an appendix. <em>Journal of the American Oriental Society</em>, <em>6</em>, 141–498.</li>
+<li>Gislén, L. (2018). On the epoch of the Kollam era. <em>Journal of Astronomical History and Heritage</em>, <em>21</em>(2–3), 134. <a href="https://doi.org/10.3724/SP.J.1440-2807.2018.02.03">https://doi.org/10.3724/SP.J.1440-2807.2018.02.03</a></li>
+<li>Hall, F., &amp; Bāpū Deva Śāstrin (Eds.). (1859). <em>The Súrya-siddhánta: An antient system of Hindu astronomy, with Ranganátha's exposition, the Gúdhártha-prakáśaka</em> (Bibliotheca Indica). Asiatic Society of Bengal.</li>
+<li>International Earth Rotation and Reference Systems Service. (n.d.). <em>EOP 20 C04 daily series of Earth orientation parameters (UT1−UTC)</em> [Data set]. Series to <span class="iers-end"></span>.</li>
+<li>Jet Propulsion Laboratory. (2021). <em>DE441 planetary and lunar ephemeris</em> [Data set].</li>
+<li>Mathew, T. (<span id="engyear"></span>). <em>jyotirganita: A Python library for traditional and modern Indian calendrical astronomy</em> (Version <span class="engv"></span>) [Computer software]. Zenodo. <a id="engdoi" href=""></a></li>
+<li>Pillai, L. D. S. (1911). <em>Indian chronology (solar, lunar and planetary)</em>.</li>
+<li>Pillai, L. D. S. (1922). <em>An Indian ephemeris, A.D. 700 to A.D. 1799</em> (Vols. 1–7). Government Press.</li>
+<li>Positional Astronomy Centre, India Meteorological Department. (n.d.). <em>The Indian astronomical ephemeris</em> [Annual]. Government of India.</li>
+<li>Sarma, K. V. (1996). Kollam era. <em>Indian Journal of History of Science</em>, <em>31</em>(1), 93–99.</li>
+<li>Sewell, R., &amp; Dikshit, S. B. (1896). <em>The Indian calendar</em>. Swan Sonnenschein.</li>
+<li>Stephenson, F. R., Morrison, L. V., &amp; Hohenkerk, C. Y. (2016). Measurement of the Earth's rotation: 720 BC to AD 2015. <em>Proceedings of the Royal Society A</em>, <em>472</em>(2196), Article 20160404. <a href="https://doi.org/10.1098/rspa.2016.0404">https://doi.org/10.1098/rspa.2016.0404</a></li>
+</ul></details>
+    </div>
+  </section>
+
+  <!-- Calendar -->
+  <section id="v-cal" hidden>
+    <div class="bar" id="bar">
+      <button class="icon" id="prev" type="button" aria-label="Previous">‹</button>
+      <button class="date" id="datebtn" type="button" aria-expanded="false" aria-controls="picker"><span id="datetxt"></span><span aria-hidden="true">▾</span></button>
+      <button class="icon" id="next" type="button" aria-label="Next">›</button>
+      <div class="seg" role="group" aria-label="Show"><button type="button" id="vmonth" aria-pressed="true">Month</button><button type="button" id="vday" aria-pressed="false">Day</button></div>
+    </div>
+    <details class="card opts" id="opts"><summary><span class="ok">Options</span> <small id="optsum"></small> <span class="chg" aria-hidden="true"></span></summary>
+      <div class="optsbody">
+      <h3>Display</h3>
+      <div class="grp">
+        <label class="f" for="s-times">Time unit<select id="s-times"><option value="clock">Clock</option><option value="nalika">Nāḻikā</option></select></label>
+        <label class="f" for="s-clock">Clock<select id="s-clock"><option value="lmt">Local mean time</option><option value="civil">Official clock of the date</option></select></label>
+      </div>
+      <h3>Reckoning</h3>
+      <div class="grp">
+        <label class="f" for="s-rule">Solar month starts<select id="s-rule"><option value="aparahna_parts">Aparāhṇa rule (3/5 of daytime)</option><option value="following_day">Next day</option><option value="sunset">Before sunset (Tamil)</option></select></label>
+        <label class="f" for="s-years">Era years<select id="s-years"><option value="usual">As usually quoted</option><option value="elapsed">All elapsed</option><option value="current">All current</option></select></label>
+        <label class="f" for="s-kday">Kali day<select id="s-kday"><option value="0">Epoch day = 0</option><option value="1">Epoch day = 1</option></select></label>
+        <label class="f" for="s-kstart">Kollam year from<select id="s-kstart"><option value="simha">ചിങ്ങം Chingam (south)</option><option value="kanya">കന്നി Kanni (north)</option></select></label>
+      </div>
+      <h3>Place and methods</h3>
+      <div class="grp">
+        <label class="f" for="s-place">Place<select id="s-place"><option value="thrissur">Thrissur</option><option value="kozhikode">Kozhikode</option><option value="thiruvananthapuram">Thiruvananthapuram</option></select></label>
+        <label class="f" for="s-main">Primary method<select id="s-main"></select></label>
+      </div>
+      <div class="grp" id="s-methods"></div>
+      <p class="legend" style="margin:0">These options apply to the calendar, Go to a date and Find a day. The page remembers them on this device, and a link to a month or a day carries them; a search is not kept in a link.</p>
+    </div>
+    </details>
+    <div class="chips" id="chips"></div>
+
+    <section class="panel" id="picker" hidden aria-label="Choose a month or a date">
+      <h3>Year and month</h3>
+      <div class="grp">
+        <button type="button" id="py-" aria-label="Previous year">«</button>
+        <label class="f" for="py">Year (CE)<input id="py" type="number" inputmode="numeric"></label>
+        <button type="button" id="py+" aria-label="Next year">»</button>
+      </div>
+      <div class="months" id="pmonths"></div>
+      <h3>Or go to a date</h3>
+      <div class="grp">
+        <label class="f" for="gcal">Reckoning<select id="gcal"><option value="kollam">Kollam</option><option value="saka">Śaka</option><option value="kali">Kali</option><option value="kaliday">Kali day</option><option value="julian">Julian</option><option value="gregorian">Gregorian</option></select></label>
+        <label class="f" for="gy"><span id="gylab">Year</span><input id="gy" type="number" inputmode="numeric"></label>
+        <label class="f" for="gm" id="gmwrap">Month<select id="gm"></select></label>
+        <label class="f" for="gd" id="gdwrap">Day<input id="gd" type="number" inputmode="numeric" style="width:4.5rem"></label>
+        <button type="button" id="ggo" class="primary">Go</button>
+      </div>
+      <p class="legend" style="margin:0">A Kollam, Śaka or Kali date is read in this site's solar reckoning and looked up in every method shown, with the month-start rule chosen; if the methods put it on different days, the day view says so. Lunar dates and dates using another year start require separate interpretation before entry.</p>
+      <p class="msg" id="pmsg" role="status"></p>
+    </section>
+
+
+    <div class="vhead">
+      <h2 id="vtitle"></h2>
+    </div>
+    <p class="msg" id="ymsg" role="status"></p>
+
+    <div id="monthview">
+      <div class="eras" id="eras"></div>
+      <details class="yr" id="yrsk"><summary>Saṅkrāntis of the year</summary><div id="yrsktab"></div></details>
+      <div class="ctl">
+        <div class="seg tabsw" role="group" aria-label="Columns"><button type="button" id="c-cal" aria-pressed="true">Calendar</button><button type="button" id="c-pl" aria-pressed="false">Planets</button></div>
+      </div>
+      <p class="legend keyl"><span>One value: the methods agree on the element (times may differ) · <span class="sw"></span> methods differ</span> <span id="keys"></span></p>
+      <div class="split" id="split"><div id="tablewrap"></div><aside class="mside" id="mside" hidden aria-label="The chosen day"></aside></div>
+    </div>
+
+    <div id="dayview" hidden>
+      <div class="dsub" id="dsub"></div>
+      <div class="dtog"><button type="button" id="dtable" aria-pressed="false">Compare all methods as a table</button></div>
+      <p class="legend phone tcue">On a narrow screen the table scrolls sideways for the other methods.</p>
+      <div class="tw" id="daywrap"></div>
+      <div class="acts">
+        <button type="button" id="dprev">‹ Previous day</button>
+        <button type="button" id="dnext">Next day ›</button>
+        <button type="button" id="dlink">Copy link</button>
+      </div>
+    </div>
+    <div class="notes" id="notes"></div>
+  </section>
+
+  <!-- Find a day -->
+  <section id="v-find" class="find" hidden>
+    <div class="fform">
+    <div class="card lead" style="padding-bottom:0.5rem">
+      <h2>Find a day</h2>
+      <p>Give what a record states and leave the rest empty; besides From and To, give at least one condition. The search covers the whole period unless you give From and To years. Each day found is listed once, with a mark for each method.</p>
+    </div>
+    <details class="card" open><summary>What the record says <small>Kollam month and day, weekday, nakṣatra, tithi</small></summary>
+      <div class="grid">
+        <label class="f" for="q-km">Kollam (solar) month<select id="q-km"></select></label>
+        <label class="f" for="q-kd">Day of month<input id="q-kd" type="number" inputmode="numeric"></label>
+        <label class="f" for="q-wd">Weekday<select id="q-wd"></select></label>
+        <label class="f" for="q-na">Nakṣatra<select id="q-na"></select></label>
+        <label class="f" for="q-nr">Nakṣatra read<select id="q-nr"><option value="sunrise">at sunrise</option><option value="day">any time in the day</option></select></label>
+        <label class="f" for="q-ti">Tithi<select id="q-ti"></select></label>
+        <label class="f" for="q-tr">Tithi read<select id="q-tr"><option value="sunrise">at sunrise</option><option value="day">any time in the day</option></select></label>
+      </div>
+    </details>
+    <details class="card" open><summary>When <small>a year range, an era year or a Kali day</small></summary>
+      <div class="grid">
+        <label class="f" for="q-from">From year (CE)<input id="q-from" type="number" inputmode="numeric"></label>
+        <label class="f" for="q-to">To year (CE)<input id="q-to" type="number" inputmode="numeric"></label>
+        <label class="f" for="q-ky"><span id="q-kyl">Kollam year</span><input id="q-ky" type="number" inputmode="numeric"></label>
+        <label class="f" for="q-sy"><span id="q-syl">Śaka year</span><input id="q-sy" type="number" inputmode="numeric"></label>
+        <label class="f" for="q-kay"><span id="q-kayl">Kali year</span><input id="q-kay" type="number" inputmode="numeric"></label>
+        <label class="f" for="q-kday"><span id="q-kdayl">Kali day</span><input id="q-kday" type="number" inputmode="numeric"></label>
+      </div>
+    </details>
+    <details class="card"><summary>Planets <small>a rāśi for any planet, at sunrise</small></summary>
+      <div class="grid" id="q-planets"></div>
+      <div class="grid"><label class="f" for="q-pjm">Jupiter, mean place<select id="q-pjm"></select></label></div>
+      <p class="legend" id="q-pjm-note"></p>
+    </details>
+    <details class="card"><summary>Matching <small>misses and order</small></summary>
+      <div class="grid">
+        <label class="f" for="q-miss">Allow<select id="q-miss"><option value="0">all must hold</option><option value="1">one miss</option><option value="2">two misses</option></select></label>
+        <label class="f" for="q-sort">Order<select id="q-sort"><option value="best">best matches first</option><option value="date">by date</option><option value="spans">as spans (runs of days)</option></select></label>
+      </div>
+      <p class="legend">A miss is a condition a day fails. With misses allowed, a day is listed when some ticked method fails no more than that many conditions; From and To always hold. Best matches first ranks matches to the entered conditions: fewest misses in any ticked method, then the most methods matching fully, then the earliest date; each result gives the Kollam date of the first method with its fewest misses, and names that method. Agreement among related methods is not independent corroboration, and the first result is not necessarily the historical date. Assess each candidate against the record, its conventions and its historical context. As spans: the days found, in date order, joined into runs of consecutive days, one line each, with each method's days in the run that hold in full (how many, the first and the last, and the number of runs when they have gaps); open a span to list its days. A nakṣatra or tithi “any time in the day” is one current at sunrise, one ending in the day, one skipped, or the one at the next sunrise; the test explicitly includes the element at the next sunrise. Nakṣatra and tithi are tested separately, so a match to both does not establish that they were current together. Inspect their timings for overlap before assigning an event; on a seam day the timings are approximate.</p>
+    </details>
+    <details class="card"><summary>Options <small>the calendar’s own: place, methods, month start, era years</small></summary>
+      <p class="legend" style="margin:0 0 0.4rem">These are the calendar’s options; a change here changes them there too.</p>
+      <div class="grid">
+        <label class="f" for="q-place">Place<select id="q-place"><option value="thrissur">Thrissur</option><option value="kozhikode">Kozhikode</option><option value="thiruvananthapuram">Thiruvananthapuram</option></select></label>
+        <label class="f" for="q-mr">Solar month starts<select id="q-mr"><option value="aparahna_parts">Aparāhṇa rule (3/5 of daytime)</option><option value="following_day">Next day</option><option value="sunset">Before sunset (Tamil)</option></select></label>
+        <label class="f" for="q-ys">Era years<select id="q-ys"><option value="usual">As usually quoted</option><option value="elapsed">All elapsed</option><option value="current">All current</option></select></label>
+        <label class="f" for="q-kdb">Kali day<select id="q-kdb"><option value="0">Epoch day = 0</option><option value="1">Epoch day = 1</option></select></label>
+        <label class="f" for="q-ks">Kollam year from<select id="q-ks"><option value="simha">ചിങ്ങം Chingam (south)</option><option value="kanya">കന്നി Kanni (north)</option></select></label>
+      </div>
+      <div class="grp" id="q-methods" style="margin-top:0.6rem"></div>
+    </details>
+    </div>
+    <div class="dock"><div class="go"><button id="q-go" type="button" class="primary">Search</button><button id="q-clear" type="button">Clear</button></div>
+    <p class="msg" id="q-msg" role="status"></p></div>
+    <div class="fres">
+    <div class="results" id="q-res"></div>
+    <div class="go"><button id="q-more" type="button" hidden>Show more</button></div>
+    </div>
+  </section>
+
+  <!-- About and cite -->
+  <section id="v-about" class="about" hidden>
+    <div class="card">
+      <h2>About these tables</h2>
+      <p>The Kerala Historical Ephemeris presents daily calendar elements and planetary positions for 500–2025 CE at Thrissur, Kozhikode and Thiruvananthapuram, using Parahita, Āryabhaṭīya, Sūrya-siddhānta and modern astronomy. The computations come from jyotirganita; the site displays its results and applies the selected calendar and display options.</p>
+      <h3>How to cite</h3>
+      <dl>
+        <dt>The data</dt><dd><span id="citeall"></span> <button type="button" class="cpy" data-c="citeall">Copy</button></dd>
+        <dt>Please also cite</dt><dd><span id="citeeng"></span> <button type="button" class="cpy" data-c="citeeng">Copy</button></dd>
+        <dt>The software</dt><dd><span id="citecode"></span> <button type="button" class="cpy" data-c="citecode">Copy</button></dd>
+        <dt>Using a result</dt><dd>Please say which place and method you used.</dd>
+        <dt>Status</dt><dd>The data and the site software are version 1.0.0, published in <span id="pubyear"></span>. The data are archived on Zenodo under the DOI <a id="datadoi" href=""></a>; the code is on <a href="https://github.com/thomas-mathew-lab/kerala-historical-ephemeris">GitHub</a>. jyotirganita has its own version and DOI, given in its citation.</dd>
+        <dt>Reference managers</dt><dd>The three citations above as a file for Zotero, Mendeley or EndNote, which can give them in other styles: <button type="button" id="dl-bib">BibTeX</button> <button type="button" id="dl-ris">RIS</button></dd>
+      </dl>
+      <h3>Authors, licences and contact</h3>
+      <dl>
+        <dt>Authors</dt><dd><ol class="authors"><li><b>Dr Thomas Mathew</b><br>Assistant Professor &amp; Head, PG &amp; Research Department of Physics, St. Stephen's College, Uzhavoor, Kottayam, Keralam, India<br>ORCID: <a href="https://orcid.org/0000-0002-5289-4056">0000-0002-5289-4056</a></li><li><b>Fr. Byju Mathew</b><br>Assistant Professor, Department of Malayalam, B. C. M. College Kottayam (Autonomous), Keralam, India</li></ol></dd>
+        <dt>Licences</dt><dd>Data and text: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; credit Thomas Mathew and Byju Mathew, name the version used, link the licence and indicate any changes. Code: <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache-2.0</a>. The fonts (Literata, Source Sans 3, Noto Sans Malayalam) are stored with the site under the <a href="https://openfontlicense.org/">SIL Open Font License 1.1</a>. jyotirganita keeps its own licence.</dd>
+        <dt>Report an error</dt><dd>On the <a href="https://github.com/thomas-mathew-lab/kerala-historical-ephemeris/issues">issue page of the kerala-historical-ephemeris repository</a>, or by e-mail to <a href="mailto:thomasmathew@ststephens.net.in">thomasmathew@ststephens.net.in</a>, with the day's “Copy link” address (it carries the date, place, method and options), the result shown and what is wrong; for a search, its conditions.</dd>
+      </dl>
+    </div>
+  </section>
+
+  <footer>Kerala Historical Ephemeris, version 1.0.0 · Dr Thomas Mathew and Fr. Byju Mathew · <a href="#about">About and cite</a></footer>
+</main>
+<script>
+"use strict";
+const PLANETS = ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn", "Rāhu", "Ketu"];
+const MONTHS = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+const MONTHS_FULL = ["January","February","March","April","May","June","July","August","September","October","November","December"];
+const PLACES = { thrissur: "Thrissur", kozhikode: "Kozhikode", thiruvananthapuram: "Thiruvananthapuram" };
+// the engine's facts (the manifest's "facts", from tools/engine_facts.py), set by applyFacts once the manifest is read:
+// each place's longitude east in degrees (the engine's places), the civil standards in force (first JDN, offset east of
+// UTC in minutes, name; the engine's time_standards records) and the first day of the Kollam era (its era records)
+let LON = {}, CIVIL = [], KOLLAM_ERA_JDN = null, KANYA_EPOCH_JDN = null, CIVIL_NOTE = "";
+// The full build stores year files gzipped (<file>.json.gz, manifest.gz true) to fit the site host;
+// a server that already decoded them is read as it is.
+// a year file: null when the file is not held (404, e.g. no run under that month rule); any other failure (network,
+// server, unreadable file) throws, so that it is never shown as a day or a year that is not held
+async function getJson(url) {
+  const u = (manifest && manifest.gz) ? url + ".gz" : url;
+  let r;
+  try { r = await fetch(u); } catch (e) { throw new Error(`could not load ${u}`); }
+  if (r.status === 404) return null;
+  if (!r.ok) throw new Error(`could not load ${u} (HTTP ${r.status})`);
+  try {
+    const buf = new Uint8Array(await r.arrayBuffer());
+    if (buf[0] === 0x1f && buf[1] === 0x8b) {
+      const out = new Response(new Blob([buf]).stream().pipeThrough(new DecompressionStream("gzip")));
+      return JSON.parse(await out.text());
+    }
+    return JSON.parse(new TextDecoder().decode(buf));
+  } catch (e) { throw new Error(`could not read ${u}`); }
+}
+const LOAD_ERROR = "Some data for this view could not be loaded (a network or file error), so nothing is shown in place of a partial answer. Reload the page to try again.";
+const SHORT = { parahita: "Parahita", aryabhatiya: "Ārya", suryasiddhanta: "Sūrya", drgganita: "Dṛk", modern_de: "Modern" };
+const GREG_SWITCH = 2361222; // JDN of 14 Sept 1752 (Gregorian), first Gregorian day in British use
+const GREG_START = 2299161;  // JDN of 15 Oct 1582: Gregorian dates before it are proleptic
+const DEFAULT_RULE = "aparahna_parts";
+const RULES = { aparahna_parts: "Aparāhṇa rule (3/5 of daytime)", following_day: "Next day", sunset: "Before sunset (Tamil)" };
+const KOLLAM_ORDER = ["simha","kanya","tula","vrishchika","dhanu","makara","kumbha","mina","mesha","vrishabha","mithuna","karkata"];
+
+// ---- state: everything a link carries
+let PLACE = "thrissur", RULE = DEFAULT_RULE, showNalika = false, civilClock = false;
+// how era years and the Kali day are shown and searched (display conventions over the engine's own counts):
+// YSENSE usual = Kali and Śaka elapsed, Kollam current (the engine's counts); KDAY0 = the number given to the Kali epoch day;
+// KSTART kanya = the Kollam year begins at Kanyā, so the days of the Siṃha month count in the year before (checked against
+// the engine's conventions.era.kollam.year_start=kanya: only the Siṃha month's year moves, by one)
+let YSENSE = "usual", KDAY0 = 0, KSTART = "simha";
+const YSENSES = { usual: "Kali, Śaka elapsed; Kollam current", elapsed: "all years elapsed", current: "all years current" };
+let VIEW = "month", curYear = 1868, curMonth = 1, curDay = null, focusJdn = null;
+let YEARS = [], manifest, names;
+const shown = new Set();
+const cache = {};
+let clockJdn = 0;
+
+const $ = id => document.getElementById(id);
+const senseOf = era => YSENSE === "usual" ? (era === "kollam" ? "current" : "elapsed") : YSENSE;
+const kaliY = raw => raw === null || raw === undefined ? raw : raw + (senseOf("kali") === "current" ? 1 : 0);
+const sakaY = raw => typeof raw !== "number" ? raw : raw + (senseOf("saka") === "current" ? 1 : 0);
+// a Kollam cell: [year, month, day]; before the era [null, month, day] (the solar month and day only)
+const kolHas = kol => Array.isArray(kol) && kol[0] !== null && kol[0] !== undefined;
+const solarOf = kol => Array.isArray(kol) ? kol : null;
+// every day shown is before the Kollam era (the table heading then names the solar month)
+const preEra = (f, idxs) => idxs.every(i => { const k = f.days[i][f.cols.indexOf("kollam")]; return !kolHas(k) || kolY(k, f.days[i][f.cols.indexOf("jdn")]) === BEFORE_ERA; });
+const BEFORE_ERA = "before the Kollam era";
+const kolYraw = kol => (KSTART === "kanya" && kol[1] === "simha" ? Math.max(0, kol[0] - 1) : kol[0]) - (senseOf("kollam") === "elapsed" ? 1 : 0);
+// under a Kanyā start, as the engine counts it (core/eras.py era_year, the era's Kanyā epoch in data/facts.json):
+// a day before that epoch is before the era; from it the year is never below 0, so the modern method's last Siṃha
+// days after the epoch, before its Kanyā 1, are in year 0; year 0 counted elapsed is the epoch year (before year 1). jdn: the day's
+// JDN, required. tools/check_build.py check 8 compares this with the engine's Kanyā run.
+const FIRST_YEAR = "epoch year (before year 1)";
+const kolY = (kol, jdn) => {
+  if (typeof jdn !== "number") throw new Error("kolY needs the day's JDN");
+  if (KSTART === "kanya" && jdn < KANYA_EPOCH_JDN) return BEFORE_ERA;
+  const y = kolYraw(kol); return y < 0 ? FIRST_YEAR : y;
+};
+const eraNote = () => `era years: ${YSENSES[YSENSE]}; Kali day: epoch day = ${KDAY0}; Kollam year from ${KSTARTS()[KSTART]}`;
+const kDay = raw => raw === null || raw === undefined ? raw : raw + KDAY0;
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[c]));
+// every name in both scripts: the Malayalam form, then the engine's roman form (a month as its Malayalam month
+// name, e.g. ചിങ്ങം Chingam; a tithi, nakṣatra or weekday as given first)
+// the roman spelling of each name, in the plain Malayalam style (Chingam, Aswathi, Prathipadam), the site's own
+// display convention (names-roman list put to the owner, 1 Nov 2026); the engine's roman form if a name is not listed
+const ROMAN = {"mesha": "Medam", "vrishabha": "Edavam", "mithuna": "Midhunam", "karkata": "Karkidakam", "simha": "Chingam", "kanya": "Kanni", "tula": "Thulam", "vrishchika": "Vrischikam", "dhanu": "Dhanu", "makara": "Makaram", "kumbha": "Kumbham", "mina": "Meenam", "ashvini": "Aswathi", "bharani": "Bharani", "krittika": "Karthika", "rohini": "Rohini", "mrigashira": "Makayiram", "ardra": "Thiruvathira", "punarvasu": "Punartham", "pushya": "Pooyam", "ashlesha": "Ayilyam", "magha": "Makam", "purva_phalguni": "Pooram", "uttara_phalguni": "Uthram", "hasta": "Atham", "chitra": "Chithira", "svati": "Chothi", "vishakha": "Vishakham", "anuradha": "Anizham", "jyeshtha": "Ketta", "mula": "Moolam", "purva_ashadha": "Pooradam", "uttara_ashadha": "Uthradam", "shravana": "Thiruvonam", "dhanishtha": "Avittam", "shatabhishaj": "Chathayam", "purva_bhadrapada": "Pooruruttathi", "uttara_bhadrapada": "Uthrittathi", "revati": "Revathi", "pratipad": "Prathipadam", "dvitiya": "Dwitheeya", "tritiya": "Thritheeya", "chaturthi": "Chathurthi", "panchami": "Panchami", "shashthi": "Shashti", "saptami": "Sapthami", "ashtami": "Ashtami", "navami": "Navami", "dashami": "Dashami", "ekadashi": "Ekadashi", "dvadashi": "Dwadashi", "trayodashi": "Thrayodashi", "chaturdashi": "Chathurdashi", "purnima": "Pournamasi", "amavasya": "Amavasi", "ravi": "Sunday", "soma": "Monday", "mangala": "Tuesday", "budha": "Wednesday", "guru": "Thursday", "shukra": "Friday", "shani": "Saturday"};
+const roman = (n, monthStyle, id) => ROMAN[id] || (monthStyle ? n.latin[n.latin.length - 1] : n.latin[0]);
+function nm(id, monthStyle) {
+  const n = names[id];
+  if (!n) return esc(id);
+  const r = `<span class="tr">${esc(roman(n, monthStyle, id))}</span>`;
+  return n.malayalam ? `<span class="ml" lang="ml">${esc(n.malayalam[0])}</span> ${r}` : r;
+}
+function lab(id, monthStyle) {
+  const n = names[id];
+  if (!n) return id;
+  return n.malayalam ? `${n.malayalam[0]} ${roman(n, monthStyle, id)}` : roman(n, monthStyle, id);
+}
+const KSTARTS = () => ({ simha: lab("simha", true), kanya: lab("kanya", true) });
+const english = id => names[id].latin[names[id].latin.length - 1];
+const hm0 = m => `${String(Math.floor(m / 60)).padStart(2, "0")}:${String(m % 60).padStart(2, "0")}`;
+// the civil standard in force on a date: [first day, offset, label, first day after it (null: open)], or null outside every period
+function civilStd(jdn) { return CIVIL.find(x => jdn >= x[0] && (x[3] === null || jdn < x[3])) || null; }
+function civilShift(jdn) {
+  if (!civilClock) return 0;
+  const std = civilStd(jdn);
+  return std === null ? 0 : Math.round(std[1] - LON[PLACE] * 4);
+}
+function clockName(jdn) {
+  if (!civilClock) return "local mean time";
+  const std = civilStd(jdn);
+  if (std) return std[2];
+  return CIVIL.length && jdn < CIVIL[0][0] ? `local mean time (no official clock given here before ${jdnCivil(CIVIL[0][0])[0]})` : "local mean time (no official clock given for this date)";
+}
+// a clock time takes the offset of the civil date it falls on (the clock changes fall at the official midnight): try the
+// offset of the LMT date; if the converted time crosses into the next date, take that date's offset when the time still
+// falls on it
+const hm = m => {
+  const k = Math.floor(m / 1440);
+  let c = m + civilShift(clockJdn + k);
+  if (Math.floor(c / 1440) > k) { const c2 = m + civilShift(clockJdn + k + 1); if (Math.floor(c2 / 1440) > k) c = c2; }
+  return hm0(c);
+};
+const nv = v => `${Math.floor(v / 60)}–${String(v % 60).padStart(2, "0")}`;
+const calName = jdn => jdn < GREG_SWITCH ? "Julian" : "Gregorian";
+const ymdText = t => `${t[2]} ${MONTHS[t[1] - 1]} ${t[0]}`;
+function civil(jdn, f, d) { const c = f.cols; return jdn < GREG_SWITCH ? d[c.indexOf("julian")] : d[c.indexOf("gregorian")]; }
+
+// ---- data
+// a year's main file: every caller asks only for a year the manifest lists, so a file not found is missing from
+// this copy of the site and is reported by name, never shown as a year or a day the site does not hold
+function loadMain(method, year) {
+  const k = `${method}/${PLACE}/${year}`;
+  const u = `data/${method}/${PLACE}/${year}.json`;
+  if (!(k in cache)) cache[k] = getJson(u).then(f => { if (!f) throw missingFile(u); return f; }).catch(e => { delete cache[k]; throw e; });
+  return cache[k];
+}
+function missingFile(u) {
+  const e = new Error(`The data file ${(manifest && manifest.gz) ? u + ".gz" : u} is missing from this copy of the site, so nothing is shown in its place.`);
+  e.missing = true;
+  return e;
+}
+const loadError = e => (e && e.missing) ? e.message : LOAD_ERROR;
+// mean Jupiter (tools/mean_jupiter.py), for a method the manifest marks: one file per year beside the year file
+function loadMean(method, year) {
+  const k = `${method}/${PLACE}/${year}/mean_jupiter`;
+  const u = `data/${method}/${PLACE}/${year}.mean_jupiter.json`;
+  if (!(k in cache)) cache[k] = getJson(u).then(f => { if (!f) throw missingFile(u); return f; }).catch(e => { delete cache[k]; throw e; });
+  return cache[k];
+}
+// Another month-start rule: the engine's run under that rule, of which only the columns it moves are stored
+function load(method, year) {
+  if (RULE === DEFAULT_RULE) return loadMain(method, year);
+  const k = `${method}/${PLACE}/${year}/${RULE}`;
+  if (!(k in cache)) cache[k] = Promise.all([
+    loadMain(method, year),
+    getJson(`data/${method}/${PLACE}/${year}.${RULE}.json`),
+  ]).then(([f, a]) => {
+    if (!f || !a || a.days.length !== f.days.length) return null; // no file under this rule: the method is left out, never shown under the default rule
+    const c = f.cols, ac = a.cols;
+    const days = f.days.map((d, i) => {
+      const n = d.slice();
+      if (a.days[i][0] !== d[0]) throw new Error("day files do not line up");
+      // every column the alternative run holds (tools/check_build.py check 8: the others are the base run's)
+      for (const key of ac) if (key !== "jdn") { if (c.indexOf(key) < 0) throw new Error(`no column ${key}`); n[c.indexOf(key)] = a.days[i][ac.indexOf(key)]; }
+      return n;
+    });
+    return { ...f, days, prev_day: a.prev_day, config_hash: a.config_hash, month_rule: RULE };
+  }).catch(e => { delete cache[k]; throw e; });
+  return cache[k];
+}
+// the day after row i of a method's file: the next row, or for 31 December the next year's first row (x.next, which
+// render loads in December and in the day view); null when the next year is not held
+const nextRow = (x, i) => i + 1 < x.f.days.length ? x.f.days[i + 1] : x.next || null;
+// the next day's flags, with those every day of its own file carries
+const nextFlags = (x, i) => i + 1 < x.f.days.length ? dayFlags(x.f, x.f.days[i + 1]) : x.nextFlags || [];
+async function addNext(files) {
+  await Promise.all(files.map(async x => {
+    const nf = x.m.places[PLACE].includes(curYear + 1) ? await loadMain(x.m.id, curYear + 1) : null;
+    x.next = nf ? nf.days[0] : null;
+    x.nextFlags = nf && nf.days[0] ? dayFlags(nf, nf.days[0]) : [];
+  }));
+}
+// the first-listed tithi or nakṣatra ends after the next sunrise exactly when the next day is its vṛddhi day (the
+// engine's flag, on the day after); on a seam day the seam note stands instead; with no next day held (31 December
+// 2025) the clock times decide, this day's sunrise standing for the next (that day's endings are hours from it)
+function pastNext(r, key, e, j) {
+  if (j !== 0 || hasSeam(r.f, r.d, key)) return false;
+  const c = r.f.cols;
+  if (r.nx) return r.nxf.includes(`vriddhi:${key}.${e[0]}`);
+  return e[2] > r.d[c.indexOf("sunrise")][0] + 1440;
+}
+const PAST_NEXT = ` <span class="legend nw">after next sunrise</span>`;
+const shownMethods = () => manifest.methods.filter(m => shown.has(m.id));
+async function filesFor(year) {
+  const ms = shownMethods().filter(m => m.places[PLACE].includes(year));
+  return (await Promise.all(ms.map(m => load(m.id, year)))).map((f, i) => ({ m: ms[i], f })).filter(x => x.f);
+}
+// the year held whose files contain this day (first method that has the year); year files run
+// 1 January to 31 December, so only the CE year near the day's JDN and its neighbours are tried
+const JDN_1_JAN_1_CE_JULIAN = 1721424, JULIAN_YEAR_DAYS = 365.25;
+function nearYears(jdn) {
+  const y = Math.floor((jdn - JDN_1_JAN_1_CE_JULIAN) / JULIAN_YEAR_DAYS) + 1;
+  return [y, y - 1, y + 1].filter(v => YEARS.includes(v));
+}
+const span = () => `${YEARS[0]}–${YEARS[YEARS.length - 1]} CE`;
+async function yearOf(jdn) {
+  for (const y of nearYears(jdn)) {
+    for (const m of manifest.methods) {
+      if (!m.places[PLACE].includes(y)) continue;
+      const f = await loadMain(m.id, y);
+      if (f && jdn >= f.days[0][0] && jdn <= f.days[f.days.length - 1][0]) return y;
+      break;
+    }
+  }
+  return null;
+}
+
+const INITIAL = { parahita: "P", aryabhatiya: "Ā", suryasiddhanta: "S", drgganita: "D", modern_de: "M" };
+const DEFAULTS = { place: "thrissur", rule: DEFAULT_RULE, times: "clock", clock: "lmt", years: "usual", kday: "0", kstart: "simha" };
+function params() {
+  return { place: PLACE, rule: RULE, times: showNalika ? "nalika" : "clock", clock: civilClock ? "civil" : "lmt",
+    years: YSENSE, kday: String(KDAY0), kstart: KSTART, methods: [...shown].join(","), main: MAIN };
+}
+function apply(p) {
+  if (p.place && PLACES[p.place]) PLACE = p.place;
+  if (p.rule && RULES[p.rule]) RULE = p.rule;
+  if (p.times) showNalika = p.times === "nalika";
+  if (p.clock) civilClock = p.clock === "civil";
+  if (p.years && YSENSES[p.years]) YSENSE = p.years;
+  if (p.kday === "0" || p.kday === "1") KDAY0 = +p.kday;
+  if (p.kstart === "simha" || p.kstart === "kanya") KSTART = p.kstart;
+  if (p.methods !== undefined) {
+    const want = String(p.methods).split(",").filter(id => manifest.methods.some(m => m.id === id));
+    if (want.length) { shown.clear(); want.forEach(id => shown.add(id)); }
+  }
+  if (p.main && manifest.methods.some(m => m.id === p.main)) MAIN = p.main;
+}
+let lastNav = "";
+function hashFor(view, extra) { return `#${view}?${new URLSearchParams({ ...extra, ...params() })}`; }
+function curHash() { return VIEW === "day" ? hashFor("day", { d: curDay }) : hashFor("month", { y: curYear, m: curMonth, cols: COLS }); }
+function save() {
+  try {
+    const old = JSON.parse(localStorage.getItem("ke-settings") || "{}");
+    localStorage.setItem("ke-settings", JSON.stringify({ ...old, ...params() }));
+  } catch (e) { /* storage may be blocked */ }
+  if (!$("v-cal").hidden) {
+    const h = curHash(), nav = VIEW === "day" ? `d${curDay}` : `m${curYear}-${curMonth}`;
+    if (location.hash !== h) { if (nav !== lastNav && lastNav) history.pushState(null, "", h); else history.replaceState(null, "", h); }
+    lastNav = nav;
+  }
+  $("t-cal").setAttribute("href", curHash());
+}
+const dayLink = jdn => hashFor("day", { d: jdn });
+
+// ---- one cell from each method's value: shown once where every method agrees, listed and shaded where not
+// per: [{m, key, html, t: [numbers to compare, or none]}], main first
+function spread(per, unit) {
+  const base = per[0].t;
+  if (!base || !base.length) return "";
+  const big = unit === "vi" ? "nā" : "h", small = unit === "vi" ? "vi" : "m";
+  const fmt = dlt => {
+    const a = Math.abs(dlt);
+    if (!a) return `0${small}`;
+    return `${dlt > 0 ? "+" : "−"}${a >= 60 ? `${Math.floor(a / 60)}${big}${String(a % 60).padStart(2, "0")}` : `${a}${small}`}`;
+  };
+  // every time in the cell is compared, in order (two tithi endings, or sunrise and sunset)
+  const parts = per.slice(1).map(x => {
+    if (!x.t || x.t.length !== base.length) return null;
+    const d = x.t.map((v, i) => v - base[i]);
+    return d.some(v => v) ? `${INITIAL[x.m.id]} ${d.map(fmt).join(" / ")}` : null;
+  }).filter(Boolean);
+  return parts.length ? `<span class="sp">${parts.join(" · ")}</span>` : "";
+}
+function cell(per, unit) {
+  if (!per.length) return `<td></td>`;
+  const same = new Set(per.map(x => x.key)).size === 1;
+  if (same) return `<td><span class="v">${per[0].html}</span>${spread(per, unit)}</td>`;
+  const groups = [];
+  for (const x of per) { const g = groups.find(g => g.key === x.key); if (g) { g.ms.push(x.m); g.items.push(x); } else groups.push({ key: x.key, html: x.html, ms: [x.m], items: [x] }); }
+  // a group's times are its first method's; each other method of the group gets its differences from them
+  return `<td class="diff">${groups.map(g => `<span class="pm"><i>${g.ms.map(m => INITIAL[m.id]).join(" ")}</i>${g.html}${g.items.length > 1 ? spread(g.items, unit) : ""}</span>`).join("")}</td>`;
+}
+const tUnit = () => showNalika ? "vi" : "min";
+const tm = (clock, vin) => showNalika ? nv(vin) : hm(clock);
+const tv = (clock, vin) => showNalika ? vin : clock;
+
+function rowCells(rows) {
+  // rows: [{m, f, d}] main first
+  const col = (r, k) => r.d[r.f.cols.indexOf(k)];
+  const kolCell = cell(rows.map(r => {
+    const kol = col(r, "kollam"), sk = col(r, "sankranti");
+    const date = `<span class="nw">${solarOf(kol) ? `${nm(kol[1], true)} ${kol[2]}` : "—"}</span>${solarOf(kol) && (!kolHas(kol) || kolY(kol, col(r, "jdn")) === BEFORE_ERA) ? ` <span class="legend nw">${BEFORE_ERA}</span>` : ""}`;
+    const skHtml = sk ? `<span class="sk nw">Sun → ${nm(names._rasi[sk[0] - 1], true)} ${tm(sk[1], sk[2])}</span>` : "";
+    return { m: r.m, key: JSON.stringify([Array.isArray(kol) ? kol.slice(1) : kol, sk ? sk[0] : 0]), html: date + skHtml, t: sk ? [tv(sk[1], sk[2])] : [] };
+  }), tUnit());
+  const pk = n => `<span class="legend nw">${n <= 15 ? "Shu" : "Kri"} ${n <= 15 ? n : n - 15}</span> `;
+  const lunar = (key, isTithi) => {
+    const html = cell(rows.map(r => {
+      const list = col(r, key), sk = skippedIds(r.f, r.d, key, list);
+      const html = list.map((e, j) => `${isTithi ? pk(e[0]) : ""}<span class="nw">${nm(e[1])}</span> <span class="t legend nw">→ ${tm(e[2], e[3])}</span>${pastNext(r, key, e, j) ? PAST_NEXT : ""}`)
+        .concat(sk.map(n => `${isTithi ? pk(n) : ""}<span class="nw">${lunarName(key, n) ? nm(lunarName(key, n)) : ""}</span> <span class="legend nw">skipped</span>`)).join("<br>");
+      return { m: r.m, key: list.map((e, j) => e[0] + (pastNext(r, key, e, j) ? "+" : "")).concat(sk.map(n => `s${n}`)).join(), html, t: list.map(e => tv(e[2], e[3])) };
+    }), tUnit());
+    const seam = rows.filter(r => hasSeam(r.f, r.d, key)).map(r => INITIAL[r.m.id]);
+    return seam.length ? html.replace(/<\/td>$/, `<span class="sp" title="seam: endings and next sunrise disagree">≈ ${seam.join(" ")}</span></td>`) : html;
+  };
+  const sunCell = cell(rows.map(r => {
+    const sr = col(r, "sunrise"), ss = col(r, "sunset");
+    return { m: r.m, key: "sun", html: `<span class="t">${tm(sr[0], sr[1])} · ${tm(ss[0], ss[1])}</span>`, t: [tv(sr[0], sr[1]), tv(ss[0], ss[1])] };
+  }), tUnit());
+  return [kolCell, lunar("nakshatra", false), lunar("tithi", true), sunCell];
+}
+// mean Jupiter (tools/mean_jupiter.py) of the methods shown that hold it, for the day of row r; null where none is held
+const meanAt = r => { const mj = r.mj, j = r.d[0]; return mj && j >= mj.first_jdn && j < mj.first_jdn + mj.days.length ? mj.days[j - mj.first_jdn] : null; };
+function meanCell(rows) {
+  const per = rows.map(r => ({ m: r.m, am: meanAt(r) })).filter(x => x.am !== null);
+  if (!per.length) return null;
+  const fmt = am => `${nm(names._rasi[Math.floor(am / 1800)], true)} ${Math.floor((am % 1800) / 60)}°${String(am % 60).padStart(2, "0")}′`;
+  const pm = x => `<span class="pm"><i>${INITIAL[x.m.id]}</i>${fmt(x.am)}</span>`;
+  if (per.length > 1 && new Set(per.map(x => Math.floor(x.am / 1800))).size > 1)
+    return `<div class="diff"><b>Jupiter, mean</b>${per.map(pm).join("")}</div>`;
+  // one rāśi: the value shown carries its method's letter unless it is the first method's own
+  const dev = Math.max(0, ...per.slice(1).map(x => Math.abs(x.am - per[0].am)));
+  return `<div><b>Jupiter, mean</b>${per[0].m.id === rows[0].m.id ? fmt(per[0].am) : pm(per[0])}${dev ? `<span class="sp">other methods within ${Math.floor(dev / 60)}°${String(dev % 60).padStart(2, "0")}′</span>` : ""}</div>`;
+}
+function planetCells(rows) {
+  const mc = meanCell(rows);
+  return PLANETS.flatMap((p, i) => {
+    const per = rows.map(r => ({ m: r.m, am: r.d[r.f.cols.indexOf("planets")][i] }));
+    const fmt = am => `${nm(names._rasi[Math.floor(am / 1800)], true)} ${Math.floor((am % 1800) / 60)}°${String(am % 60).padStart(2, "0")}′`;
+    const same = new Set(per.map(x => Math.floor(x.am / 1800))).size === 1;
+    if (same) {
+      const dev = Math.max(0, ...per.slice(1).map(x => Math.abs(x.am - per[0].am)));
+      return `<div><b>${p}</b>${fmt(per[0].am)}${dev ? `<span class="sp">other methods within ${Math.floor(dev / 60)}°${String(dev % 60).padStart(2, "0")}′</span>` : ""}</div>`;
+    }
+    return `<div class="diff"><b>${p}</b>${per.map(x => `<span class="pm"><i>${INITIAL[x.m.id]}</i>${fmt(x.am)}</span>`).join("")}</div>`;
+  }).flatMap((c, i) => PLANETS[i] === "Jupiter" && mc ? [c, mc] : [c]);
+}
+
+// ---- the month
+function renderMonth(files) {
+  $("keys").textContent = files.map(x => `${INITIAL[x.m.id]} ${x.m.label}${x.f.flags_every_day.some(isBefore) ? " (before its text: rules run backwards)" : before(x.f) ? " (before its text up to the text's date in this year: see the day view)" : ""}`).join(" · ");
+  $("c-cal").setAttribute("aria-pressed", String(COLS === "cal")); $("c-pl").setAttribute("aria-pressed", String(COLS === "pl"));
+  if (!files.length) { renderSide([], []); $("tablewrap").innerHTML = `<p class="msg">${shownMethods().length ? `No values for the methods shown in ${curYear}${RULE === DEFAULT_RULE ? "" : " under this month rule"}.` : "Choose a method under Options."}</p>`; $("eras").innerHTML = ""; return; }
+  const base = files[0].f;
+  const idxs = base.days.map((d, i) => [d, i]).filter(([d]) => civil(d[0], base, d)[1] === curMonth).map(([, i]) => i);
+  renderEras(files, idxs);
+  if (civilClock) {
+    const first = base.days[idxs[0]][0], last = base.days[idxs[idxs.length - 1]][0];
+    const changes = base.days.slice(idxs[0] + 1, idxs[idxs.length - 1] + 1).filter(d => clockName(d[0]) !== clockName(d[0] - 1));
+    $("eras").insertAdjacentHTML("beforeend", `<span>Times: <b>${esc(clockName(first))}</b>${changes.map(d => ` <span class="chg">→ <b>${esc(clockName(d[0]))}</b> from ${civil(d[0], base, d)[2]} ${MONTHS[curMonth - 1]}</span>`).join("")}</span>`);
+  }
+  renderYearSk(files);
+  const head = COLS === "cal"
+    ? `<thead><tr><th>${preEra(base, idxs) ? "Solar month, day" : "Kollam month, day"}</th><th>Nakṣatra</th><th>Tithi</th><th>Sunrise · set</th></tr></thead>`
+    : `<thead><tr><th>Planets at sunrise, sidereal</th></tr></thead>`;
+  let html = `<div class="tw"><table class="t-${COLS}">${head}<tbody>`;
+  for (const i of idxs) {
+    const d0 = base.days[i], jdn = d0[0];
+    clockJdn = jdn;
+    const rows = files.map(x => ({ m: x.m, f: x.f, d: x.f.days[i], nx: nextRow(x, i), nxf: nextFlags(x, i), mj: x.mj }));
+    html += `<tr class="dh${eraChange(rows, i) ? " today" : ""}" id="d${jdn}"><td colspan="${COLS === "cal" ? 4 : 1}">${dayHeader(jdn, base, d0)}</td></tr>`;
+    const labs = [preEra(base, idxs) ? "Solar month, day" : "Kollam month, day", "Nakṣatra", "Tithi", "Sunrise · set"];
+    html += COLS === "cal" ? `<tr class="db" id="b${jdn}">${rowCells(rows).map((c, k) => c.replace(/^<td/, `<td data-l="${labs[k]}"`)).join("")}</tr>` : `<tr><td><div class="pl${files.some(x => x.mj) ? " mj" : ""}">${planetCells(rows).join("")}</div></td></tr>`;
+  }
+  if (sideOn()) html = html.replace(/<span class="open">day ›<\/span>/g, '<span class="open">show ›</span>');
+  $("tablewrap").innerHTML = html + "</tbody></table></div>";
+  renderSide(files, idxs.map(i => base.days[i][0]));
+  if (focusJdnM) { const el = $("d" + focusJdnM); if (el) { const top = el.getBoundingClientRect().top + scrollY - $("bar").offsetHeight - 6; scrollTo({ top }); } focusJdnM = null; }
+}
+function dayHeader(jdn, f, d) {
+  const c = f.cols, jul = d[c.indexOf("julian")], gre = d[c.indexOf("gregorian")], wd = names._weekday[d[c.indexOf("weekday")] - 1];
+  const civ = jdn < GREG_SWITCH ? `${ymdText(jul)}` : `${ymdText(gre)}`;
+  const oth = jdn < GREG_SWITCH ? `${ymdText(gre)} Greg.${jdn < GREG_START ? " (proleptic)" : ""}` : `${ymdText(jul)} Jul.`;
+  return `<a href="${dayLink(jdn)}"><span class="wd">${names[wd].malayalam ? `<span class="ml" lang="ml">${esc(names[wd].malayalam[0])}</span> <span class="oth" style="font-weight:400">${esc(english(wd))}</span>` : esc(english(wd))}</span>`
+    + `<span class="civ">${civ}</span><span class="oth">${oth}</span><span class="oth">Kali day ${kDay(d[c.indexOf("kali_day")])}</span>`
+    + (civilClock && clockName(jdn) !== clockName(jdn - 1) ? `<span class="chg">clock from today: ${esc(clockName(jdn))}</span>` : "") + `<span class="open">day ›</span></a>`;
+}
+function eraOf(f, d) {
+  const c = f.cols, kol = d[c.indexOf("kollam")];
+  return { Kali: kaliY(d[c.indexOf("kali_year")]), "Śaka": sakaY(d[c.indexOf("saka_year")]), Kollam: kolHas(kol) && kolY(kol, d[c.indexOf("jdn")]) !== BEFORE_ERA ? kolY(kol, d[c.indexOf("jdn")]) : "not yet begun" };
+}
+// the day before row i: the file's previous row, or for the first row the file's prev_day (31 December before)
+function prevRow(f, i) {
+  if (i > 0) return f.days[i - 1];
+  if (!f.prev_day) return null;
+  const r = f.days[0].slice(), c = f.cols;
+  for (const k of ["kali_year", "saka_year", "kollam"]) r[c.indexOf(k)] = f.prev_day[k];
+  return r;
+}
+function eraChange(rows, i) {
+  return rows.some(({ f, d }) => { const prev = prevRow(f, i); if (!prev) return false; const a = eraOf(f, prev), b = eraOf(f, d); return Object.keys(a).some(k => a[k] !== b[k]); });
+}
+function renderEras(files, idxs) {
+  const parts = [];
+  for (const era of ["Kali", "Śaka", "Kollam"]) {
+    const per = files.map(({ m, f }) => {
+      // a change on the first day shown (a month start on the 1st, or 1 January) is read against the day before
+      const pr = prevRow(f, idxs[0]), before = pr ? eraOf(f, pr)[era] : null;
+      const first = before !== null && before !== eraOf(f, f.days[idxs[0]])[era] ? before : eraOf(f, f.days[idxs[0]])[era];
+      const last = eraOf(f, f.days[idxs[idxs.length - 1]])[era];
+      let on = null;
+      for (const i of idxs) { const p = prevRow(f, i), pv = p ? eraOf(f, p)[era] : first; if (eraOf(f, f.days[i])[era] !== pv) { on = f.days[i]; break; } }
+      return { m, first, last, on: on ? `${civil(on[0], f, on)[2]} ${MONTHS[curMonth - 1]}` : null };
+    });
+    const sense = senseOf(era === "Śaka" ? "saka" : era.toLowerCase());
+    const mainP = per[0];
+    let txt = `${era}${typeof mainP.first === "number" ? ` <span class="legend">(${sense})</span>` : ""} <b>${mainP.first}</b>`;
+    if (mainP.first !== mainP.last) {
+      txt += ` <span class="chg">→ <b>${mainP.last}</b> from ${mainP.on}</span>`;
+      const others = per.slice(1).filter(x => x.on !== mainP.on).map(x => `${SHORT[x.m.id]} ${x.on || "not this month"}`);
+      if (others.length) txt += ` <span class="legend">(${esc(others.join(", "))})</span>`;
+    } else if (per.some(x => x.first !== mainP.first || x.last !== mainP.last)) {
+      txt += ` <span class="legend">(${esc(per.slice(1).filter(x => x.first !== mainP.first || x.last !== mainP.last).map(x => `${SHORT[x.m.id]} ${x.first}${x.first !== x.last ? `→${x.last} from ${x.on}` : ""}`).join(", "))})</span>`;
+    }
+    parts.push(`<span>${txt}</span>`);
+  }
+  $("eras").innerHTML = parts.join("");
+}
+function renderYearSk(files) {
+  const rows = [];
+  for (let r = 1; r <= 12; r++) {
+    const cells = files.map(({ f }) => {
+      const c = f.cols, row = f.days.find(d => { const s = d[c.indexOf("sankranti")]; return s && s[0] === r; });
+      if (!row) return "—";
+      clockJdn = row[0];
+      const t = civil(row[0], f, row), s = row[c.indexOf("sankranti")];
+      return `${t[2]} ${MONTHS[t[1] - 1]} <span class="legend">${tm(s[1], s[2])}</span>`;
+    });
+    rows.push(`<tr><td>${nm(names._rasi[r - 1], true)}</td>${cells.map(x => `<td>${x}</td>`).join("")}</tr>`);
+  }
+  $("yrsktab").innerHTML = `<table><thead><tr><th>Sun enters</th>${files.map(({ m }) => `<th>${esc(SHORT[m.id])}</th>`).join("")}</tr></thead><tbody>${rows.join("")}</tbody></table>`;
+  $("yrsk").querySelector("summary").textContent = `Saṅkrāntis of ${curYear}`;
+}
+
+// a kṣaya element the engine flags on the day but lists with no ending inside it (its end falls at or after the
+// next sunrise by proportional parts): shown as skipped. seam: the day's endings and the next sunrise disagree.
+// a day's flags: its own and those every day of its file carries (held once in the file, flags_every_day)
+const dayFlags = (f, d) => [...(f.flags_every_day || []), ...(d[f.cols.indexOf("flags")] || [])];
+const skippedIds = (f, d, key, list) => dayFlags(f, d).filter(x => x.startsWith(`kshaya:${key}.`)).map(x => +x.split(".")[1]).filter(n => !list.some(e => e[0] === n));
+const hasSeam = (f, d, key) => dayFlags(f, d).includes(`seam:${key}`);
+const lunarName = (key, n) => (key === "tithi" ? TITHI : NAK)[n];
+const isBefore = x => x.startsWith("before_composition");
+// the markers of a whole run that the Methods section explains (provisional readings, the modern coordinates, the
+// modern diagnostics, the days before a text or its epoch); the day view does not repeat them
+const FILE_FLAG_KINDS = ["provisional", "modern_coordinates", "diagnostic", "before_composition", "before_epoch"];
+// before the text: every day of the file, or (in the composition year) the day itself, or any day of the file when no day is given
+const before = (f, d) => f.flags_every_day.some(isBefore) || (d ? (d[f.cols.indexOf("flags")] || []).some(isBefore) : f.days.some(r => (r[f.cols.indexOf("flags")] || []).some(isBefore)));
+// ---- the calendar: month or day
+let COLS = "cal", MAIN = "parahita", focusJdnM = null;
+let renderSeq = 0;
+async function render() {
+  // a later render started while this one waited for files wins: settings changed quickly never leave an older view
+  const seq = ++renderSeq;
+  let files;
+  try {
+    files = await filesFor(curYear);
+    if (VIEW === "day" || curMonth === 12) await addNext(files);
+    if (VIEW === "day" || COLS === "pl" || sideOn()) for (const x of files) x.mj = x.m.mean_jupiter ? await loadMean(x.m.id, curYear) : null;
+  } catch (e) {
+    if (seq !== renderSeq) return;
+    $("tablewrap").innerHTML = $("daywrap").innerHTML = `<p class="msg">${esc(loadError(e))}</p>`;
+    return;
+  }
+  if (seq !== renderSeq) return;
+  const mi = files.findIndex(x => x.m.id === MAIN);
+  if (mi > 0) files.unshift(files.splice(mi, 1)[0]);
+  $("monthview").hidden = VIEW !== "month"; $("dayview").hidden = VIEW !== "day";
+  $("vmonth").setAttribute("aria-pressed", String(VIEW === "month")); $("vday").setAttribute("aria-pressed", String(VIEW === "day"));
+  $("prev").setAttribute("aria-label", VIEW === "day" ? "Previous day" : "Previous month");
+  $("next").setAttribute("aria-label", VIEW === "day" ? "Next day" : "Next month");
+  renderChips(); syncSettings();
+  lastFiles = files;
+  $("vtitle").hidden = false;
+  if (VIEW === "day") renderDay(files);
+  else {
+    $("datetxt").innerHTML = `${MONTHS[curMonth - 1]} ${curYear} <small>${esc(PLACES[PLACE])}</small>`;
+    $("vtitle").textContent = `${MONTHS_FULL[curMonth - 1]} ${curYear} CE` + (curYear === 1752 && curMonth === 9 ? " (3–13 September omitted)" : "");
+    // the bar names the month; the heading stays only for the one month that needs a note
+    $("vtitle").hidden = !(curYear === 1752 && curMonth === 9);
+    renderMonth(files);
+  }
+  renderNotes(files);
+  save();
+}
+function dayParts(files, jdn) {
+  const have = files.filter(({ f }) => jdn >= f.days[0][0] && jdn <= f.days[f.days.length - 1][0]);
+  if (!have.length) return null;
+  clockJdn = jdn;
+  const bf = have[0].f, d0 = bf.days[jdn - bf.days[0][0]], c0 = bf.cols, t = civil(jdn, bf, d0);
+  const wd = names._weekday[d0[c0.indexOf("weekday")] - 1];
+  const P = { t };
+  P.title = `${names[wd].malayalam ? `<span class="ml" lang="ml">${esc(names[wd].malayalam[0])}</span> ${esc(english(wd))}` : esc(english(wd))}, ${t[2]} ${MONTHS_FULL[t[1] - 1]} ${t[0]} CE`;
+  const jul = d0[c0.indexOf("julian")], gre = d0[c0.indexOf("gregorian")];
+  const oth = jdn < GREG_SWITCH ? `${ymdText(gre)} Gregorian${jdn < GREG_START ? " (proleptic)" : ""}` : `${ymdText(jul)} Julian`;
+  P.sub = `<span class="civ">${calName(jdn)} calendar</span><span>${oth}</span><span>Kali day ${kDay(d0[c0.indexOf("kali_day")])}</span><span>times: ${showNalika ? "nāḻikā after sunrise" : esc(clockName(jdn))}</span><span>${esc(PLACES[PLACE])}</span>`;
+  const cols = have.map(x => { const { m, f } = x, i = jdn - f.days[0][0]; return { m, f, d: f.days[i], prev: i > 0 ? f.days[i - 1] : null, nx: nextRow(x, i), nxf: nextFlags(x, i) }; });
+  const g = (x, k) => x.d[x.f.cols.indexOf(k)];
+  const rows = [], cards = [];
+  const sec = name => { rows.push(`<tr class="sec"><td colspan="${cols.length + 1}">${name}</td></tr>`); cards.push(`<h3 class="csec">${name}</h3>`); };
+  const row = (label, vals, keys) => {
+    const dif = keys && new Set(keys.map(String)).size > 1;
+    rows.push(`<tr class="${dif ? "dif" : ""}"><td class="lbl">${esc(label)}</td>${vals.map(v => `<td>${v}</td>`).join("")}</tr>`);
+    // the card: the value once where every method gives the same, else one line per value with its methods' letters
+    const groups = [];
+    vals.forEach((v, k) => { const gr = groups.find(x => x.v === v); if (gr) gr.ms.push(cols[k].m); else groups.push({ v, ms: [cols[k].m] }); });
+    cards.push(`<div class="ec${dif ? " dif" : ""}"><div class="k">${esc(label)}</div><div class="vs">${groups.length === 1 ? `<div class="v1">${groups[0].v}</div>`
+      : groups.map(gr => `<div class="vg"><i title="${esc(gr.ms.map(m => m.label).join(", "))}">${gr.ms.map(m => INITIAL[m.id]).join(" ")}</i><span>${gr.v}</span></div>`).join("")}</div></div>`);
+  };
+  sec("Era years");
+  for (const era of ["Kali", "Śaka", "Kollam"]) {
+    const v = cols.map(x => eraOf(x.f, x.d)[era]);
+    row(`${era} (${senseOf(era === "Śaka" ? "saka" : era.toLowerCase())})`, v.map(String), v);
+  }
+  sec("Calendar");
+  const kol = cols.map(x => g(x, "kollam"));
+  const pre = k => solarOf(k) && (!kolHas(k) || kolY(k, jdn) === BEFORE_ERA);
+  row(kol.some(pre) ? "Solar month, day" : "Kollam month, day", kol.map(k => solarOf(k) ? `${nm(k[1], true)} ${k[2]}${pre(k) ? ` <span class="legend">(${BEFORE_ERA})</span>` : ""}` : "—"), kol.map(k => JSON.stringify(Array.isArray(k) ? k.slice(1) : k)));
+  const sk = cols.map(x => g(x, "sankranti"));
+  if (sk.some(Boolean)) row("Saṅkrānti", sk.map(s => s ? `Sun → ${nm(names._rasi[s[0] - 1], true)} ${tm(s[1], s[2])}` : "—"), sk.map(s => s ? s[0] : 0));
+  for (const [key, label, isT] of [["nakshatra", "Nakṣatra", false], ["tithi", "Tithi", true]]) {
+    const lists = cols.map(x => g(x, key)), sks = cols.map((x, i) => skippedIds(x.f, x.d, key, lists[i]));
+    const pkL = n => isT ? `<span class="legend">${n <= 15 ? "Shukla" : "Krishna"} ${n <= 15 ? n : n - 15}</span> ` : "";
+    row(label, lists.map((l, i) => l.map(e => `${pkL(e[0])}${nm(e[1])}`).concat(sks[i].map(n => `${pkL(n)}${lunarName(key, n) ? nm(lunarName(key, n)) : ""}`)).join("<br>")),
+      lists.map((l, i) => l.map(e => e[0]).concat(sks[i].map(n => `s${n}`)).join()));
+    row(`${label} ends`, lists.map((l, i) => l.map((e, j) => `<span class="t">${tm(e[2], e[3])}</span>${pastNext(cols[i], key, e, j) ? PAST_NEXT : ""}`).concat(sks[i].map(() => `<span class="legend">skipped (ends at or after the next sunrise)</span>`)).join("<br>")));
+  }
+  // the engine's per-day flags for the elements shown (karaṇa and yoga flags are left out with those columns)
+  const dayFlag = x => {
+    const [kind, rest] = x.split(":"), [el, n] = (rest || "").split(".");
+    // the kinds the Methods section explains: the markers every file carries, and the yoga and karaṇa flags left
+    // out with those columns; any other flag the engine writes is listed as it is written
+    if (FILE_FLAG_KINDS.includes(kind) || (["kshaya", "vriddhi", "seam"].includes(kind) && ["yoga", "karana"].includes(el))) return null;
+    if (!["kshaya", "vriddhi", "seam"].includes(kind) || !["tithi", "nakshatra"].includes(el)) return `engine flag ${esc(x)}`;
+    const word = el === "tithi" ? "tithi" : "nakṣatra", nmOf = n ? ((el === "tithi" ? TITHI : NAK)[+n]) : null;
+    const who = nmOf ? ` ${nm(nmOf)}` : "";
+    if (kind === "kshaya") return `kṣaya ${word}${who}: current at no sunrise`;
+    if (kind === "vriddhi") return `vṛddhi ${word}${who}: current at the previous sunrise and this one`;
+    if (kind === "seam") return `${word} seam: the ending times by proportional parts disagree with the ${word} found at the next sunrise; take them as approximate`;
+    return null;
+  };
+  const fl = cols.map(x => dayFlags(x.f, x.d).map(dayFlag).filter(Boolean));
+  if (fl.some(l => l.length)) row("Day flags", fl.map(l => l.length ? l.map(t => `<span class="legend">${t}</span>`).join("<br>") : "—"));
+  sec("Sun");
+  row("Sunrise", cols.map(x => { const s = g(x, "sunrise"); return `<span class="t">${tm(s[0], s[1])}</span>`; }));
+  row("Sunset", cols.map(x => { const s = g(x, "sunset"); return `<span class="t">${tm(s[0], s[1])}</span>`; }));
+  // mean Jupiter (tools/mean_jupiter.py), beside true Jupiter, where a shown method holds it
+  const meanRow = () => {
+    if (!cols.some(x => x.m.mean_jupiter)) return;
+    const byId = new Map(have.map(h => [h.m.id, h]));
+    row("Jupiter, mean", cols.map(x => {
+      const mj = (byId.get(x.m.id) || {}).mj;
+      if (!mj || jdn < mj.first_jdn || jdn >= mj.first_jdn + mj.days.length) return `<span class="legend">${x.f.preset.startsWith("modern") ? "mean position not provided" : "not held"}</span>`;
+      const a = mj.days[jdn - mj.first_jdn];
+      return `${nm(names._rasi[Math.floor(a / 1800)], true)} ${Math.floor((a % 1800) / 60)}°${String(a % 60).padStart(2, "0")}′`;
+    }));
+  };
+  sec("Planets at sunrise, sidereal");
+  PLANETS.forEach((p, i) => {
+    const am = cols.map(x => g(x, "planets")[i]);
+    row(p, am.map(a => `${nm(names._rasi[Math.floor(a / 1800)], true)} ${Math.floor((a % 1800) / 60)}°${String(a % 60).padStart(2, "0")}′`), am.map(a => Math.floor(a / 1800)));
+    if (p === "Jupiter") meanRow();
+  });
+  const head = `<thead><tr><th></th>${cols.map(({ m, f, d }) => `<th>${esc(m.label)}${before(f, d) ? ' <span class="legend">(before text)</span>' : ""}</th>`).join("")}</tr></thead>`;
+  P.table = `<table class="t-day">${head}<tbody>${rows.join("")}</tbody></table>`;
+  P.keys = cols.map(({ m, f, d }) => `${INITIAL[m.id]} ${esc(m.label)}${before(f, d) ? " (before text)" : ""}`).join(" · ");
+  P.cards = `<div class="dcards"><p class="legend ckeys">${P.keys}</p>${cards.join("")}</div>`;
+  return P;
+}
+function renderDay(files) {
+  const jdn = curDay, P = dayParts(files, jdn);
+  if (!P) { $("vtitle").textContent = shownMethods().length ? "This day is not held" : "Choose a method under Options"; $("dsub").innerHTML = ""; $("daywrap").innerHTML = ""; return; }
+  const t = P.t;
+  $("datetxt").innerHTML = `${t[2]} ${MONTHS[t[1] - 1]} ${t[0]} <small>${esc(PLACES[PLACE])}</small>`;
+  $("vtitle").innerHTML = P.title;
+  $("dsub").innerHTML = P.sub;
+  $("daywrap").innerHTML = P.cards + P.table;
+}
+// ---- on a wide screen, the month's calendar beside the chosen day (its cards); a click on a day's line chooses it
+let lastFiles = [], sideJdn = null, sideDays = [];
+const WIDE = window.matchMedia("(min-width: 64rem)");
+const sideOn = () => WIDE.matches && VIEW === "month" && COLS === "cal";
+function renderSide(files, jdns) {
+  sideDays = jdns;
+  const box = $("mside");
+  $("split").classList.toggle("on", sideOn() && jdns.length > 0);
+  if (!sideOn() || !jdns.length) { box.hidden = true; box.innerHTML = ""; return; }
+  if (!jdns.includes(sideJdn)) sideJdn = jdns.includes(curDay) ? curDay : jdns[0];
+  const keep = clockJdn, P = dayParts(files, sideJdn);
+  clockJdn = keep;
+  box.hidden = false;
+  box.innerHTML = P ? `<div class="shead"><h3 class="stitle">${P.title}</h3><a class="cta alt" href="${dayLink(sideJdn)}">Open the full day ›</a></div><div class="dsub">${P.sub}</div>${P.cards}` : "";
+  document.querySelectorAll("#tablewrap tr.sel").forEach(r => r.classList.remove("sel"));
+  for (const id of ["d", "b"]) { const r = $(id + sideJdn); if (r) r.classList.add("sel"); }
+}
+function renderNotes(files) {
+  if (!files.length) {
+    const absent = shownMethods().map(m => m.label);
+    $("notes").innerHTML = absent.length ? `<div>${esc(`No values for ${absent.join(", ")} in ${curYear}${RULE === DEFAULT_RULE ? "" : " under this month rule"}.`)}</div>` : "";
+    return;
+  }
+  const main = files[0].m;
+  const n = [];
+  if (VIEW === "month") n.push(`Where the methods agree, times are ${main.label}'s and the small grey line gives each other method's difference from it, for every time in the cell in order; in a shaded cell each group's times are its first method's. Letters: ${files.map(x => `${INITIAL[x.m.id]} ${x.m.label}`).join(", ")}. The day view gives every method's values in full, with each day's kṣaya, vṛddhi and seam flags.`);
+  n.push(showNalika ? `Times in nāḻikā–vināḻikā after each method's own sunrise (sunrise itself after midnight, whose time standard is not identified here), to the nearest vināḻikā; the clock option does not apply, and differences compare these counts.` : civilClock ? `Clock: the official clock of each date (${CIVIL_NOTE}; a time after midnight takes the next date's clock); shifted from the rounded local-mean-time minute, so a minute may be off.` : `Clock: local mean time at ${PLACES[PLACE]}, to the nearest minute; nāḻikā to the nearest vināḻikā.`);
+  n.push(`Month start (provisional): ${RULES[RULE]}. Era years: ${YSENSES[YSENSE]}; Kali day: epoch day = ${KDAY0}; Kollam year from ${KSTARTS()[KSTART]}.`);
+  if (files.some(x => before(x.f))) n.push(`“Before text”: the day is earlier than the date the engine takes for the method's text (see Period covered), so its rules are run backwards.`);
+  const absent = shownMethods().filter(m => !files.some(x => x.m.id === m.id)).map(m => m.label);
+  if (absent.length) n.push(`No values for ${absent.join(", ")} in ${curYear}${RULE === DEFAULT_RULE ? "" : " under this month rule"}.`);
+  if ((VIEW === "day" || COLS === "pl") && files.some(x => x.mj)) n.push(`Jupiter, mean: the method's mean longitude of Jupiter at the place's mean sunrise (Parahita, Āryabhaṭīya) or at the method's own sunrise (Sūrya-siddhānta), from jyotirganita's search (see Planets); held for ${meanLabels()} only.`);
+  n.push(`Computed by jyotirganita ${files[0].f.engine.version}; presets ${files.map(x => x.f.preset).join(", ")}.`);
+  $("notes").innerHTML = n.map(x => `<div>${esc(x)}</div>`).join("");
+}
+
+// ---- moving around
+async function openDay(jdn, msg) {
+  let y;
+  try { y = await yearOf(jdn); } catch (e) { $("ymsg").textContent = loadError(e); return false; }
+  if (y === null) { $("ymsg").textContent = `That day is outside the years this site holds (${span()}).`; return false; }
+  const meth = manifest.methods.find(m => m.places[PLACE].includes(y));
+  const f = await loadMain(meth.id, y), d = f.days[jdn - f.days[0][0]];
+  VIEW = "day"; curDay = jdn; curYear = y; curMonth = civil(jdn, f, d)[1];
+  $("ymsg").textContent = msg || "";
+  showTab("cal");
+  await render();
+  scrollTo({ top: 0 });
+  return true;
+}
+function stepMonth(delta) {
+  let m = curMonth + delta, i = YEARS.indexOf(curYear);
+  if (m < 1 || m > 12) {
+    const ni = i + (m < 1 ? -1 : 1);
+    if (ni < 0 || ni >= YEARS.length) { $("ymsg").textContent = `That is past the years this site holds (${span()}).`; return; }
+    curYear = YEARS[ni]; m = m < 1 ? 12 : 1;
+  }
+  curMonth = m; $("ymsg").textContent = ""; render(); scrollTo({ top: 0 });
+}
+async function stepDay(delta) { await openDay(curDay + delta); }
+function stepYear(delta) { const i = YEARS.indexOf(curYear) + delta; if (i >= 0 && i < YEARS.length) { curYear = YEARS[i]; VIEW = "month"; render(); } }
+async function showMonthView() { VIEW = "month"; $("ymsg").textContent = ""; await render(); }
+async function showDayView() {
+  const f = (await filesFor(curYear))[0];
+  if (!f) return;
+  const inMonth = f.f.days.filter(d => civil(d[0], f.f, d)[1] === curMonth).map(d => d[0]);
+  openDay(inMonth.includes(curDay) ? curDay : inMonth[0]);
+}
+
+// ---- cite and copy
+const TITLE = "Kerala Historical Ephemeris: Daily calendar elements and planetary positions from traditional Indian and modern astronomy, 500–2025 CE";
+// APA 7 citations of this release: the year, the data's DOI (its Zenodo record) and the code's repository
+const CITATION_AUTHORS = "Mathew, T., & Mathew, B.";
+const VERSION = "1.0.0";
+const YEAR = "2026";
+const DATA_DOI = "10.5281/zenodo.24264112";
+const CODE_URL = "https://github.com/thomas-mathew-lab/kerala-historical-ephemeris";
+const siteUrl = () => location.href.split("#")[0];
+function copyLink() {
+  const url = siteUrl() + curHash();
+  try { navigator.clipboard.writeText(url).then(() => { $("ymsg").textContent = "Link copied: it opens this day with these options."; }, () => { $("ymsg").textContent = url; }); } catch (e) { $("ymsg").textContent = url; }
+}
+
+// ---- chips for every setting that is not the default
+function renderChips() {
+  const c = [];
+  const add = (txt, reset) => c.push([txt, reset]);
+  if (PLACE !== DEFAULTS.place) add(PLACES[PLACE], () => { PLACE = DEFAULTS.place; });
+  if (RULE !== DEFAULT_RULE) add(`Month starts: ${RULES[RULE]}`, () => { RULE = DEFAULT_RULE; });
+  if (YSENSE !== "usual") add(YSENSES[YSENSE], () => { YSENSE = "usual"; });
+  if (KDAY0 !== 0) add("Kali day: epoch day = 1", () => { KDAY0 = 0; });
+  if (KSTART !== "simha") add(`Kollam from ${KSTARTS().kanya}`, () => { KSTART = "simha"; });
+  if (civilClock) add("Official clock", () => { civilClock = false; });
+  if (showNalika) add("Nāḻikā", () => { showNalika = false; });
+  const hidden = manifest.methods.filter(m => !shown.has(m.id));
+  if (hidden.length) add(`Hidden: ${hidden.map(m => SHORT[m.id]).join(", ")}`, () => { manifest.methods.forEach(m => shown.add(m.id)); });
+  if (MAIN !== manifest.methods[0].id) add(`Primary method: ${SHORT[MAIN]}`, () => { MAIN = manifest.methods[0].id; });
+  $("chips").innerHTML = c.map(([t], i) => `<span class="chip">${esc(t)}<button type="button" data-i="${i}" aria-label="Back to the default">×</button></span>`).join("");
+  $("chips").querySelectorAll("button").forEach(b => b.addEventListener("click", () => { c[+b.dataset.i][1](); settingsChanged(); }));
+}
+function openOpts() { const o = $("opts"); o.open = true; o.scrollIntoView({ block: "start" }); }
+function syncSettings() {
+  $("optsum").textContent = `${PLACES[PLACE]} · ${manifest.methods.filter(m => shown.has(m.id)).map(m => SHORT[m.id]).join(", ") || "no method"} · month start: ${RULES[RULE]} · ${showNalika ? "nāḻikā" : civilClock ? "official clock" : "local mean time"}`;
+
+  $("s-times").value = showNalika ? "nalika" : "clock"; $("s-clock").value = civilClock ? "civil" : "lmt";
+  $("s-rule").value = RULE; $("q-mr").value = RULE;
+  $("s-years").value = YSENSE; $("q-ys").value = YSENSE;
+  $("s-kday").value = String(KDAY0); $("q-kdb").value = String(KDAY0);
+  $("s-kstart").value = KSTART; $("q-ks").value = KSTART;
+  $("s-place").value = PLACE; $("q-place").value = PLACE; $("s-main").value = MAIN;
+  manifest.methods.forEach(m => { $("sm-" + m.id).checked = shown.has(m.id); if ($("q-" + m.id)) $("q-" + m.id).checked = shown.has(m.id); });
+  $("py").value = String(curYear);
+  $("pmonths").querySelectorAll("button").forEach((b, i) => b.setAttribute("aria-pressed", String(i + 1 === curMonth)));
+  $("q-kyl").textContent = `Kollam year (${senseOf("kollam")})`; $("q-syl").textContent = `Śaka year (${senseOf("saka")})`;
+  $("q-kayl").textContent = `Kali year (${senseOf("kali")})`; $("q-kdayl").textContent = `Kali day (epoch day = ${KDAY0})`;
+}
+function settingsChanged() {
+  fillGoMonths(); fillSearch(); setLimits(); renderAbout();
+  if (lastResults) runSearch();
+  render();
+}
+
+// ---- picker
+function toggle(id, btn) {
+  const open = $(id).hidden;
+  for (const [p, b] of [["picker", "datebtn"]]) { $(p).hidden = true; $(b).setAttribute("aria-expanded", "false"); }
+  if (open) { $(id).hidden = false; $(btn).setAttribute("aria-expanded", "true"); }
+}
+function closePanels() { for (const [p, b] of [["picker", "datebtn"]]) { $(p).hidden = true; $(b).setAttribute("aria-expanded", "false"); } }
+function setYear() {
+  const v = boxValue("py");
+  if (v instanceof Error || v === null) { $("pmsg").textContent = v ? `${v.message}. This site holds ${span()}.` : ""; $("py").value = String(curYear); markBox("py"); return; }
+  if (!YEARS.includes(v)) { $("pmsg").textContent = `${v} is not held here; this site holds ${span()}.`; $("py").value = String(curYear); return; }
+  $("pmsg").textContent = ""; curYear = v; VIEW = "month"; render();
+}
+function fillGoMonths() {
+  const cal = $("gcal").value, keep = $("gm").value;
+  const solar = cal === "kollam" ? KOLLAM_ORDER : names._rasi;
+  $("gm").innerHTML = (cal === "kollam" || cal === "saka" || cal === "kali")
+    ? solar.map(k => `<option value="${k}">${esc(lab(k, true))}</option>`).join("")
+    : MONTHS_FULL.map((m, i) => `<option value="${i + 1}">${m}</option>`).join("");
+  if ([...$("gm").options].some(o => o.value === keep)) $("gm").value = keep;
+  const one = cal === "kaliday";
+  $("gmwrap").hidden = one; $("gdwrap").hidden = one;
+  $("gylab").textContent = one ? `Kali day (epoch day = ${KDAY0})` : cal === "saka" || cal === "kali" || cal === "kollam" ? `Year (${senseOf(cal)})` : "Year";
+}
+async function goDate() {
+  try { await goDate1(); } catch (e) { $("pmsg").textContent = loadError(e); }
+}
+async function goDate1() {
+  const bad = checkBoxes($("gcal").value === "kaliday" ? ["gy"] : ["gy", "gd"]);
+  if (bad) { $("pmsg").textContent = bad; return; }
+  if (!$("gy").value || ($("gd").value === "" && $("gcal").value !== "kaliday")) { $("pmsg").textContent = "Give the year and the day."; return; }
+  const cal = $("gcal").value, y = +$("gy").value, m = $("gm").value, dd = +$("gd").value;
+  const hits = []; // [method, jdn]
+  // the CE years a date in this reckoning can fall in (era year offsets with a year's margin either side)
+  const near = cal === "kollam" ? [823, 824, 825, 826] : cal === "saka" ? [77, 78, 79, 80] : cal === "kali" ? [-3102, -3101, -3100, -3099] : [-1, 0, 1];
+  const cands = new Set(cal === "kaliday" ? nearYears(y - KDAY0 + KALI_JDN) : near.map(o => y + o));
+  for (const meth of shownMethods()) {
+    for (const yy of meth.places[PLACE].filter(v => cands.has(v))) {
+      const f = await load(meth.id, yy);
+      if (!f) continue;
+      const c = f.cols;
+      const d = f.days.find(d => {
+        const kol = d[c.indexOf("kollam")], solarOk = Array.isArray(kol) && kol[1] === m && kol[2] === dd;
+        if (cal === "kollam") return kolHas(kol) && kolY(kol, d[c.indexOf("jdn")]) === y && solarOk;
+        if (cal === "saka") return sakaY(d[c.indexOf("saka_year")]) === y && solarOk;
+        if (cal === "kali") return kaliY(d[c.indexOf("kali_year")]) === y && solarOk;
+        if (cal === "kaliday") return kDay(d[c.indexOf("kali_day")]) === y;
+        const t = d[c.indexOf(cal)]; return t[0] === y && t[1] === +m && t[2] === dd;
+      });
+      if (d) { hits.push([meth, d[0]]); break; }
+    }
+    if (cal === "julian" || cal === "gregorian") break; // the same day for every method
+  }
+  if (!hits.length) { $("pmsg").textContent = `No such day in the years this site holds (${span()}).`; return; }
+  const days = [...new Set(hits.map(h => h[1]))];
+  let msg = "";
+  if (days.length > 1) msg = "The methods put this date on different days: " + hits.map(([meth, j]) => `${SHORT[meth.id]} ${j === hits[0][1] ? "this day" : (j > hits[0][1] ? "+" : "") + (j - hits[0][1]) + (Math.abs(j - hits[0][1]) > 1 ? " days" : " day")}`).join(", ") + `. Shown: ${hits[0][0].label}'s.`;
+  $("pmsg").textContent = ""; closePanels();
+  await openDay(hits[0][1], msg);
+}
+
+
+// ---- limits of every number box: the scope of the tables held (its first to last year)
+const jdnJul = (y, m, d) => { const a = Math.floor((14 - m) / 12), yy = y + 4800 - a, mm = m + 12 * a - 3; return d + Math.floor((153 * mm + 2) / 5) + 365 * yy + Math.floor(yy / 4) - 32083; };
+const jdnGreg = (y, m, d) => { const a = Math.floor((14 - m) / 12), yy = y + 4800 - a, mm = m + 12 * a - 3; return d + Math.floor((153 * mm + 2) / 5) + 365 * yy + Math.floor(yy / 4) - Math.floor(yy / 100) + Math.floor(yy / 400) - 32045; };
+const KALI_JDN = 588466; // JDN of the Kali epoch day (Kali day 0)
+function limitsOf(kind) {
+  const a = YEARS[0], b = YEARS[YEARS.length - 1], cur = era => senseOf(era) === "current" ? 1 : 0;
+  // era year on 1 January of the first year held to 31 December of the last: Kali (elapsed) changes at Meṣa,
+  // Śaka likewise, Kollam (current, Siṃha start) at Siṃha; a Kanyā start moves no first or last year
+  if (kind === "ce") return [a, b];
+  if (kind === "kali") return [a + 3100 + cur("kali"), b + 3101 + cur("kali")];
+  if (kind === "saka") return [a - 79 + cur("saka"), b - 78 + cur("saka")];
+  if (kind === "kollam") { const el = senseOf("kollam") === "elapsed" ? 1 : 0; return [Math.max(0, a - 825), b - 824 - el]; } // the era's year 0 begins 25 July 824; no negative years
+  if (kind === "kaliday") return [jdnJul(a, 1, 1) - KALI_JDN + KDAY0, (b < 1752 ? jdnJul(b, 12, 31) : jdnGreg(b, 12, 31)) - KALI_JDN + KDAY0];
+  if (kind === "solarday") return [1, 32];
+  return [1, 31]; // civil day of month
+}
+const LIMIT_NAMES = { ce: "Year (CE)", kali: `Kali year`, saka: `Śaka year`, kollam: `Kollam year`, kaliday: "Kali day", solarday: "day of a solar month", civilday: "day of the month" };
+function kindOf(id) {
+  const cal = $("gcal").value, solar = cal === "kollam" || cal === "saka" || cal === "kali";
+  return ({ py: "ce", "q-from": "ce", "q-to": "ce", "q-ky": "kollam", "q-sy": "saka", "q-kay": "kali", "q-kday": "kaliday", "q-kd": "solarday",
+    gy: cal === "julian" || cal === "gregorian" ? "ce" : cal, gd: solar ? "solarday" : "civilday" })[id];
+}
+const LIMITED = ["py", "gy", "gd", "q-from", "q-to", "q-ky", "q-sy", "q-kay", "q-kday", "q-kd"];
+function setLimits() {
+  for (const id of LIMITED) {
+    const [lo, hi] = limitsOf(kindOf(id)), el = $(id);
+    el.min = lo; el.max = hi; el.step = 1;
+    if (id !== "py") el.placeholder = `${lo}–${hi}`;
+    markBox(id);
+  }
+}
+// a box's value checked against its limits: null when empty, the number when good, or an Error naming the limits
+function boxValue(id) {
+  const el = $(id), raw = el.value.trim();
+  if (raw === "") return el.validity && el.validity.badInput ? new Error(`${LIMIT_NAMES[kindOf(id)]}: type a whole number`) : null;
+  const n = Number(raw), [lo, hi] = limitsOf(kindOf(id));
+  if (!Number.isInteger(n)) return new Error(`${LIMIT_NAMES[kindOf(id)]}: type a whole number`);
+  if (n < lo || n > hi) return new Error(`${LIMIT_NAMES[kindOf(id)]} ${n} is outside the tables: ${lo} to ${hi}`);
+  return n;
+}
+function markBox(id) { const v = boxValue(id); $(id).setAttribute("aria-invalid", String(v instanceof Error)); return v; }
+function checkBoxes(ids) { for (const id of ids) { const v = markBox(id); if (v instanceof Error) return v.message + "."; } return ""; }
+
+// ---- search
+const TITHI = {}, NAK = {};
+const Q_SELECTS = ["q-wd", "q-km", "q-ti", "q-na", ...PLANETS.map((_, i) => "q-p" + i), "q-pjm"];
+const Q_INPUTS = ["q-from", "q-to", "q-ky", "q-sy", "q-kay", "q-kday", "q-kd"];
+function fillSearch() {
+  const keep = Object.fromEntries(Q_SELECTS.map(id => [id, $(id) ? $(id).value : ""]));
+  const any = `<option value="">any</option>`;
+  const wdLab = w => names[w].malayalam ? `${names[w].malayalam[0]} · ${english(w)}` : english(w);
+  $("q-wd").innerHTML = any + names._weekday.map((w, i) => `<option value="${i + 1}">${esc(wdLab(w))}</option>`).join("");
+  $("q-km").innerHTML = any + KOLLAM_ORDER.map(k => `<option value="${k}">${esc(lab(k, true))}</option>`).join("");
+  $("q-ti").innerHTML = any + Array.from({ length: 30 }, (_, i) => `<option value="${i + 1}">${i < 15 ? "Shukla" : "Krishna"} ${i < 15 ? i + 1 : i - 14}${TITHI[i + 1] ? " · " + esc(lab(TITHI[i + 1])) : ""}</option>`).join("");
+  $("q-na").innerHTML = any + Array.from({ length: 27 }, (_, i) => `<option value="${i + 1}">${i + 1}${NAK[i + 1] ? " · " + esc(lab(NAK[i + 1])) : ""}</option>`).join("");
+  const rasiOpts = any + names._rasi.map((r, i) => `<option value="${i}">${esc(lab(r))}</option>`).join("");
+  $("q-planets").innerHTML = PLANETS.map((p, i) => `<label class="f" for="q-p${i}">${p}<select id="q-p${i}">${rasiOpts}</select></label>`).join("");
+  $("q-pjm").innerHTML = rasiOpts;
+  $("q-pjm-note").textContent = `Mean Jupiter is held for ${meanLabels() || "no method"} only: a search on it leaves the other methods out.`;
+  if (!$("q-methods").children.length) {
+    // the same choice as Settings' methods: ticking one here changes it there, so a result opens with its methods shown
+    $("q-methods").innerHTML = manifest.methods.map(m => `<label for="q-${m.id}"><input type="checkbox" id="q-${m.id}"${shown.has(m.id) ? " checked" : ""}> ${esc(m.label)}</label>`).join("");
+    manifest.methods.forEach(m => $("q-" + m.id).addEventListener("change", e => { e.target.checked ? shown.add(m.id) : shown.delete(m.id); render(); }));
+  }
+  for (const id of Q_SELECTS) $(id).value = keep[id];
+}
+function clearSearch() {
+  for (const id of Q_SELECTS) $(id).value = "";
+  for (const id of Q_INPUTS) { $(id).value = ""; $(id).setAttribute("aria-invalid", "false"); }
+  $("q-tr").value = "sunrise"; $("q-nr").value = "sunrise"; $("q-miss").value = "0"; $("q-sort").value = "best";
+  $("q-msg").textContent = ""; $("q-res").innerHTML = ""; $("q-more").hidden = true; lastResults = null;
+}
+let lastResults = null, resShown = 0;
+const PAGE = 100;
+// The whole-period search index (tools/build_index.py): per method, place and month rule, the values the search
+// tests for every day held, copied from the year files (the build reads every file back against them).
+const IDX = {};
+async function getBin(url) {
+  const r = await fetch(url);
+  if (!r.ok) return null;
+  let buf = new Uint8Array(await r.arrayBuffer());
+  if (buf[0] === 0x1f && buf[1] === 0x8b) buf = new Uint8Array(await new Response(new Blob([buf]).stream().pipeThrough(new DecompressionStream("gzip"))).arrayBuffer());
+  const n = new DataView(buf.buffer, buf.byteOffset).getUint32(0, true);
+  const head = JSON.parse(new TextDecoder().decode(buf.subarray(4, 4 + n)));
+  const T = { u8: Uint8Array, i8: Int8Array, i16: Int16Array, i32: Int32Array };
+  const cols = {};
+  let pos = 4 + n;
+  for (const [name, t, len] of head.cols) {
+    pos += (8 - pos % 8) % 8;
+    cols[name] = new T[t](buf.slice(pos, pos + len * T[t].BYTES_PER_ELEMENT).buffer);
+    pos += len * T[t].BYTES_PER_ELEMENT;
+  }
+  for (const k of ["kali", "saka", "koly"]) { // year runs (first day, value) expanded to one value a day
+    const runs = cols[k + "_runs"], out = new Int16Array(head.days);
+    for (let j = 0; j < runs.length; j += 2) out.fill(runs[j + 1], runs[j], j + 2 < runs.length ? runs[j + 2] : head.days);
+    cols[k] = out;
+  }
+  return { head, cols };
+}
+function indexOf(mid, rule) {
+  const e = manifest.index && manifest.index[mid] && manifest.index[mid][PLACE] && manifest.index[mid][PLACE][rule];
+  if (!e) return Promise.resolve(null);
+  const k = e.file;
+  if (!(k in IDX)) IDX[k] = getBin("data/" + e.file).catch(() => null);
+  return IDX[k];
+}
+async function searchIndex(mid) {
+  const base = await indexOf(mid, DEFAULT_RULE);
+  if (!base) return null;
+  if (RULE === DEFAULT_RULE) return { head: base.head, c: base.cols };
+  const alt = await indexOf(mid, RULE);
+  if (!alt || alt.head.jd0 !== base.head.jd0 || alt.head.days !== base.head.days) return null;
+  const c = Object.assign({}, base.cols);
+  for (const k of ["kali", "saka", "koly", "kolm", "kold"]) c[k] = alt.cols[k];
+  return { head: base.head, c };
+}
+// JDN to the civil date in use (Julian to 2 Sept 1752, Gregorian from 14 Sept 1752), as the year files give it
+function jdnCivil(j) {
+  let c, d0;
+  if (j < GREG_SWITCH) { c = j + 32082; d0 = c; }
+  else { const a = j + 32044, b = Math.floor((4 * a + 3) / 146097); c = a - Math.floor(146097 * b / 4); d0 = b; }
+  const dd = Math.floor((4 * c + 3) / 1461), e = c - Math.floor(1461 * dd / 4), m = Math.floor((5 * e + 2) / 153);
+  const day = e - Math.floor((153 * m + 2) / 5) + 1, mon = m + 3 - 12 * Math.floor(m / 10);
+  const yr = (j < GREG_SWITCH ? 0 : 100 * d0) + dd - 4800 + Math.floor(m / 10);
+  return [yr, mon, day];
+}
+const meanLabels = () => manifest.methods.filter(m => m.mean_jupiter).map(m => m.label).join(", ");
+const MAX_TESTS = 30; // a method's failed tests are kept as bits of a 32-bit mask
+async function runSearch() {
+  const v = id => $(id).value;
+  const bad = checkBoxes(["q-from", "q-to", "q-ky", "q-sy", "q-kay", "q-kday", "q-kd"]);
+  if (bad) { $("q-msg").textContent = bad; $("q-res").innerHTML = ""; $("q-more").hidden = true; return; }
+  const misses = +v("q-miss");
+  const NONE = -32768;
+  const tests = []; // [name, (c, i, X) => bool]; X: the index header
+  const kolAt = (c, i) => [c.koly[i] === NONE ? null : c.koly[i], KOLLAM_ORDER[c.kolm[i]], c.kold[i]];
+  if (v("q-ky")) tests.push(["Kollam year", (c, i, X) => c.koly[i] !== NONE && kolY(kolAt(c, i), X.jd0 + i) === +v("q-ky")]);
+  if (v("q-sy")) tests.push(["Śaka year", (c, i) => c.saka[i] !== NONE && sakaY(c.saka[i]) === +v("q-sy")]);
+  if (v("q-kay")) tests.push(["Kali year", (c, i) => c.kali[i] !== NONE && kaliY(c.kali[i]) === +v("q-kay")]);
+  if (v("q-kday")) tests.push(["Kali day", (c, i, X) => kDay(X.jd0 + i + X.kali_day_offset) === +v("q-kday")]);
+  if (v("q-km")) { const want = KOLLAM_ORDER.indexOf(v("q-km")); tests.push(["month", (c, i) => c.kolm[i] === want]); }
+  if (v("q-kd")) tests.push(["day of month", (c, i) => c.kold[i] === +v("q-kd")]);
+  if (v("q-wd")) tests.push(["weekday", (c, i) => c.wd[i] === +v("q-wd")]);
+  // the element at sunrise; or any time in the day: every one the day lists, its kṣaya ones, and the one at the next sunrise
+  // (for the last day held, the engine's element at sunrise on the day after, from the index header)
+  const occ = (k, want, mode) => mode === "sunrise" ? (c, i) => c[k + "0"][i] === want
+    : (c, i, X) => c[k + "0"][i] === want || c[k + "1"][i] === want || c[k + "2"][i] === want
+      || c[k + "k0"][i] === want || c[k + "k1"][i] === want || (i + 1 < X.days ? c[k + "0"][i + 1] === want : !!X.after_last && X.after_last[k] === want);
+  if (v("q-na")) tests.push(["nakṣatra", occ("nak", +v("q-na"), v("q-nr"))]);
+  if (v("q-ti")) tests.push(["tithi", occ("tit", +v("q-ti"), v("q-tr"))]);
+  PLANETS.forEach((p, k) => {
+    const r = v("q-p" + k);
+    if (r !== "") tests.push([`${p} in ${lab(names._rasi[+r])}`, (c, i) => c["pl" + k][i] === +r]);
+  });
+  const pjm = v("q-pjm");
+  if (pjm !== "") tests.push([`mean Jupiter in ${lab(names._rasi[+pjm])}`, (c, i) => c.pjm[i] === +pjm]);
+  if (!tests.length) { $("q-msg").textContent = "A year range alone is not enough: add an era year, a Kali day, a calendar element or a planet's rāśi."; return; }
+  if (tests.length > MAX_TESTS) { $("q-msg").textContent = "Too many conditions."; return; }
+  // The CE years to read: the range given (the whole period when none), narrowed by an era year or Kali day, which
+  // only speeds the search: every day is still tested on its own values. Kollam N (current) runs in CE 824+N to
+  // 825+N; Śaka N and Kali N (elapsed) in CE N+78 to N+79 and N−3101 to N−3100; Kali day 0 is JDN 588466.
+  let from = v("q-from") ? +v("q-from") : -Infinity, to = v("q-to") ? +v("q-to") : Infinity;
+  const narrow = (a, b) => { if (misses) return; from = Math.max(from, a); to = Math.min(to, b); };
+  // (with misses allowed an era-year or Kali-day condition may be the one missed, so it does not narrow the years)
+  const kyRaw = +v("q-ky") + (senseOf("kollam") === "elapsed" ? 1 : 0);
+  const cur = era => senseOf(era) === "current" ? 1 : 0;
+  if (v("q-ky")) narrow(824 + kyRaw, 825 + kyRaw + (KSTART === "kanya" ? 1 : 0));
+  if (v("q-sy")) narrow(78 + +v("q-sy") - cur("saka"), 79 + +v("q-sy") - cur("saka"));
+  if (v("q-kay")) narrow(+v("q-kay") - cur("kali") - 3101, +v("q-kay") - cur("kali") - 3100);
+  if (v("q-kday")) { const y = Math.floor((KALI_JDN + +v("q-kday") - KDAY0 - JDN_1_JAN_1_CE_JULIAN) / JULIAN_YEAR_DAYS) + 1; narrow(y - 1, y + 1); }
+  let ms = manifest.methods.filter(m => $("q-" + m.id).checked);
+  if (!ms.length) { $("q-msg").textContent = "Tick at least one method."; return; }
+  // mean Jupiter is held for the methods the manifest marks: a search on it leaves the others out, and says so
+  const leftOut = pjm !== "" ? ms.filter(m => !m.mean_jupiter).map(m => m.label) : [];
+  if (pjm !== "") ms = ms.filter(m => m.mean_jupiter);
+  if (!ms.length) { $("q-msg").textContent = `Mean Jupiter is held for ${meanLabels() || "no method"} only: tick one of them to search on mean Jupiter.`; $("q-res").innerHTML = ""; $("q-more").hidden = true; return; }
+  $("q-msg").textContent = "Searching…";
+  await new Promise(r => setTimeout(r, 0));
+  const X = [], missing = [];
+  for (const m of ms) { const x = await searchIndex(m.id); if (x && (pjm === "" || x.c.pjm)) X.push([m, x]); else missing.push(m.label); }
+  if (missing.length) { $("q-msg").textContent = `The search index for ${missing.join(", ")} at ${PLACES[PLACE]}${RULE === DEFAULT_RULE ? "" : " under this month rule"} could not be read; nothing was searched.`; $("q-res").innerHTML = ""; $("q-more").hidden = true; return; }
+  // no From or To: the years the index holds
+  from = Math.max(from, ...X.map(([, x]) => x.head.years[0])); to = Math.min(to, ...X.map(([, x]) => x.head.years[1]));
+  if (from > to) { $("q-msg").textContent = "The years given do not overlap: check the From and To years against the era year."; $("q-res").innerHTML = ""; $("q-more").hidden = true; return; }
+  const j0 = from < 1752 ? jdnJul(from, 1, 1) : from === 1752 ? jdnJul(1752, 1, 1) : jdnGreg(from, 1, 1);
+  const j1 = to < 1752 ? jdnJul(to, 12, 31) : jdnGreg(to, 12, 31);
+  // per day: the failed tests of each method as a bit mask; a day is kept if some method fails at most `misses`
+  const lo = Math.max(j0, ...X.map(([, x]) => x.head.jd0)), hi = Math.min(j1, ...X.map(([, x]) => x.head.jd0 + x.head.days - 1));
+  const jdns = [], masks = X.map(() => []);
+  const bits = n => { let k = 0; while (n) { n &= n - 1; k++; } return k; };
+  for (let j = lo; j <= hi; j++) {
+    let keep = false;
+    const row = X.map(([, x]) => {
+      const i = j - x.head.jd0;
+      let mask = 0;
+      for (let t = 0; t < tests.length; t++) if (!tests[t][1](x.c, i, x.head)) mask |= 1 << t;
+      if (bits(mask) <= misses) keep = true;
+      return mask;
+    });
+    if (!keep) continue;
+    jdns.push(j);
+    row.forEach((mk, k) => masks[k].push(mk));
+  }
+  const out = jdns.map((jdn, n) => {
+    const f = X.map((_, k) => bits(masks[k][n]));
+    return { jdn, masks: X.map((_, k) => masks[k][n]), best: Math.min(...f), full: f.filter(x => x === 0).length };
+  });
+  out.sort(v("q-sort") !== "best" ? (a, b) => a.jdn - b.jdn : (a, b) => a.best - b.best || b.full - a.full || a.jdn - b.jdn);
+  lastResults = { out, X, tests: tests.map(t => t[0]), spans: v("q-sort") === "spans" ? spansOf(out) : null, misses, lo, hi }; resShown = 0;
+  const nFull = out.filter(e => e.best === 0).length;
+  const yr = j => jdnCivil(j)[0];
+  const nSp = lastResults.spans ? lastResults.spans.length : 0;
+  $("q-msg").textContent = `${out.length} ${out.length === 1 ? "day" : "days"} found` + (lastResults.spans ? ` in ${nSp} ${nSp === 1 ? "span" : "spans"} of consecutive days` : "") + `: ${nFull} ${nFull === 1 ? "matches" : "match"} fully in at least one method` + (misses ? `, ${out.length - nFull} only with ${misses === 1 ? "one miss" : "up to two misses"}` : "") + `, at ${PLACES[PLACE]}, ${lo <= hi ? `${yr(lo)}–${yr(hi)} CE searched` : "no day in that range"}. Kollam months and days with month start: ${RULES[RULE]}; ${eraNote()}.` + (leftOut.length ? ` ${leftOut.join(", ")}: left out, no mean Jupiter held.` : "");
+  $("q-res").innerHTML = "";
+  showMore();
+}
+// runs of consecutive days among the days found (out in date order): [first index, last index] into out
+function spansOf(out) {
+  const sp = [];
+  out.forEach((e, n) => { if (n && e.jdn === out[n - 1].jdn + 1) sp[sp.length - 1][1] = n; else sp.push([n, n]); });
+  return sp;
+}
+const failedOfIn = (tests, mask) => tests.filter((_, t) => mask & (1 << t));
+// the Kollam date of the first method with its fewest misses (naming the method where it is a solar date
+// before the era), as a result shows it
+function kolText(e, X, tests) {
+  const k0 = e.masks.findIndex(mk => failedOfIn(tests, mk).length === e.best);
+  const x = X[k0][1], i = e.jdn - x.head.jd0;
+  const kol = x.c.kolm[i] < 0 ? null : [x.c.koly[i] === -32768 ? null : x.c.koly[i], KOLLAM_ORDER[x.c.kolm[i]], x.c.kold[i]];
+  const text = (kolHas(kol) && typeof kolY(kol, e.jdn) === "number" ? ` · Kollam ${kolY(kol, e.jdn)} ${esc(lab(kol[1], true))} ${kol[2]}` : kolHas(kol) ? ` · ${esc(lab(kol[1], true))} ${kol[2]} (Kollam: ${kolY(kol, e.jdn)})` : solarOf(kol) ? ` · ${esc(lab(kol[1], true))} ${kol[2]} (${BEFORE_ERA})` : "")
+    + (solarOf(kol) ? ` <span class="legend">(${esc(X[k0][0].label)})</span>` : "");
+  return { x, i, text };
+}
+const resLink = jdn => `<a href="${hashFor("day", { d: jdn })}" data-day="${jdn}">${ymdText(jdnCivil(jdn))} (${calName(jdn)})</a>`;
+function dayLine(e, X, tests) {
+  const { x, i, text } = kolText(e, X, tests);
+  const wd = names._weekday[x.c.wd[i] - 1];
+  const chips = X.map(([m], k) => {
+    const f = failedOfIn(tests, e.masks[k]);
+    if (!f.length) return `<span class="mk ok">${esc(SHORT[m.id])} ✓</span>`;
+    return `<span class="mk no">${esc(SHORT[m.id])} ✗ ${esc(f.join(", "))}</span>`;
+  }).join(" ");
+  return `<div class="res">${resLink(e.jdn)} · ${esc(names[wd].malayalam ? `${names[wd].malayalam[0]} ${english(wd)}` : english(wd))}` + text + `<div class="mks">${chips}</div></div>`;
+}
+const nDays = n => `${n} ${n === 1 ? "day" : "days"}`;
+// one span: its first and last day with their Kollam dates and its length, and per method the days in it that
+// hold in full (every day, or how many with the first and last, and the runs they make), and with misses allowed,
+// the days within the misses allowed likewise; opened, it lists its days
+function spanLine([a, b], out, X, tests, misses) {
+  const e0 = out[a], e1 = out[b], len = b - a + 1;
+  const bits = n => { let k = 0; while (n) { n &= n - 1; k++; } return k; };
+  const runText = js => {
+    let runs = 1;
+    for (let q = 1; q < js.length; q++) if (js[q] !== js[q - 1] + 1) runs++;
+    return js.length === len ? "every day" : `${nDays(js.length)}${runs > 1 ? ` in ${runs} runs` : ""}: ${esc(ymdText(jdnCivil(js[0])))} – ${esc(ymdText(jdnCivil(js[js.length - 1])))}`;
+  };
+  const chips = X.map(([m], k) => {
+    const full = [], near = [];
+    for (let n = a; n <= b; n++) { const f = bits(out[n].masks[k]); if (f === 0) full.push(out[n].jdn); if (f <= misses) near.push(out[n].jdn); }
+    const c = [full.length ? `<span class="mk ${full.length === len ? "ok" : "no"}">${esc(SHORT[m.id])} ✓ ${runText(full)}</span>` : `<span class="mk no">${esc(SHORT[m.id])} ✗ no day in full</span>`];
+    if (misses && near.length > full.length) c.push(`<span class="mk no">${esc(SHORT[m.id])} with ${misses === 1 ? "at most one miss" : "at most two misses"}: ${runText(near)}</span>`);
+    return c.join(" ");
+  }).join(" ");
+  const head = len === 1 ? `${resLink(e0.jdn)}${kolText(e0, X, tests).text}`
+    : `${resLink(e0.jdn)}${kolText(e0, X, tests).text} <b>to</b> ${resLink(e1.jdn)}${kolText(e1, X, tests).text} · ${nDays(len)}`;
+  // a span cut by the years searched may run on beyond them
+  const cut = [e0.jdn === lastResults.lo ? "starts on the first day searched" : "", e1.jdn === lastResults.hi ? "ends on the last day searched" : ""].filter(Boolean);
+  return `<details class="res span" data-a="${a}" data-b="${b}"><summary>${head}${cut.length ? ` <span class="legend">(${cut.join("; ")}: it may run on beyond)</span>` : ""}<div class="mks">${chips}</div></summary><div class="days"></div></details>`;
+}
+function showMore() {
+  const { out, X, tests, spans, misses } = lastResults;
+  const all = spans || out;
+  const part = all.slice(resShown, resShown + PAGE);
+  $("q-res").insertAdjacentHTML("beforeend", part.map(e => spans ? spanLine(e, out, X, tests, misses) : dayLine(e, X, tests)).join(""));
+  resShown += part.length;
+  $("q-more").hidden = resShown >= all.length;
+  $("q-more").textContent = `Show ${Math.min(PAGE, all.length - resShown)} more (${all.length - resShown} left)`;
+}
+// a span's days are listed when it is first opened, a page at a time as the results are
+function openSpan(det) {
+  const box = det.querySelector(".days");
+  if (!det.open || box.dataset.shown) return;
+  box.dataset.shown = "1";
+  const { out, X, tests } = lastResults, a = +det.dataset.a, b = +det.dataset.b;
+  const more = n => {
+    const upto = Math.min(b, n + PAGE - 1);
+    const old = box.querySelector(".spmore");
+    if (old) old.remove();
+    const html = [];
+    for (let k = n; k <= upto; k++) html.push(dayLine(out[k], X, tests));
+    box.insertAdjacentHTML("beforeend", html.join("") + (upto < b ? `<button type="button" class="spmore">Show ${Math.min(PAGE, b - upto)} more days (${b - upto} left)</button>` : ""));
+    const btn = box.querySelector(".spmore");
+    if (btn) btn.addEventListener("click", () => more(upto + 1));
+  };
+  more(a);
+}
+
+
+// ---- About and cite
+// the three citations of the About page as BibTeX and RIS (as CITATION.cff: authors, title, version, year, the data's DOI)
+function refFiles() {
+  const E = manifest.engine, doi = E.doi, yr = E.published.slice(0, 4), eng = "jyotirganita: A Python library for traditional and modern Indian calendrical astronomy";
+  const bib = [
+    `@misc{mathew_kerala_ephemeris_data,\n  author = {Mathew, Thomas and Mathew, Byju},\n  title = {{${TITLE}}},\n  version = {${VERSION}},\n  year = {${YEAR}},\n  publisher = {Zenodo},\n  doi = {${DATA_DOI}},\n  url = {https://doi.org/${DATA_DOI}},\n  note = {Version ${VERSION}. Data set. Licence: CC BY 4.0}\n}`,
+    `@misc{mathew_jyotirganita,\n  author = {Mathew, Thomas},\n  title = {{${eng}}},\n  version = {${E.version}},\n  year = {${yr}},\n  publisher = {Zenodo},\n  doi = {${doi}},\n  url = {https://doi.org/${doi}},\n  note = {Computer software}\n}`,
+    `@misc{mathew_kerala_ephemeris_software,\n  author = {Mathew, Thomas and Mathew, Byju},\n  title = {{${TITLE}}},\n  version = {${VERSION}},\n  year = {${YEAR}},\n  publisher = {GitHub},\n  url = {${CODE_URL}},\n  note = {Version ${VERSION}. Computer software. Licence: Apache-2.0}\n}`].join("\n\n") + "\n";
+  const ris = [
+    ["DATA", ["Mathew, Thomas", "Mathew, Byju"], TITLE, VERSION, [["PY", YEAR], ["PB", "Zenodo"], ["DO", DATA_DOI], ["UR", `https://doi.org/${DATA_DOI}`], ["N1", "Data set. Licence: CC BY 4.0"]]],
+    ["COMP", ["Mathew, Thomas"], eng, E.version, [["PY", yr], ["PB", "Zenodo"], ["DO", doi], ["UR", `https://doi.org/${doi}`]]],
+    ["COMP", ["Mathew, Thomas", "Mathew, Byju"], TITLE, VERSION, [["PY", YEAR], ["PB", "GitHub"], ["UR", CODE_URL], ["N1", "Computer software. Licence: Apache-2.0"]]],
+  ].map(([ty, au, ti, et, more]) => [`TY  - ${ty}`, ...au.map(a => `AU  - ${a}`), `TI  - ${ti}`, `ET  - ${et}`, ...more.map(([k, v]) => `${k}  - ${v}`), "ER  - "].join("\r\n")).join("\r\n\r\n") + "\r\n";
+  return { bib, ris };
+}
+function saveFile(name, text, type) {
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([text], { type }));
+  a.download = name;
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+}
+function renderAbout() {
+  const ddoi = `https://doi.org/${DATA_DOI}`;
+  $("citeall").innerHTML = `${esc(CITATION_AUTHORS)} (${esc(YEAR)}). <em>${esc(TITLE)}</em> (Version ${esc(VERSION)}) [Data set]. Zenodo. <a href="${esc(ddoi)}">${esc(ddoi)}</a>`;
+  $("citecode").innerHTML = `${esc(CITATION_AUTHORS)} (${esc(YEAR)}). <em>${esc(TITLE)}</em> (Version ${esc(VERSION)}) [Computer software]. GitHub. <a href="${esc(CODE_URL)}">${esc(CODE_URL)}</a>`;
+  $("pubyear").textContent = YEAR;
+  $("datadoi").href = $("datadoi").textContent = ddoi;
+  const E = manifest.engine, doi = `https://doi.org/${E.doi}`;
+  $("citeeng").innerHTML = `Mathew, T. (${esc(E.published.slice(0, 4))}). <em>jyotirganita: A Python library for traditional and modern Indian calendrical astronomy</em> (Version ${esc(E.version)}) [Computer software]. Zenodo. <a href="${esc(doi)}">${esc(doi)}</a>`;
+}
+
+// ---- what the page states besides the days, from the manifest: the engine's facts, its version and DOI, and the
+// seam counts of the year files (tools/manifest.py; tools/check_build.py check 7); the words are the site's own
+const CLOCK_SHORT = { ist: "IST" }; // the site's short name of a standard; otherwise the engine's title without its gloss
+const clockShort = c => c.war_time ? "war time" : (CLOCK_SHORT[c.standard] || c.title.replace(/\s*\(.*\)$/, ""));
+const clockGloss = c => (c.title.match(/\((.*)\)$/) || [])[1];
+const utcText = s => {  // an exact offset in minutes ("1927/6") as UTC+h:mm[:ss]
+  const [n, d] = s.split("/").map(Number), sec = Math.round(n * 60 / (d || 1)), a = Math.abs(sec);
+  const two = x => String(x).padStart(2, "0");
+  return `UTC${sec < 0 ? "−" : "+"}${Math.floor(a / 3600)}:${two(Math.floor(a % 3600 / 60))}${a % 60 ? ":" + two(a % 60) : ""}`;
+};
+const dateText = j => { const [y, m, d] = jdnCivil(j); return `${d} ${MONTHS_FULL[m - 1]} ${y}`; };
+const lonText = x => { const t = Math.round(x * 60); return `${Math.floor(t / 60)}°${String(t % 60).padStart(2, "0")}′ E`; };
+const NUMW = ["no", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten"];
+const andList = a => a.length < 2 ? a.join("") : `${a.slice(0, -1).join(", ")} and ${a[a.length - 1]}`;
+function applyFacts() {
+  const F = manifest.facts, E = manifest.engine;
+  LON = Object.fromEntries(Object.entries(F.places).map(([k, v]) => [k, v.longitude]));
+  CIVIL = F.civil.map(c => [c.from_jdn, c.offset, `${clockShort(c)} (${utcText(c.offset_min)})`, c.to_jdn]);
+  KOLLAM_ERA_JDN = F.kollam_era_jdn;
+  KANYA_EPOCH_JDN = F.kollam_kanya_epoch_jdn;
+  const jul = j => `${dateText(j)} (${calName(j)})`;
+  document.querySelectorAll(".kepoch").forEach(e => { e.textContent = jul(KOLLAM_ERA_JDN); });
+  document.querySelectorAll(".kepochm").forEach(e => { const [y, m] = jdnCivil(KOLLAM_ERA_JDN); e.textContent = `${MONTHS_FULL[m - 1]} ${y}`; });
+  $("t-kanya-epoch").textContent = jul(KANYA_EPOCH_JDN);
+  const D = F.delta_t;
+  if (D) {
+    document.querySelectorAll(".dt-year").forEach(e => { e.textContent = D.year; });
+    document.querySelectorAll(".dt-year-1").forEach(e => { e.textContent = D.year - 1; });
+    $("t-dt-end").textContent = dateText(D.before.range_end_jdn);
+    document.querySelectorAll(".dt-diff").forEach(e => { e.textContent = Math.abs(D.difference_s).toFixed(2); });
+    document.querySelectorAll(".iers-end").forEach(e => { e.textContent = dateText(D.after.range_end_jdn); });
+  }
+  document.querySelectorAll(".engv").forEach(e => { e.textContent = E.version; });
+  $("engyear").textContent = E.published.slice(0, 4);
+  $("engdoi").href = $("engdoi").textContent = `https://doi.org/${E.doi}`;
+  const pls = Object.keys(PLACES).filter(p => LON[p] !== undefined), p0 = pls[0];
+  const ahead = (c, p) => { const d = Math.round(c.offset - LON[p] * 4); return `${Math.abs(d)} minutes ${d < 0 ? "behind" : "ahead of"}`; };
+  const now = F.civil[F.civil.length - 1];
+  const behind = (c, p) => { const d = Math.round(c.offset - LON[p] * 4); return `${Math.abs(d)} minutes ${d < 0 ? "ahead of" : "behind"}`; };
+  $("t-lon").textContent = pls.map((p, i) => `${PLACES[p]} ${lonText(LON[p])}${i ? "" : `, ${behind(now, p)} ${clockShort(now)}`}`).join("; ");
+  const c0 = F.civil[0], g0 = clockGloss(c0);
+  let t = `They begin with ${clockShort(c0)} on ${dateText(c0.from_jdn)} (${utcText(c0.offset_min)}${g0 ? `, ${g0}` : ""}, about ${ahead(c0, p0)} ${PLACES[p0]}'s local mean time), so before that date the option shows local mean time`;
+  let base = c0;
+  const wars = [];
+  for (const c of F.civil.slice(1)) {
+    if (c.war_time) wars.push(c);
+    else if (clockShort(c) !== clockShort(base) || c.offset_min !== base.offset_min) { t += `; from ${dateText(c.from_jdn)} they give ${clockShort(c)} (${utcText(c.offset_min)})`; base = c; }
+  }
+  const wtext = [...new Set(wars.map(w => w.offset_min))].map(o => {
+    const ws = wars.filter(w => w.offset_min === o), hour = ws.every(w => w.offset === base.offset + 60);
+    return `${hour ? "the war-time hour" : "war time"} (${utcText(o)}) ${andList(ws.map(w => w.to_jdn === null ? `from ${dateText(w.from_jdn)}` : `from ${dateText(w.from_jdn)} to ${dateText(w.to_jdn - 1)}`))}`;
+  });
+  $("t-civil").textContent = `${t}${wtext.length ? `, with ${andList(wtext)}` : ""}.`;
+  // the short form for the notes under the calendar: local mean time before the first clock, each clock from its year
+  const yr = j => jdnCivil(j)[0], steps = [`local mean time before ${yr(c0.from_jdn)}`, `${clockShort(c0)} from ${yr(c0.from_jdn)}`];
+  let b2 = c0;
+  for (const c of F.civil.slice(1)) if (!c.war_time && (clockShort(c) !== clockShort(b2) || c.offset_min !== b2.offset_min)) { steps.push(`${clockShort(c)} from ${yr(c.from_jdn)}`); b2 = c; }
+  const wshort = wars.length ? `, with ${andList([...new Set(wars.map(w => w.offset_min))].map(o => { const ws = wars.filter(w => w.offset_min === o); return `${ws.every(w => w.offset === b2.offset + 60) ? "the war-time hour" : "war time"} ${andList(ws.map(w => w.to_jdn === null ? `from ${dateText(w.from_jdn)}` : `from ${dateText(w.from_jdn)} to ${dateText(w.to_jdn - 1)}`))}`; }))}` : "";
+  const last = F.civil[F.civil.length - 1];
+  CIVIL_NOTE = `${steps.join(", ")}${wshort}${last.to_jdn === null ? "" : `; none given from ${dateText(last.to_jdn)}`}`;
+  const trad = manifest.methods.filter(m => !m.preset.startsWith("modern"));
+  const yes = trad.filter(m => m.seam_days > 0), no = trad.filter(m => !m.seam_days);
+  const where = `at the ${NUMW[pls.length] || pls.length} places, under the default month rule`;
+  const one = m => `about one day in ${Math.round(m.days / m.seam_days)} (${m.seam_days.toLocaleString("en-US")} of ${yes.length > 1 ? `${m.label}'s` : "its"} ${m.days.toLocaleString("en-US")} days ${where})`;
+  $("m-seam").textContent = !yes.length ? `In these tables that happens in none of the methods (${where}).`
+    : `In these tables that happens in the ${andList(yes.map(m => m.label))} method${yes.length > 1 ? "s" : ""}${yes.length === 1 && no.length ? " alone" : ""}, on ${yes.map(one).join("; ")}${no.length ? `; the ${andList(no.map(m => m.label))} method${no.length > 1 ? "s have" : " has"} no such day` : ""}.`;
+}
+
+// ---- pages and links
+function showTab(tab) {
+  for (const k of ["home", "cal", "find", "about"]) {
+    $("v-" + k).hidden = tab !== k;
+    if (tab === k) $("t-" + k).setAttribute("aria-current", "page"); else $("t-" + k).removeAttribute("aria-current");
+  }
+  if (tab !== "cal") closePanels();
+  $("subt").hidden = tab !== "home";
+}
+function parseHash(h) {
+  const old = /^#d(\d+)$/.exec(h);
+  if (old) return { view: "day", p: { d: old[1] } };
+  const m = /^#(\w+)(?:\?(.*))?$/.exec(h);
+  if (!m) return { view: "", p: {} };
+  const alias = { conventions: "home", ephemeris: "month", search: "find", m: "month" };
+  return { view: alias[m[1]] || m[1], p: Object.fromEntries(new URLSearchParams(m[2] || "")) };
+}
+async function route() {
+  const { view, p } = parseHash(location.hash);
+  if (view === "find") { showTab("find"); return; }
+  if (view === "about") { showTab("about"); return; }
+  if (view === "settings") { openOpts(); history.replaceState(null, "", "#month"); return route(); }
+  if (view !== "month" && view !== "day") { showTab("home"); return; }
+  apply(p);
+  showTab("cal");
+  if (view === "day" && p.d && await openDay(+p.d)) return;
+  if (p.y && YEARS.includes(+p.y)) curYear = +p.y;
+  if (p.m && +p.m >= 1 && +p.m <= 12) curMonth = +p.m;
+  if (p.cols === "pl" || p.cols === "cal") COLS = p.cols;
+  VIEW = "month";
+  await render();
+}
+function setSize(delta) {
+  const now = parseFloat(getComputedStyle(document.documentElement).fontSize);
+  const next = Math.min(24, Math.max(12, now + delta));
+  document.documentElement.style.fontSize = next + "px";
+  try { localStorage.setItem("ke-size", String(next)); } catch (e) { /* storage may be blocked */ }
+}
+
+async function init() {
+  try { const s = localStorage.getItem("ke-size"); if (s) document.documentElement.style.fontSize = s + "px"; } catch (e) { /* ignore */ }
+  [manifest, names] = await Promise.all([fetch("data/manifest.json").then(r => r.json()), fetch("data/names.json").then(r => r.json())]);
+  applyFacts();
+  YEARS = [...new Set(manifest.methods.flatMap(m => m.places[PLACE]))].sort((a, b) => a - b);
+  manifest.methods.forEach(m => shown.add(m.id));
+  MAIN = manifest.methods[0].id; curYear = 1868; curMonth = 8;
+  $("s-methods").innerHTML = manifest.methods.map(m => `<label for="sm-${m.id}"><input type="checkbox" id="sm-${m.id}"> ${esc(m.label)}</label>`).join("");
+  $("s-main").innerHTML = manifest.methods.map(m => `<option value="${m.id}">${esc(m.label)}</option>`).join("");
+  $("pmonths").innerHTML = MONTHS.map((m, i) => `<button type="button" data-m="${i + 1}">${m}</button>`).join("");
+  try { const s = JSON.parse(localStorage.getItem("ke-settings") || "null"); if (s) apply(s); } catch (e) { /* ignore */ }
+  $("smaller").addEventListener("click", () => setSize(-2));
+  $("larger").addEventListener("click", () => setSize(2));
+  $("datebtn").addEventListener("click", () => toggle("picker", "datebtn"));
+  $("prev").addEventListener("click", () => VIEW === "day" ? stepDay(-1) : stepMonth(-1));
+  $("next").addEventListener("click", () => VIEW === "day" ? stepDay(1) : stepMonth(1));
+  $("vmonth").addEventListener("click", showMonthView);
+  $("vday").addEventListener("click", showDayView);
+  $("dprev").addEventListener("click", () => stepDay(-1));
+  $("dnext").addEventListener("click", () => stepDay(1));
+  $("dlink").addEventListener("click", copyLink);
+  $("dl-bib").addEventListener("click", () => saveFile("kerala-historical-ephemeris.bib", refFiles().bib, "application/x-bibtex"));
+  $("dl-ris").addEventListener("click", () => saveFile("kerala-historical-ephemeris.ris", refFiles().ris, "application/x-research-info-systems"));
+  $("v-about").addEventListener("click", e => {
+    const b = e.target.closest("button.cpy");
+    if (!b) return;
+    const done = ok => { b.textContent = ok ? "Copied" : "Select the text to copy"; };
+    try { navigator.clipboard.writeText($(b.dataset.c).textContent).then(() => done(true), () => done(false)); } catch (err) { done(false); }
+  });
+  $("py").addEventListener("change", setYear);
+  $("py-").addEventListener("click", () => stepYear(-1));
+  $("py+").addEventListener("click", () => stepYear(1));
+  $("pmonths").addEventListener("click", e => { const b = e.target.closest("button"); if (b) { curMonth = +b.dataset.m; VIEW = "month"; closePanels(); render(); } });
+  $("c-cal").addEventListener("click", () => { COLS = "cal"; render(); });
+  $("c-pl").addEventListener("click", () => { COLS = "pl"; render(); });
+  const on = (ids, fn) => ids.forEach(id => $(id).addEventListener("change", e => { fn(e.target.value); settingsChanged(); }));
+  on(["s-times"], v => { showNalika = v === "nalika"; });
+  on(["s-clock"], v => { civilClock = v === "civil"; });
+  on(["s-rule", "q-mr"], v => { RULE = v; });
+  on(["s-years", "q-ys"], v => { YSENSE = v; });
+  on(["s-kday", "q-kdb"], v => { KDAY0 = +v; });
+  on(["s-kstart", "q-ks"], v => { KSTART = v; });
+  on(["s-place", "q-place"], v => { PLACE = v; });
+  on(["s-main"], v => { MAIN = v; });
+  // the options start closed, as one line that says what is chosen; a tap on it opens them
+  $("dtable").addEventListener("click", () => { const on = !$("dayview").classList.contains("astable"); $("dayview").classList.toggle("astable", on); $("dtable").setAttribute("aria-pressed", String(on)); $("dtable").textContent = on ? "Show as cards" : "Compare all methods as a table"; });
+  $("tablewrap").addEventListener("click", e => {
+    const a = e.target.closest("tr.dh a");
+    if (!a || !sideOn() || e.button !== 0 || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+    e.preventDefault();
+    sideJdn = +a.closest("tr").id.slice(1);
+    renderSide(lastFiles, sideDays);
+  });
+  WIDE.addEventListener("change", () => { if (VIEW === "month") render(); });
+  // a field brought into view (focus, the keyboard) stops above the Search strip, however tall its message makes it
+  const dockH = () => document.documentElement.style.setProperty("--dockh", `${document.querySelector(".find .dock").offsetHeight}px`);
+  if (window.ResizeObserver) new ResizeObserver(dockH).observe(document.querySelector(".find .dock"));
+  manifest.methods.forEach(m => $("sm-" + m.id).addEventListener("change", e => { e.target.checked ? shown.add(m.id) : shown.delete(m.id); render(); }));
+  // name lists for the search, from a year that holds every tithi and nakṣatra
+  const b = await loadMain(manifest.methods[0].id, YEARS.includes(1825) ? 1825 : YEARS[0]);
+  if (b) { const c = b.cols; b.days.forEach(d => { d[c.indexOf("tithi")].forEach(e => TITHI[e[0]] = e[1]); d[c.indexOf("nakshatra")].forEach(e => NAK[e[0]] = e[1]); }); }
+  fillSearch(); fillGoMonths();
+  $("gcal").addEventListener("change", () => { fillGoMonths(); setLimits(); });
+  $("ggo").addEventListener("click", goDate);
+  $("q-go").addEventListener("click", runSearch);
+  $("q-clear").addEventListener("click", clearSearch);
+  $("q-more").addEventListener("click", showMore);
+  $("q-res").addEventListener("toggle", e => { if (e.target.matches && e.target.matches("details.span")) openSpan(e.target); }, true);
+  for (const id of LIMITED) $(id).addEventListener("input", () => markBox(id));
+  setLimits(); renderAbout(); syncSettings();
+  window.addEventListener("hashchange", route);
+  await route();
+}
+init().catch(e => { document.querySelector("main").insertAdjacentHTML("beforeend", `<p class="msg">The data files did not load, so the tables cannot be shown. Reload the page. (${esc(e.message)})</p>`); });
+</script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: >-
+  If you use these tables, cite this dataset. For the site's code,
+  use the software citation under About and cite.
+type: dataset
+title: >-
+  Kerala Historical Ephemeris: Daily calendar elements and planetary
+  positions from traditional Indian and modern astronomy, 500–2025 CE
+authors:
+  - family-names: Mathew
+    given-names: Thomas
+    affiliation: >-
+      PG & Research Department of Physics,
+      St. Stephen's College, Uzhavoor, Kottayam, Keralam, India
+    orcid: "https://orcid.org/0000-0002-5289-4056"
+  - family-names: Mathew
+    given-names: Byju
+    affiliation: >-
+      Department of Malayalam,
+      B. C. M. College Kottayam (Autonomous), Keralam, India
+version: "1.0.0"
+doi: 10.5281/zenodo.24264112
+date-released: 2026-11-15
+url: "https://thomas-mathew-lab.github.io/kerala-historical-ephemeris/"
+repository-code: "https://github.com/thomas-mathew-lab/kerala-historical-ephemeris"
+license: CC-BY-4.0
+abstract: >-
+  Daily calendar elements and planetary positions for 500–2025 CE
+  at Thrissur, Kozhikode and Thiruvananthapuram, computed by
+  jyotirganita using Parahita, Āryabhaṭīya, Sūrya-siddhānta and
+  modern astronomy.
+references:
+  - type: software
+    title: "jyotirganita: A Python library for traditional and modern Indian calendrical astronomy"
+    authors:
+      - family-names: Mathew
+        given-names: Thomas
+    version: "1.0.0"
+    doi: 10.5281/zenodo.23861572
+    year: 2026
+# This record describes the dataset, not the site software.
+# The ephemeris data and text use CC-BY-4.0; the site code uses Apache-2.0.
+# Honorifics are omitted from the structured personal names.
