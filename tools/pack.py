@@ -16,7 +16,8 @@ and the SHA-256 of the manifest it checked equal to this manifest's (run manifes
 then pack, with nothing changed in between), and every file packed must have the SHA-256 the report
 records for it (tools/digest.py), each file hashed from the bytes that are packed; the report is
 copied beside the site as check_build.json. With
---release the page must hold none of the preview placeholders (PLACEHOLDERS below).
+--release the page must hold none of the preview placeholders (PLACEHOLDERS below), and the manifest must cover
+every method, place, year and month rule of tools/site.json, with mean Jupiter for exactly the methods it marks.
 """
 
 from __future__ import annotations
@@ -29,6 +30,7 @@ import shutil
 import sys
 from pathlib import Path
 
+from config import ALT_RULES, FIRST, LAST, MEAN_JUPITER, METHODS, PLACES
 from digest import shipped
 
 data, site, out = (Path(a) for a in sys.argv[1:4])
@@ -67,6 +69,23 @@ if out.exists() and any(out.iterdir()):
 manifest = json.loads((data / "manifest.json").read_text())
 if not manifest.get("gz"):
     raise SystemExit("the manifest does not say gz: run tools/manifest.py --gz first")
+# a release covers what tools/site.json sets, in full: every method, place, year and month rule, and mean
+# Jupiter for exactly the methods it marks (the 1.0.0 archive shipped a build made before the mean Jupiter
+# files under a page that offers them; found 24 Nov 2026). A preview may be a trial of a few years.
+if "--release" in sys.argv:
+    full = list(range(FIRST, LAST + 1))
+    if [m["id"] for m in manifest["methods"]] != list(METHODS):
+        raise SystemExit(f"manifest methods {[m['id'] for m in manifest['methods']]}, tools/site.json {list(METHODS)}")
+    for m in manifest["methods"]:
+        if sorted(m["places"]) != sorted(PLACES) or any(m["places"][pl] != full for pl in PLACES):
+            raise SystemExit(f"manifest: {m['id']} does not hold every place {sorted(PLACES)} for every year {FIRST}-{LAST}")
+        if sorted(m["month_rules"]) != sorted(["aparahna_parts", *ALT_RULES]):
+            raise SystemExit(f"manifest: {m['id']} month rules {m['month_rules']}, tools/site.json {ALT_RULES} besides aparahna_parts")
+    held = sorted(m["id"] for m in manifest["methods"] if m.get("mean_jupiter") is True)
+    if held != MEAN_JUPITER:
+        raise SystemExit(f"the manifest holds mean Jupiter for {held or 'no method'}, tools/site.json for {MEAN_JUPITER}: "
+                         "add the mean Jupiter files (tools/mean_jupiter.py), then run build_index.py --after, "
+                         "manifest.py --gz and check_build.py")
 # the inventory: the files the manifest lists, no more and no fewer
 want = set()
 for m in manifest["methods"]:

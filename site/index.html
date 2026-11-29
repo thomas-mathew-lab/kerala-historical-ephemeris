@@ -68,12 +68,13 @@ input[aria-invalid="true"] { border-color: var(--warn-ink); background: var(--wa
 nav { display: flex; gap: 0.2rem; flex-wrap: wrap; font-size: 0.9rem; }
 nav a { text-decoration: none; color: var(--muted); padding: 0.25rem 0.55rem; border-radius: 99px; }
 nav a[aria-current="page"] { background: var(--accent); color: var(--card); font-weight: 600; }
-.bar { position: sticky; top: 0; z-index: 30; background: var(--paper); padding: 0.4rem 0; display: flex; gap: 0.35rem; align-items: center; border-bottom: 1px solid var(--rule); }
+.bar { position: sticky; top: 0; z-index: 30; background: var(--paper); padding: 0.4rem 0; display: flex; flex-wrap: wrap; gap: 0.35rem; align-items: center; border-bottom: 1px solid var(--rule); }
+/* the Month/Day switch keeps its full width; on a narrow screen with large text it moves to its own line */
 .bar .date { flex: 1; font-weight: 700; font-family: var(--display); font-size: 1.05rem; text-align: left; display: flex; justify-content: space-between; align-items: center; }
 .bar .date small { font-family: var(--body); font-weight: 400; color: var(--muted); font-size: 0.85rem; margin-left: 0.35rem; }
 .icon { min-width: 2.6rem; padding: 0.4rem; font-size: 1.1rem; }
 a.icon { display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; min-height: 2.5rem; background: var(--card); border: 1px solid var(--rule); border-radius: 8px; color: var(--ink); text-decoration: none; }
-.seg { display: inline-flex; border: 1px solid var(--rule); border-radius: 8px; overflow: hidden; }
+.seg { display: inline-flex; flex: none; border: 1px solid var(--rule); border-radius: 8px; overflow: hidden; }
 .seg button { border: 0; border-radius: 0; padding: 0.4rem 0.6rem; }
 .seg button[aria-pressed="true"] { background: var(--accent); color: var(--card); font-weight: 600; }
 .chips { display: flex; flex-wrap: wrap; gap: 0.3rem; padding: 0.35rem 0 0; }
@@ -289,7 +290,8 @@ html { scroll-padding-bottom: calc(var(--dockh, 6rem) + 0.75rem); }
 #q-msg { color: var(--ink); background: var(--card); border: 1px solid var(--rule); border-left: 4px solid var(--accent); border-radius: 8px; padding: 0.45rem 0.7rem; font-size: 0.9rem; }
 #q-msg:empty { display: none; }
 @media (min-width: 64rem) {
-  .find { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); align-items: start; column-gap: 1.3rem; }
+  /* the form spans both rows: its extra height goes to the results row (1fr), so the results start just below the dock */
+  .find { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); grid-template-rows: auto 1fr; align-items: start; column-gap: 1.3rem; }
   .find .fform { grid-column: 1; grid-row: 1 / span 2; }
   .find .dock { grid-column: 2; grid-row: 1; position: sticky; top: 0.5rem; bottom: auto; border: 1px solid var(--rule); border-radius: 12px; background: var(--card); padding: 0.8rem; box-shadow: none; }
   html { scroll-padding-bottom: 0; }
@@ -510,11 +512,12 @@ html { scroll-padding-bottom: calc(var(--dockh, 6rem) + 0.75rem); }
       <h3>How to cite</h3>
       <dl>
         <dt>The data</dt><dd><span id="citeall"></span> <button type="button" class="cpy" data-c="citeall">Copy</button></dd>
+        <dt>All versions</dt><dd><span id="citeallv"></span> <button type="button" class="cpy" data-c="citeallv">Copy</button><br>This citation identifies all versions of the data, and its DOI leads to the latest; the one above identifies this version.</dd>
         <dt>Please also cite</dt><dd><span id="citeeng"></span> <button type="button" class="cpy" data-c="citeeng">Copy</button></dd>
         <dt>The software</dt><dd><span id="citecode"></span> <button type="button" class="cpy" data-c="citecode">Copy</button></dd>
+        <dt>Reference managers</dt><dd>Download the four citations above (this data version, all versions, jyotirganita and the site software) for Zotero, Mendeley or EndNote: <button type="button" id="dl-bib">BibTeX</button> <button type="button" id="dl-ris">RIS</button></dd>
         <dt>Using a result</dt><dd>Please say which place and method you used.</dd>
-        <dt>Status</dt><dd>The data and the site software are version 1.0.0, published in <span id="pubyear"></span>. The data are archived on Zenodo under the DOI <a id="datadoi" href=""></a>; the code is on <a href="https://github.com/thomas-mathew-lab/kerala-historical-ephemeris">GitHub</a>. jyotirganita has its own version and DOI, given in its citation.</dd>
-        <dt>Reference managers</dt><dd>The three citations above as a file for Zotero, Mendeley or EndNote, which can give them in other styles: <button type="button" id="dl-bib">BibTeX</button> <button type="button" id="dl-ris">RIS</button></dd>
+        <dt>Status</dt><dd>The data and the site software are version 1.1.0, published in <span id="pubyear"></span>. The data are archived on Zenodo under the DOI <a id="datadoi" href=""></a> for this version; the code is on <a href="https://github.com/thomas-mathew-lab/kerala-historical-ephemeris">GitHub</a>. jyotirganita has its own version and DOI, given in its citation.</dd>
       </dl>
       <h3>Authors, licences and contact</h3>
       <dl>
@@ -525,7 +528,7 @@ html { scroll-padding-bottom: calc(var(--dockh, 6rem) + 0.75rem); }
     </div>
   </section>
 
-  <footer>Kerala Historical Ephemeris, version 1.0.0 · Dr Thomas Mathew and Fr. Byju Mathew · <a href="#about">About and cite</a></footer>
+  <footer>Kerala Historical Ephemeris, version 1.1.0 · Dr Thomas Mathew and Fr. Byju Mathew · <a href="#about">About and cite</a></footer>
 </main>
 <script>
 "use strict";
@@ -984,6 +987,8 @@ async function render() {
   } catch (e) {
     if (seq !== renderSeq) return;
     $("tablewrap").innerHTML = $("daywrap").innerHTML = `<p class="msg">${esc(loadError(e))}</p>`;
+    // nothing of an earlier place, year or rule stays beside the message
+    renderSide([], []);
     return;
   }
   if (seq !== renderSeq) return;
@@ -1138,6 +1143,7 @@ function renderNotes(files) {
 
 // ---- moving around
 async function openDay(jdn, msg) {
+  if (!Number.isInteger(jdn)) { $("ymsg").textContent = "That link does not name a whole day (its day number has a fraction or is not a number)."; return false; }
   let y;
   try { y = await yearOf(jdn); } catch (e) { $("ymsg").textContent = loadError(e); return false; }
   if (y === null) { $("ymsg").textContent = `That day is outside the years this site holds (${span()}).`; return false; }
@@ -1173,9 +1179,11 @@ async function showDayView() {
 const TITLE = "Kerala Historical Ephemeris: Daily calendar elements and planetary positions from traditional Indian and modern astronomy, 500–2025 CE";
 // APA 7 citations of this release: the year, the data's DOI (its Zenodo record) and the code's repository
 const CITATION_AUTHORS = "Mathew, T., & Mathew, B.";
-const VERSION = "1.0.0";
+const VERSION = "1.1.0";
 const YEAR = "2026";
-const DATA_DOI = "10.5281/zenodo.24264112";
+const DATA_DOI = "10.5281/zenodo.24644053";
+// the concept DOI: every version of the data together (Zenodo record 24264111)
+const CONCEPT_DOI = "10.5281/zenodo.24264111";
 const CODE_URL = "https://github.com/thomas-mathew-lab/kerala-historical-ephemeris";
 const siteUrl = () => location.href.split("#")[0];
 function copyLink() {
@@ -1217,8 +1225,10 @@ function syncSettings() {
   $("q-kayl").textContent = `Kali year (${senseOf("kali")})`; $("q-kdayl").textContent = `Kali day (epoch day = ${KDAY0})`;
 }
 function settingsChanged() {
+  // the form's boxes first follow the settings (a chip reset changes only the settings), so a search re-run reads them
+  syncSettings();
   fillGoMonths(); fillSearch(); setLimits(); renderAbout();
-  if (lastResults) runSearch();
+  if (searchLive) runSearch();
   render();
 }
 
@@ -1342,21 +1352,27 @@ function fillSearch() {
   const rasiOpts = any + names._rasi.map((r, i) => `<option value="${i}">${esc(lab(r))}</option>`).join("");
   $("q-planets").innerHTML = PLANETS.map((p, i) => `<label class="f" for="q-p${i}">${p}<select id="q-p${i}">${rasiOpts}</select></label>`).join("");
   $("q-pjm").innerHTML = rasiOpts;
-  $("q-pjm-note").textContent = `Mean Jupiter is held for ${meanLabels() || "no method"} only: a search on it leaves the other methods out.`;
+  // a copy whose data hold no mean Jupiter offers no mean Jupiter search
+  $("q-pjm").closest(".grid").hidden = $("q-pjm-note").hidden = !meanLabels();
+  $("q-pjm-note").textContent = `Mean Jupiter is held for ${meanLabels()} only: a search on it leaves the other methods out.`;
   if (!$("q-methods").children.length) {
     // the same choice as Settings' methods: ticking one here changes it there, so a result opens with its methods shown
     $("q-methods").innerHTML = manifest.methods.map(m => `<label for="q-${m.id}"><input type="checkbox" id="q-${m.id}"${shown.has(m.id) ? " checked" : ""}> ${esc(m.label)}</label>`).join("");
-    manifest.methods.forEach(m => $("q-" + m.id).addEventListener("change", e => { e.target.checked ? shown.add(m.id) : shown.delete(m.id); render(); }));
+    manifest.methods.forEach(m => $("q-" + m.id).addEventListener("change", e => { e.target.checked ? shown.add(m.id) : shown.delete(m.id); $("sm-" + m.id).checked = e.target.checked; if (searchLive) runSearch(); render(); }));
   }
   for (const id of Q_SELECTS) $(id).value = keep[id];
 }
 function clearSearch() {
+  searchGen++; searchLive = false; // a search still loading is dropped
   for (const id of Q_SELECTS) $(id).value = "";
   for (const id of Q_INPUTS) { $(id).value = ""; $(id).setAttribute("aria-invalid", "false"); }
   $("q-tr").value = "sunrise"; $("q-nr").value = "sunrise"; $("q-miss").value = "0"; $("q-sort").value = "best";
   $("q-msg").textContent = ""; $("q-res").innerHTML = ""; $("q-more").hidden = true; lastResults = null;
 }
-let lastResults = null, resShown = 0;
+// searchLive: a search is on show or loading, so a change of method, place or option runs it again
+let lastResults = null, resShown = 0, searchGen = 0, searchLive = false;
+// a refused search leaves no earlier answers on show
+function refuse(msg) { $("q-msg").textContent = msg; $("q-res").innerHTML = ""; $("q-more").hidden = true; lastResults = null; searchLive = false; }
 const PAGE = 100;
 // The whole-period search index (tools/build_index.py): per method, place and month rule, the values the search
 // tests for every day held, copied from the year files (the build reads every file back against them).
@@ -1387,7 +1403,8 @@ function indexOf(mid, rule) {
   const e = manifest.index && manifest.index[mid] && manifest.index[mid][PLACE] && manifest.index[mid][PLACE][rule];
   if (!e) return Promise.resolve(null);
   const k = e.file;
-  if (!(k in IDX)) IDX[k] = getBin("data/" + e.file).catch(() => null);
+  // a file that failed to load is not kept as failed: the next search tries it again
+  if (!(k in IDX)) IDX[k] = getBin("data/" + e.file).catch(() => null).then(x => { if (!x) delete IDX[k]; return x; });
   return IDX[k];
 }
 async function searchIndex(mid) {
@@ -1413,9 +1430,14 @@ function jdnCivil(j) {
 const meanLabels = () => manifest.methods.filter(m => m.mean_jupiter).map(m => m.label).join(", ");
 const MAX_TESTS = 30; // a method's failed tests are kept as bits of a 32-bit mask
 async function runSearch() {
-  const v = id => $(id).value;
+  const gen = ++searchGen; searchLive = true;
+  // a new search (or one re-run because a method, the place or an option changed) first takes the old answers away
+  $("q-res").innerHTML = ""; $("q-more").hidden = true; lastResults = null;
+  // the form as it was when Search was pressed: a field changed while the index loads does not enter this search
+  const snap = Object.fromEntries([...document.querySelectorAll("#v-find input, #v-find select")].filter(e => e.id).map(e => [e.id, e.value]));
+  const v = id => snap[id];
   const bad = checkBoxes(["q-from", "q-to", "q-ky", "q-sy", "q-kay", "q-kday", "q-kd"]);
-  if (bad) { $("q-msg").textContent = bad; $("q-res").innerHTML = ""; $("q-more").hidden = true; return; }
+  if (bad) { refuse(bad); return; }
   const misses = +v("q-miss");
   const NONE = -32768;
   const tests = []; // [name, (c, i, X) => bool]; X: the index header
@@ -1440,8 +1462,8 @@ async function runSearch() {
   });
   const pjm = v("q-pjm");
   if (pjm !== "") tests.push([`mean Jupiter in ${lab(names._rasi[+pjm])}`, (c, i) => c.pjm[i] === +pjm]);
-  if (!tests.length) { $("q-msg").textContent = "A year range alone is not enough: add an era year, a Kali day, a calendar element or a planet's rāśi."; return; }
-  if (tests.length > MAX_TESTS) { $("q-msg").textContent = "Too many conditions."; return; }
+  if (!tests.length) { refuse("A year range alone is not enough: add an era year, a Kali day, a calendar element or a planet's rāśi."); return; }
+  if (tests.length > MAX_TESTS) { refuse("Too many conditions."); return; }
   // The CE years to read: the range given (the whole period when none), narrowed by an era year or Kali day, which
   // only speeds the search: every day is still tested on its own values. Kollam N (current) runs in CE 824+N to
   // 825+N; Śaka N and Kali N (elapsed) in CE N+78 to N+79 and N−3101 to N−3100; Kali day 0 is JDN 588466.
@@ -1455,19 +1477,20 @@ async function runSearch() {
   if (v("q-kay")) narrow(+v("q-kay") - cur("kali") - 3101, +v("q-kay") - cur("kali") - 3100);
   if (v("q-kday")) { const y = Math.floor((KALI_JDN + +v("q-kday") - KDAY0 - JDN_1_JAN_1_CE_JULIAN) / JULIAN_YEAR_DAYS) + 1; narrow(y - 1, y + 1); }
   let ms = manifest.methods.filter(m => $("q-" + m.id).checked);
-  if (!ms.length) { $("q-msg").textContent = "Tick at least one method."; return; }
+  if (!ms.length) { refuse("Tick at least one method."); return; }
   // mean Jupiter is held for the methods the manifest marks: a search on it leaves the others out, and says so
   const leftOut = pjm !== "" ? ms.filter(m => !m.mean_jupiter).map(m => m.label) : [];
   if (pjm !== "") ms = ms.filter(m => m.mean_jupiter);
-  if (!ms.length) { $("q-msg").textContent = `Mean Jupiter is held for ${meanLabels() || "no method"} only: tick one of them to search on mean Jupiter.`; $("q-res").innerHTML = ""; $("q-more").hidden = true; return; }
+  if (!ms.length) { refuse(meanLabels() ? `Mean Jupiter is held for ${meanLabels()} only: tick one of them to search on mean Jupiter.` : "This copy of the site holds no mean Jupiter, so it cannot be searched on."); return; }
   $("q-msg").textContent = "Searching…";
   await new Promise(r => setTimeout(r, 0));
+  if (gen !== searchGen) return;
   const X = [], missing = [];
-  for (const m of ms) { const x = await searchIndex(m.id); if (x && (pjm === "" || x.c.pjm)) X.push([m, x]); else missing.push(m.label); }
-  if (missing.length) { $("q-msg").textContent = `The search index for ${missing.join(", ")} at ${PLACES[PLACE]}${RULE === DEFAULT_RULE ? "" : " under this month rule"} could not be read; nothing was searched.`; $("q-res").innerHTML = ""; $("q-more").hidden = true; return; }
+  for (const m of ms) { const x = await searchIndex(m.id); if (gen !== searchGen) return; if (x && (pjm === "" || x.c.pjm)) X.push([m, x]); else missing.push(m.label); }
+  if (missing.length) { refuse(`The search index for ${missing.join(", ")} at ${PLACES[PLACE]}${RULE === DEFAULT_RULE ? "" : " under this month rule"} could not be read; nothing was searched.`); return; }
   // no From or To: the years the index holds
   from = Math.max(from, ...X.map(([, x]) => x.head.years[0])); to = Math.min(to, ...X.map(([, x]) => x.head.years[1]));
-  if (from > to) { $("q-msg").textContent = "The years given do not overlap: check the From and To years against the era year."; $("q-res").innerHTML = ""; $("q-more").hidden = true; return; }
+  if (from > to) { refuse("The years given do not overlap: check the From and To years against the era year."); return; }
   const j0 = from < 1752 ? jdnJul(from, 1, 1) : from === 1752 ? jdnJul(1752, 1, 1) : jdnGreg(from, 1, 1);
   const j1 = to < 1752 ? jdnJul(to, 12, 31) : jdnGreg(to, 12, 31);
   // per day: the failed tests of each method as a bit mask; a day is kept if some method fails at most `misses`
@@ -1499,6 +1522,25 @@ async function runSearch() {
   $("q-msg").textContent = `${out.length} ${out.length === 1 ? "day" : "days"} found` + (lastResults.spans ? ` in ${nSp} ${nSp === 1 ? "span" : "spans"} of consecutive days` : "") + `: ${nFull} ${nFull === 1 ? "matches" : "match"} fully in at least one method` + (misses ? `, ${out.length - nFull} only with ${misses === 1 ? "one miss" : "up to two misses"}` : "") + `, at ${PLACES[PLACE]}, ${lo <= hi ? `${yr(lo)}–${yr(hi)} CE searched` : "no day in that range"}. Kollam months and days with month start: ${RULES[RULE]}; ${eraNote()}.` + (leftOut.length ? ` ${leftOut.join(", ")}: left out, no mean Jupiter held.` : "");
   $("q-res").innerHTML = "";
   showMore();
+  revealResults();
+}
+// after a search, the first result is brought into view when it is not already seen whole: on a wide screen just
+// below the Search box, which stays at the top as the page scrolls; on a narrow one with the Search box and its
+// message above it, the box then sitting in its place above the results
+function revealResults() {
+  const first = $("q-res").firstElementChild;
+  if (!first || $("v-find").hidden) return; // a search re-run from the calendar does not move the calendar
+  const dock = document.querySelector(".find .dock"), gap = 12;
+  const r = first.getBoundingClientRect();
+  if (WIDE.matches) {
+    const below = dock.getBoundingClientRect().bottom + gap;
+    if (r.top >= below && r.bottom <= innerHeight) return;
+    scrollTo({ top: Math.max(0, r.top + scrollY - dock.offsetHeight - 2 * gap) });
+  } else {
+    if (r.top >= 0 && r.bottom <= dock.getBoundingClientRect().top) return;
+    const fres = document.querySelector(".find .fres").getBoundingClientRect();
+    scrollTo({ top: Math.max(0, fres.top + scrollY - dock.offsetHeight - gap) });
+  }
 }
 // runs of consecutive days among the days found (out in date order): [first index, last index] into out
 function spansOf(out) {
@@ -1583,18 +1625,21 @@ function openSpan(det) {
 
 
 // ---- About and cite
-// the three citations of the About page as BibTeX and RIS (as CITATION.cff: authors, title, version, year, the data's DOI)
+// the four citations of the About page as BibTeX and RIS (as CITATION.cff: authors, title, version, year, the data's DOI;
+// the all-versions entry carries the concept DOI and no version)
 function refFiles() {
   const E = manifest.engine, doi = E.doi, yr = E.published.slice(0, 4), eng = "jyotirganita: A Python library for traditional and modern Indian calendrical astronomy";
   const bib = [
     `@misc{mathew_kerala_ephemeris_data,\n  author = {Mathew, Thomas and Mathew, Byju},\n  title = {{${TITLE}}},\n  version = {${VERSION}},\n  year = {${YEAR}},\n  publisher = {Zenodo},\n  doi = {${DATA_DOI}},\n  url = {https://doi.org/${DATA_DOI}},\n  note = {Version ${VERSION}. Data set. Licence: CC BY 4.0}\n}`,
+    `@misc{mathew_kerala_ephemeris_all_versions,\n  author = {Mathew, Thomas and Mathew, Byju},\n  title = {{${TITLE}}},\n  year = {${YEAR}},\n  publisher = {Zenodo},\n  doi = {${CONCEPT_DOI}},\n  url = {https://doi.org/${CONCEPT_DOI}},\n  note = {All versions. Data set. Licence: CC BY 4.0}\n}`,
     `@misc{mathew_jyotirganita,\n  author = {Mathew, Thomas},\n  title = {{${eng}}},\n  version = {${E.version}},\n  year = {${yr}},\n  publisher = {Zenodo},\n  doi = {${doi}},\n  url = {https://doi.org/${doi}},\n  note = {Computer software}\n}`,
     `@misc{mathew_kerala_ephemeris_software,\n  author = {Mathew, Thomas and Mathew, Byju},\n  title = {{${TITLE}}},\n  version = {${VERSION}},\n  year = {${YEAR}},\n  publisher = {GitHub},\n  url = {${CODE_URL}},\n  note = {Version ${VERSION}. Computer software. Licence: Apache-2.0}\n}`].join("\n\n") + "\n";
   const ris = [
     ["DATA", ["Mathew, Thomas", "Mathew, Byju"], TITLE, VERSION, [["PY", YEAR], ["PB", "Zenodo"], ["DO", DATA_DOI], ["UR", `https://doi.org/${DATA_DOI}`], ["N1", "Data set. Licence: CC BY 4.0"]]],
+    ["DATA", ["Mathew, Thomas", "Mathew, Byju"], TITLE, null, [["PY", YEAR], ["PB", "Zenodo"], ["DO", CONCEPT_DOI], ["UR", `https://doi.org/${CONCEPT_DOI}`], ["N1", "All versions. Data set. Licence: CC BY 4.0"]]],
     ["COMP", ["Mathew, Thomas"], eng, E.version, [["PY", yr], ["PB", "Zenodo"], ["DO", doi], ["UR", `https://doi.org/${doi}`]]],
     ["COMP", ["Mathew, Thomas", "Mathew, Byju"], TITLE, VERSION, [["PY", YEAR], ["PB", "GitHub"], ["UR", CODE_URL], ["N1", "Computer software. Licence: Apache-2.0"]]],
-  ].map(([ty, au, ti, et, more]) => [`TY  - ${ty}`, ...au.map(a => `AU  - ${a}`), `TI  - ${ti}`, `ET  - ${et}`, ...more.map(([k, v]) => `${k}  - ${v}`), "ER  - "].join("\r\n")).join("\r\n\r\n") + "\r\n";
+  ].map(([ty, au, ti, et, more]) => [`TY  - ${ty}`, ...au.map(a => `AU  - ${a}`), `TI  - ${ti}`, ...(et ? [`ET  - ${et}`] : []), ...more.map(([k, v]) => `${k}  - ${v}`), "ER  - "].join("\r\n")).join("\r\n\r\n") + "\r\n";
   return { bib, ris };
 }
 function saveFile(name, text, type) {
@@ -1610,6 +1655,8 @@ function renderAbout() {
   $("citecode").innerHTML = `${esc(CITATION_AUTHORS)} (${esc(YEAR)}). <em>${esc(TITLE)}</em> (Version ${esc(VERSION)}) [Computer software]. GitHub. <a href="${esc(CODE_URL)}">${esc(CODE_URL)}</a>`;
   $("pubyear").textContent = YEAR;
   $("datadoi").href = $("datadoi").textContent = ddoi;
+  const cdoi = `https://doi.org/${CONCEPT_DOI}`;
+  $("citeallv").innerHTML = `${esc(CITATION_AUTHORS)} (${esc(YEAR)}). <em>${esc(TITLE)}</em> [Data set]. Zenodo. <a id="conceptdoi" href="${esc(cdoi)}">${esc(cdoi)}</a>`;
   const E = manifest.engine, doi = `https://doi.org/${E.doi}`;
   $("citeeng").innerHTML = `Mathew, T. (${esc(E.published.slice(0, 4))}). <em>jyotirganita: A Python library for traditional and modern Indian calendrical astronomy</em> (Version ${esc(E.version)}) [Computer software]. Zenodo. <a href="${esc(doi)}">${esc(doi)}</a>`;
 }
@@ -1701,15 +1748,21 @@ function parseHash(h) {
 }
 async function route() {
   const { view, p } = parseHash(location.hash);
+  // a new link replaces an earlier link's warning; the page's own moves use pushState/replaceState, not hashchange, so their messages stay
+  $("ymsg").textContent = "";
   if (view === "find") { showTab("find"); return; }
   if (view === "about") { showTab("about"); return; }
   if (view === "settings") { openOpts(); history.replaceState(null, "", "#month"); return route(); }
   if (view !== "month" && view !== "day") { showTab("home"); return; }
+  // a link that changes the options changes them for a search on show too, which runs again under them
+  const was = JSON.stringify(params());
   apply(p);
+  if (JSON.stringify(params()) !== was) { syncSettings(); fillSearch(); if (searchLive) runSearch(); }
   showTab("cal");
   if (view === "day" && p.d && await openDay(+p.d)) return;
   if (p.y && YEARS.includes(+p.y)) curYear = +p.y;
-  if (p.m && +p.m >= 1 && +p.m <= 12) curMonth = +p.m;
+  if (p.m && Number.isInteger(+p.m) && +p.m >= 1 && +p.m <= 12) curMonth = +p.m;
+  else if (p.m) $("ymsg").textContent = "That link's month is not a whole number from 1 to 12, so the month shown is not changed.";
   if (p.cols === "pl" || p.cols === "cal") COLS = p.cols;
   VIEW = "month";
   await render();
@@ -1778,7 +1831,8 @@ async function init() {
   // a field brought into view (focus, the keyboard) stops above the Search strip, however tall its message makes it
   const dockH = () => document.documentElement.style.setProperty("--dockh", `${document.querySelector(".find .dock").offsetHeight}px`);
   if (window.ResizeObserver) new ResizeObserver(dockH).observe(document.querySelector(".find .dock"));
-  manifest.methods.forEach(m => $("sm-" + m.id).addEventListener("change", e => { e.target.checked ? shown.add(m.id) : shown.delete(m.id); render(); }));
+  // the search reads the Find form's method boxes: set the matching one before a search on show runs again
+  manifest.methods.forEach(m => $("sm-" + m.id).addEventListener("change", e => { e.target.checked ? shown.add(m.id) : shown.delete(m.id); const q = $("q-" + m.id); if (q) q.checked = e.target.checked; if (searchLive) runSearch(); render(); }));
   // name lists for the search, from a year that holds every tithi and nakṣatra
   const b = await loadMain(manifest.methods[0].id, YEARS.includes(1825) ? 1825 : YEARS[0]);
   if (b) { const c = b.cols; b.days.forEach(d => { d[c.indexOf("tithi")].forEach(e => TITHI[e[0]] = e[1]); d[c.indexOf("nakshatra")].forEach(e => NAK[e[0]] = e[1]); }); }

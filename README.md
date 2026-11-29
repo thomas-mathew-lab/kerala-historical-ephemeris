@@ -31,19 +31,20 @@ file against their SHA-256.
 
 ## Citing
 
-Version 1.0.0, 2026. The data are archived on Zenodo, https://doi.org/10.5281/zenodo.24264112.
+Version 1.1.0, 2026. The data are archived on Zenodo, https://doi.org/10.5281/zenodo.24644053 (this version);
+https://doi.org/10.5281/zenodo.24264111 identifies all versions and leads to the latest.
 
 Mathew, T., & Mathew, B. (2026). *Kerala Historical Ephemeris: Daily calendar elements and planetary
-positions from traditional Indian and modern astronomy, 500–2025 CE* (Version 1.0.0) [Data set]. Zenodo.
-https://doi.org/10.5281/zenodo.24264112
+positions from traditional Indian and modern astronomy, 500–2025 CE* (Version 1.1.0) [Data set]. Zenodo.
+https://doi.org/10.5281/zenodo.24644053
 
 Please also cite the library that computes the values:
 
 Mathew, T. (2026). *jyotirganita: A Python library for traditional and modern Indian calendrical
 astronomy* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.23861572
 
-The data and jyotirganita citations are also in `CITATION.cff`. All three citations, including one
-for the site's code, are on the page under About and cite. Authors: Dr Thomas Mathew, St. Stephen's College, Uzhavoor, and Fr. Byju Mathew,
+The data and jyotirganita citations are also in `CITATION.cff`. All four citations, including one
+of all versions and one for the site's code, are on the page under About and cite. Authors: Dr Thomas Mathew, St. Stephen's College, Uzhavoor, and Fr. Byju Mathew,
 B. C. M. College Kottayam (Autonomous).
 
 ## Regenerating the data

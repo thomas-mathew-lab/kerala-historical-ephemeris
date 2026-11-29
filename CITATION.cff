@@ -18,9 +18,16 @@ authors:
     affiliation: >-
       Department of Malayalam,
       B. C. M. College Kottayam (Autonomous), Keralam, India
-version: "1.0.0"
-doi: 10.5281/zenodo.24264112
-date-released: 2026-11-15
+version: "1.1.0"
+doi: 10.5281/zenodo.24644053
+date-released: 2026-11-29
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24644053
+    description: This version, 1.1.0
+  - type: doi
+    value: 10.5281/zenodo.24264111
+    description: All versions
 url: "https://thomas-mathew-lab.github.io/kerala-historical-ephemeris/"
 repository-code: "https://github.com/thomas-mathew-lab/kerala-historical-ephemeris"
 license: CC-BY-4.0

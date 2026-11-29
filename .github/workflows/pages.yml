@@ -28,8 +28,8 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  ZENODO_RECORD: "24264112"
-  ARCHIVE_SHA256: 4ef98730139d9956c4020164f3a38ab441f2d627db31c754f516cf407c66dde1
+  ZENODO_RECORD: "24644053"
+  ARCHIVE_SHA256: c1cf6226bf46715bfe9802a02105c01487eb3aa2e89d738e97da55ebfde3decb
   GOATCOUNTER_CODE: thomasmathew
 
 jobs:
